@@ -1,0 +1,383 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "facilities": "Facilities",
+        "rooms": "Rooms",
+        "common": "Common Facilities",
+        "location": "Location",
+        "contact": "Contact"
+    },
+    "pricing": {
+        "title": "Pricing & Info",
+        "subtitle": "Choose your room type",
+        "range": "KRW 300,000–450,000",
+        "shower": "Shower Room (Private Bath)",
+        "mini": "Mini Room (Shared Bath)",
+        "all": "All",
+        "book": "Book Now",
+        "detail": "Inquiry",
+        "tooltip_shower": "Private shower: Yes",
+        "tooltip_mini": "Private shower: No",
+        "footer_note": "* Prices may vary depending on the season.",
+        "period_monthly": "1 month",
+        "plans": {
+            "shower_window": {
+                "name": "Shower + Window Room",
+                "features": {
+                    "private_shower": "Private shower room",
+                    "external_window": "External window",
+                    "free_wifi": "Free Wi-Fi"
+                }
+            },
+            "shower_small_window": {
+                "name": "Shower + Small Window Room",
+                "features": {
+                    "private_shower": "Private shower room",
+                    "small_external_window": "External window (small)",
+                    "value_recommended": "Great value",
+                    "free_wifi": "Free Wi-Fi"
+                }
+            },
+            "shower_corridor": {
+                "name": "Shower + Corridor Room",
+                "features": {
+                    "private_shower": "Private shower room",
+                    "internal_window": "Internal window (corridor side)",
+                    "quiet_environment": "Quiet environment",
+                    "free_wifi": "Free Wi-Fi"
+                }
+            },
+            "mini_window": {
+                "name": "Window Room",
+                "features": {
+                    "shared_shower": "Shared shower room",
+                    "external_window": "External window",
+                    "good_ventilation": "Good ventilation",
+                    "free_wifi": "Free Wi-Fi"
+                }
+            },
+            "mini_corridor": {
+                "name": "Corridor Room",
+                "features": {
+                    "shared_shower": "Shared shower room",
+                    "internal_window": "Internal window (corridor side)",
+                    "lowest_price": "Lowest price",
+                    "free_wifi": "Free Wi-Fi"
+                }
+            }
+        }
+    },
+    "languages": {
+        "ko": "Korean",
+        "en": "English",
+        "ja": "Japanese",
+        "zh": "Chinese"
+    },
+    "footer": {
+        "fast_links": "Quick Links",
+        "info": "Information",
+        "support": "Support",
+        "support_phone": "Tel",
+        "support_mobile": "Mobile",
+        "support_kakao": "KakaoTalk",
+        "support_email": "Email",
+        "address": "Conveniently located 1 min from Seocho Stn, 3 min from Seoul Nat'l Univ. of Education Stn."
+    },
+    "intro_cards": {
+        "title": "About Elivingtel",
+        "contact": {
+            "title": "Contact",
+            "phone": "Phone",
+            "email": "Email",
+            "kakao": "KakaoTalk ID",
+            "call": "Call",
+            "kakao_channel": "Kakao Channel"
+        },
+        "access": {
+            "title": "Best Access in Seoul",
+            "items": [
+                "• 1 minute walk to Seocho Station",
+                "• 5 minutes to Gyodae Station, transportation hub",
+                "• Convenient access to anywhere in Seoul",
+                "• Perfect for business trips, tourism, and business"
+            ]
+        },
+        "global": {
+            "title": "Services for Foreigners",
+            "items": [
+                "• Support in English, Japanese, and Chinese",
+                "• Welcome international travelers and foreign business",
+                "• Friendly service considerate of cultural differences"
+            ]
+        }
+    },
+    "home_common_facilities": {
+        "title": "Common Facilities",
+        "items": {
+            "wifi": { "name": "Free Wi-Fi", "description": "High-speed internet in all rooms" },
+            "kitchen": { "name": "Kitchen/Meals", "description": "Rice, kimchi, ramen, coffee free" },
+            "laundry": { "name": "Laundry Facilities", "description": "Washer, dryer, detergent provided" },
+            "convenience": { "name": "Convenience Facilities", "description": "Water purifier, microwave available" },
+            "full_option": { "name": "Full Options", "description": "Bed, fridge, desk provided" },
+            "security": { "name": "Security/Safety", "description": "24-hour CCTV, digital door lock" }
+        }
+    },
+    "home": {
+        "title": "Welcome to e Livingtel",
+        "section1": "Prime location near Seocho Station, \nconnecting you quickly across Seoul.",
+        "section2": "Your time matters. \nExperience efficient infrastructure at a prime location.",
+        "section3": "Multilingual support for easy communication. \nEnglish · Chinese · Japanese"
+    },
+    "about": {
+        "title": "About Elivingtel",
+        "environment": {
+            "title": "Great Surroundings",
+            "description": "Close to public institutions and everyday conveniences",
+            "public": {
+                "title": "Public Institutions",
+                "body": "Nearby are the National Library, Supreme Prosecutors' Office, Supreme Court, Seocho Health Center, Seocho Police Station, Seocho Post Office, and more—making work and daily life convenient."
+            },
+            "life": {
+                "title": "Daily Conveniences",
+                "body": "Hospitals, pharmacies, banks, convenience stores, supermarkets, restaurants and more are within walking distance, and academies are also nearby—ideal for study as well."
+            }
+        },
+        "global": {
+            "title": "Global Service",
+            "body": "We provide support in English, Chinese, and Japanese so international guests can consult and move in comfortably."
+        },
+        "security": {
+            "title": "Security & Safety",
+            "description": "A safe place to stay with peace of mind",
+            "items": [
+                "24/7 on-site manager and CCTV for strong security",
+                "Automatic fire detectors and emergency lights compliant with regulations",
+                "Complete firefighting equipment including extinguishers, alarms, and emergency lights",
+                "Emergency exits and escape equipment for safe evacuation"
+            ]
+        }
+    },
+    "facilities": {
+        "title": "Facilities",
+        "subtitle": "Explore and choose your preferred room type"
+    },
+    "common_facilities": {
+        "title": "Common Facilities",
+        "subtitle": "Comfortable and convenient shared facilities",
+        "items": {
+            "wifi": {
+                "name": "Free Wi‑Fi",
+                "description": "Enjoy high-speed internet for free throughout the building."
+            },
+            "kitchen": {
+                "name": "Shared Kitchen",
+                "description": "A fully equipped kitchen is available for light cooking."
+            },
+            "shower": {
+                "name": "Shared Shower Room",
+                "description": "Use clean and spacious shared shower facilities."
+            },
+            "laundry": {
+                "name": "Laundry Room",
+                "description": "Washing machines and dryers are available for free."
+            },
+            "hvac": {
+                "name": "Air Conditioning / Heating",
+                "description": "Air conditioning and heating systems are fully equipped."
+            },
+            "fire": {
+                "name": "Fire Detection / Emergency Lights",
+                "description": "Automatic fire detection and emergency lighting compliant with regulations."
+            }
+        }
+    },
+    "contact": {
+        "title": "Contact",
+        "subtitle": "Feel free to reach out anytime if you have questions.",
+        "info": {
+            "facility": {
+                "title": "Facility Info",
+                "items": [
+                    "Convenient location: 1 min from Seocho Station, 5 min from Gyodae Station.",
+                    "Meals (rice, kimchi) are provided. Washer, refrigerator, bed, desk, chair and more are available free of charge.",
+                    "Central heating/cooling and wired/wireless internet are available. Internet is free."
+                ]
+            },
+            "nearby": {
+                "title": "Nearby",
+                "body": "Close to Seoul National University of Education, Seoul St. Mary's Hospital, Supreme Court, Prosecutors' Office, Seoul Arts Center, Yangjae Station, Central Court, parks, banks, post office, and supermarkets."
+            },
+            "service": {
+                "title": "Services",
+                "items": [
+                    "Meals provided (rice, kimchi)",
+                    "Credit card payment available",
+                    "Cash receipt issuance available",
+                    "Multilingual support (English, Chinese, Japanese)"
+                ]
+            }
+        }
+    },
+    "contact_cards": {
+        "support": {
+            "title": "Support Center",
+            "description": "Contact us anytime",
+            "email": "Email: webmaster@elivingtel.co.kr"
+        },
+        "kakao": {
+            "title": "KakaoTalk Inquiry",
+            "id": "KakaoTalk ID: e-livingtel",
+            "description": "Add us on KakaoTalk channel and message us.",
+            "button": "Open KakaoTalk"
+        }
+    },
+    "home_contact": {
+        "kakao_inquiry": "KakaoTalk Inquiry"
+    },
+    "directions": {
+        "title": "Directions",
+        "location": "Location",
+        "transport": "Transportation",
+        "address": "2F, Seogwang Bldg, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
+        "address_short": "1552-15 Seocho-dong, Seocho-gu, Seoul",
+        "walking": "Go straight from Exit 1 of Seocho Station and turn right (1 min walk)",
+        "subway": {
+            "title": "Subway",
+            "items": [
+                "Line 2: 1 min walk from Seocho Station",
+                "Line 3: 5 min walk from Gyodae Station"
+            ]
+        },
+        "bus": {
+            "title": "Bus",
+            "items": [
+                "146, 241, 463, etc."
+            ]
+        }
+    },
+    "location": {
+        "title": "Location",
+        "subtitle": "Check transportation options and nearby conveniences",
+        "location": "Location",
+        "address_label": "Address",
+        "address_lines": [
+            "2F, Seogwang Bldg, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
+            "(1552-15 Seocho-dong, Seocho-gu, Seoul)"
+        ],
+        "transport": {
+            "title": "Transportation",
+            "subway": {
+                "title": "Subway",
+                "lines": [
+                    "Line 2: 1 min walk from Exit 1 of Seocho Station",
+                    "Line 3: 5 min walk from Gyodae Station",
+                    "Easy access to major areas in Seoul"
+                ]
+            },
+            "bus": {
+                "title": "Bus",
+                "lines": [
+                    "City buses available",
+                    "146, 241, 463, etc."
+                ]
+            },
+            "car": {
+                "title": "Car",
+                "lines": [
+                    "Search 'Seogwang Building' or enter the address in navigation"
+                ]
+            }
+        },
+        "nearby": {
+            "title": "Nearby",
+            "description": "Daily conveniences within walking distance",
+            "shopping": {
+                "title": "Shopping",
+                "items": [
+                    "Convenience stores / supermarkets",
+                    "Olive Young / Daiso"
+                ]
+            },
+            "food": {
+                "title": "Food",
+                "items": [
+                    "Restaurants",
+                    "Cafes"
+                ]
+            }
+        }
+    },
+    "keywords": {
+        "foreigners": {
+            "title": "Foreigners Welcome",
+            "description": "English·Chinese·Japanese support"
+        },
+        "noDeposit": {
+            "title": "No Deposit",
+            "description": "Stress-free move-in"
+        },
+        "shortTerm": {
+            "title": "Short-Term Stay",
+            "description": "Flexible duration"
+        },
+        "security": {
+            "title": "24/7 Security",
+            "description": "Complete CCTV security"
+        }
+    },
+    "faq": {
+        "title": "Frequently Asked Questions",
+        "items": {
+            "deposit": {
+                "question": "Is a deposit required?",
+                "answer": "Yes. We require a key deposit of 10,000 KRW in cash, which is refunded upon checkout."
+            },
+            "foreigners": {
+                "question": "Can foreigners use the facility?",
+                "answer": "Yes, foreigners are welcome to use our facility."
+            },
+            "short_term": {
+                "question": "Is short-term stay available?",
+                "answer": "Yes, short-term stays are available."
+            }
+        }
+    },
+    "room_tabs": {
+        "date": "Minimum Stay",
+        "features": "Features",
+        "cta": "Inquire Now",
+        "plans": {
+            "shower_window_1": {
+                "name": "Shower + Window Room 1",
+                "description": "Comfortable room with private shower and large window",
+                "features": ["Private shower", "External window", "Free Wi-Fi"]
+            },
+            "shower_small_window_2": {
+                "name": "Shower + Small Window Room 2",
+                "description": "Affordable room with private shower",
+                "features": ["Private shower", "Small external window", "Free Wi-Fi"]
+            },
+            "shower_corridor_1": {
+                "name": "Shower + Corridor Room 1",
+                "description": "Quiet and cozy interior room",
+                "features": ["Private shower", "Internal window (corridor)", "Free Wi-Fi"]
+            },
+            "window_room": {
+                "name": "Window Room",
+                "description": "Great value room with window",
+                "features": ["Shared shower", "Large external window", "Central AC", "Free Wi-Fi"]
+            },
+            "corridor_room_2": {
+                "name": "Corridor Room 2",
+                "description": "Practical corridor room",
+                "features": ["Shared shower", "Internal window (corridor)", "Central AC", "Free Wi-Fi"]
+            },
+            "corridor_room": {
+                "name": "Corridor Room",
+                "description": "Lowest price practical room",
+                "features": ["Shared shower", "Internal window (corridor)", "Central AC", "Free Wi-Fi"]
+            }
+        }
+    }
+}

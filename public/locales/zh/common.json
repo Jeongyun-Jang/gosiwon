@@ -1,0 +1,383 @@
+{
+    "nav": {
+        "home": "首页",
+        "about": "介绍",
+        "facilities": "设施",
+        "rooms": "房间",
+        "common": "公共设施",
+        "location": "位置",
+        "contact": "联系我们"
+    },
+    "pricing": {
+        "title": "使用信息及价格",
+        "subtitle": "选择您的房间类型",
+        "range": "30万～45万韩元",
+        "shower": "淋浴间 (私人浴室)",
+        "mini": "迷你房 (公共浴室)",
+        "all": "全部",
+        "book": "立即预订",
+        "detail": "咨询详情",
+        "tooltip_shower": "独立淋浴：有",
+        "tooltip_mini": "独立淋浴：无",
+        "footer_note": "* 价格可能因季节而异。",
+        "period_monthly": "1个月",
+        "plans": {
+            "shower_window": {
+                "name": "淋浴间 + 窗户房",
+                "features": {
+                    "private_shower": "个人淋浴间配备",
+                    "external_window": "外窗",
+                    "free_wifi": "免费 Wi-Fi"
+                }
+            },
+            "shower_small_window": {
+                "name": "淋浴间 + 小窗户房",
+                "features": {
+                    "private_shower": "个人淋浴间配备",
+                    "small_external_window": "外窗（小型）",
+                    "value_recommended": "性价比推荐",
+                    "free_wifi": "免费 Wi-Fi"
+                }
+            },
+            "shower_corridor": {
+                "name": "淋浴间 + 走廊房",
+                "features": {
+                    "private_shower": "个人淋浴间配备",
+                    "internal_window": "内窗（走廊侧）",
+                    "quiet_environment": "安静环境",
+                    "free_wifi": "免费 Wi-Fi"
+                }
+            },
+            "mini_window": {
+                "name": "窗户房",
+                "features": {
+                    "shared_shower": "使用公共淋浴间",
+                    "external_window": "外窗",
+                    "good_ventilation": "舒适通风",
+                    "free_wifi": "免费 Wi-Fi"
+                }
+            },
+            "mini_corridor": {
+                "name": "走廊房",
+                "features": {
+                    "shared_shower": "使用公共淋浴间",
+                    "internal_window": "内窗（走廊侧）",
+                    "lowest_price": "最低价格实惠型",
+                    "free_wifi": "免费 Wi-Fi"
+                }
+            }
+        }
+    },
+    "languages": {
+        "ko": "韩语",
+        "en": "English",
+        "ja": "日语",
+        "zh": "中文"
+    },
+    "footer": {
+        "fast_links": "快速链接",
+        "info": "信息",
+        "support": "客户支持",
+        "support_phone": "电话",
+        "support_mobile": "手机",
+        "support_kakao": "KakaoTalk",
+        "support_email": "邮箱",
+        "address": "交通便利，距离瑞草站1分钟，距离教大站3分钟。"
+    },
+    "intro_cards": {
+        "title": "关于 Elivingtel",
+        "contact": {
+            "title": "咨询",
+            "phone": "电话",
+            "email": "邮箱",
+            "kakao": "KakaoTalk ID",
+            "call": "拨打电话",
+            "kakao_channel": "Kakao 频道"
+        },
+        "access": {
+            "title": "优越交通便利",
+            "items": [
+                "• 距离瑞草站1分钟",
+                "• 距离教大站5分钟",
+                "• 轻松前往首尔各处",
+                "• 适合出差、旅行与商务"
+            ]
+        },
+        "global": {
+            "title": "面向国际住客服务",
+            "items": [
+                "• 可提供英语/日语/中文服务",
+                "• 欢迎国际旅客与商务人士",
+                "• 贴心服务，尊重文化差异"
+            ]
+        }
+    },
+    "home_common_facilities": {
+        "title": "公共设施",
+        "items": {
+            "wifi": { "name": "免费 Wi-Fi", "description": "全室高速上网" },
+            "kitchen": { "name": "厨房/餐饮", "description": "米饭·泡菜·方便面·咖啡免费" },
+            "laundry": { "name": "洗衣设施", "description": "洗衣机·烘干机·洗涤剂提供" },
+            "convenience": { "name": "便利设施", "description": "饮水机·微波炉配备" },
+            "full_option": { "name": "全套设施", "description": "床铺·冰箱·书桌配备" },
+            "security": { "name": "保安/安全", "description": "24小时CCTV·数字门锁" }
+        }
+    },
+    "home": {
+        "title": "欢迎来到e Livingtel的各位",
+        "section1": "瑞草站核心地段，\n快速连接首尔全域。",
+        "section2": "时间宝贵的你，\n在核心地段体验高效生活配套。",
+        "section3": "支持多语言沟通，交流更顺畅。\n英语 · 中文 · 日语"
+    },
+    "about": {
+        "title": "关于 Elivingtel",
+        "environment": {
+            "title": "优越周边环境",
+            "description": "邻近公共机构与生活便利设施",
+            "public": {
+                "title": "公共机构",
+                "body": "国立图书馆、最高检察厅、最高法院、瑞草保健所、瑞草警察署、瑞草邮局等公共机构近在咫尺，工作与生活都很便利。"
+            },
+            "life": {
+                "title": "生活便利设施",
+                "body": "医院、药店、银行、便利店、超市、餐厅等步行可达，周边补习班也很多，非常适合学习生活。"
+            }
+        },
+        "global": {
+            "title": "全球服务",
+            "body": "可提供英语、中文、日语服务，海外客人也能轻松咨询与入住。"
+        },
+        "security": {
+            "title": "安保与安全设施",
+            "description": "安心居住的安全空间",
+            "items": [
+                "管理员24小时常驻与CCTV监控",
+                "符合规定的自动火灾探测器与应急照明",
+                "灭火器、警报器、便携应急灯等齐全消防设备",
+                "紧急出口与逃生设备，保障安全疏散"
+            ]
+        }
+    },
+    "facilities": {
+        "title": "设施介绍",
+        "subtitle": "查看并选择适合的房型"
+    },
+    "common_facilities": {
+        "title": "公共设施",
+        "subtitle": "提供舒适便捷的公共设施",
+        "items": {
+            "wifi": {
+                "name": "免费 Wi‑Fi",
+                "description": "全区域可免费使用高速网络。"
+            },
+            "kitchen": {
+                "name": "公共厨房",
+                "description": "厨房设备齐全，可进行简单烹饪。"
+            },
+            "shower": {
+                "name": "公共淋浴间",
+                "description": "可使用干净宽敞的公共淋浴设施。"
+            },
+            "laundry": {
+                "name": "洗衣房",
+                "description": "可免费使用洗衣机与烘干机。"
+            },
+            "hvac": {
+                "name": "空调 / 暖气",
+                "description": "配备完善的空调与供暖系统。"
+            },
+            "fire": {
+                "name": "火灾探测 / 应急灯",
+                "description": "符合规定的自动火灾探测与应急照明设备。"
+            }
+        }
+    },
+    "contact": {
+        "title": "联系我们",
+        "subtitle": "如有疑问欢迎随时咨询。",
+        "info": {
+            "facility": {
+                "title": "设施信息",
+                "items": [
+                    "距离瑞草站1分钟，距离教大站5分钟，交通便利。",
+                    "提供餐食（米饭、泡菜）。洗衣机、冰箱、床、书桌、椅子等可免费使用。",
+                    "中央冷暖系统，支持有线/无线网络，网络免费。"
+                ]
+            },
+            "nearby": {
+                "title": "周边环境",
+                "body": "附近有首尔教育大学、江南圣母医院、最高法院、检察厅、艺术殿堂、良才站、中央法院、公园、银行、邮局、乐天超市等。"
+            },
+            "service": {
+                "title": "提供服务",
+                "items": [
+                    "提供餐食（米饭、泡菜）",
+                    "可使用信用卡支付",
+                    "可开具现金收据",
+                    "支持外语沟通（英语、中文、日语）"
+                ]
+            }
+        }
+    },
+    "contact_cards": {
+        "support": {
+            "title": "客户支持中心",
+            "description": "欢迎随时咨询",
+            "email": "邮箱: webmaster@elivingtel.co.kr"
+        },
+        "kakao": {
+            "title": "KakaoTalk 咨询",
+            "id": "KakaoTalk ID: e-livingtel",
+            "description": "添加 KakaoTalk 频道好友后咨询。",
+            "button": "打开 KakaoTalk"
+        }
+    },
+    "home_contact": {
+        "kakao_inquiry": "KakaoTalk 咨询"
+    },
+    "directions": {
+        "title": "交通方式",
+        "location": "位置",
+        "transport": "交通",
+        "address": "首尔特别市 瑞草区 盘浦大路30街 12-3 西光大厦 2层",
+        "address_short": "首尔特别市 瑞草区 瑞草洞 1552-15",
+        "walking": "从瑞草站1号出口直行后右转（步行1分钟）",
+        "subway": {
+            "title": "地铁",
+            "items": [
+                "2号线：瑞草站步行1分钟",
+                "3号线：教大站步行5分钟"
+            ]
+        },
+        "bus": {
+            "title": "公交",
+            "items": [
+                "146、241、463 等"
+            ]
+        }
+    },
+    "location": {
+        "title": "位置",
+        "subtitle": "查看交通方式与周边生活便利设施",
+        "location": "位置",
+        "address_label": "地址",
+        "address_lines": [
+            "首尔特别市 瑞草区 盘浦大路30街 12-3 西光大厦 2层",
+            "(瑞草洞 1552-15)"
+        ],
+        "transport": {
+            "title": "交通",
+            "subway": {
+                "title": "地铁",
+                "lines": [
+                    "2号线：瑞草站1号出口步行1分钟",
+                    "3号线：教大站步行5分钟",
+                    "前往首尔主要区域非常方便"
+                ]
+            },
+            "bus": {
+                "title": "公交",
+                "lines": [
+                    "可乘坐市内公交",
+                    "146、241、463 等"
+                ]
+            },
+            "car": {
+                "title": "自驾",
+                "lines": [
+                    "导航搜索“西光大厦”或输入地址"
+                ]
+            }
+        },
+        "nearby": {
+            "title": "周边",
+            "description": "步行范围内的日常便利设施",
+            "shopping": {
+                "title": "购物",
+                "items": [
+                    "便利店 / 超市",
+                    "Olive Young / 大创(Daiso)"
+                ]
+            },
+            "food": {
+                "title": "餐饮",
+                "items": [
+                    "各类餐厅",
+                    "咖啡馆"
+                ]
+            }
+        }
+    },
+    "keywords": {
+        "foreigners": {
+            "title": "欢迎外国人",
+            "description": "英语·中文·日语服务"
+        },
+        "noDeposit": {
+            "title": "无保证金",
+            "description": "无负担入住"
+        },
+        "shortTerm": {
+            "title": "短期住宿",
+            "description": "灵活使用期限"
+        },
+        "security": {
+            "title": "24小时安保",
+            "description": "完整CCTV安保"
+        }
+    },
+    "faq": {
+        "title": "常见问题",
+        "items": {
+            "deposit": {
+                "question": "需要保证金吗？",
+                "answer": "是的。我们需要现金1万韩元的钥匙保证金，退房时退还。"
+            },
+            "foreigners": {
+                "question": "外国人可以使用吗？",
+                "answer": "是的，外国朋友也可以使用。"
+            },
+            "short_term": {
+                "question": "可以短期使用吗？",
+                "answer": "是的，短期使用也可以。"
+            }
+        }
+    },
+    "room_tabs": {
+        "date": "最低住宿",
+        "features": "特点",
+        "cta": "立即咨询",
+        "plans": {
+            "shower_window_1": {
+                "name": "淋浴间 + 窗户房1",
+                "description": "带私人淋浴间和大窗户的舒适房间",
+                "features": ["私人淋浴间", "外窗", "免费 Wi-Fi"]
+            },
+            "shower_small_window_2": {
+                "name": "淋浴间 + 小窗户房2",
+                "description": "价格实惠的私人淋浴间房间",
+                "features": ["私人淋浴间", "小型外窗", "免费 Wi-Fi"]
+            },
+            "shower_corridor_1": {
+                "name": "淋浴间 + 走廊房1",
+                "description": "安静舒适的内侧房间",
+                "features": ["私人淋浴间", "内窗（走廊侧）", "免费 Wi-Fi"]
+            },
+            "window_room": {
+                "name": "窗户房",
+                "description": "带窗户的性价比房间",
+                "features": ["公共淋浴间", "大型外窗", "中央空调", "免费 Wi-Fi"]
+            },
+            "corridor_room_2": {
+                "name": "走廊房2",
+                "description": "实用的走廊房",
+                "features": ["公共淋浴间", "内窗（走廊侧）", "中央空调", "免费 Wi-Fi"]
+            },
+            "corridor_room": {
+                "name": "走廊房",
+                "description": "最低价格的实用房间",
+                "features": ["公共淋浴间", "内窗（走廊侧）", "中央空调", "免费 Wi-Fi"]
+            }
+        }
+    }
+}

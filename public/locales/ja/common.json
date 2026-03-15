@@ -1,0 +1,383 @@
+{
+    "nav": {
+        "home": "ホーム",
+        "about": "紹介",
+        "facilities": "施設案内",
+        "rooms": "空室確認",
+        "common": "共用施設",
+        "location": "アクセス",
+        "contact": "お問い合わせ"
+    },
+    "pricing": {
+        "title": "利用情報および価格",
+        "subtitle": "ご希望の客室タイプを選択してください",
+        "range": "30万〜45万ウォン",
+        "shower": "シャワールーム (専用バス)",
+        "mini": "ミニルーム (共用バス)",
+        "all": "すべて",
+        "book": "予約する",
+        "detail": "詳細問い合わせ",
+        "tooltip_shower": "専用シャワーあり",
+        "tooltip_mini": "専用シャワーなし",
+        "footer_note": "* 価格はシーズンにより変動する場合があります。",
+        "period_monthly": "1ヶ月",
+        "plans": {
+            "shower_window": {
+                "name": "シャワー室 + 窓のある部屋",
+                "features": {
+                    "private_shower": "個人シャワー室完備",
+                    "external_window": "外窓あり",
+                    "free_wifi": "無料Wi-Fi"
+                }
+            },
+            "shower_small_window": {
+                "name": "シャワー室 + 小さな窓のある部屋",
+                "features": {
+                    "private_shower": "個人シャワー室完備",
+                    "small_external_window": "外窓あり（小型）",
+                    "value_recommended": "お得おすすめ",
+                    "free_wifi": "無料Wi-Fi"
+                }
+            },
+            "shower_corridor": {
+                "name": "シャワー室 + 廊下側部屋",
+                "features": {
+                    "private_shower": "個人シャワー室完備",
+                    "internal_window": "内窓（廊下側）",
+                    "quiet_environment": "静かな環境",
+                    "free_wifi": "無料Wi-Fi"
+                }
+            },
+            "mini_window": {
+                "name": "窓のある部屋",
+                "features": {
+                    "shared_shower": "共用シャワー室利用",
+                    "external_window": "外窓あり",
+                    "good_ventilation": "快適な換気",
+                    "free_wifi": "無料Wi-Fi"
+                }
+            },
+            "mini_corridor": {
+                "name": "廊下側部屋",
+                "features": {
+                    "shared_shower": "共用シャワー室利用",
+                    "internal_window": "内窓（廊下側）",
+                    "lowest_price": "最低価格実用タイプ",
+                    "free_wifi": "無料Wi-Fi"
+                }
+            }
+        }
+    },
+    "languages": {
+        "ko": "韓国語",
+        "en": "English",
+        "ja": "日本語",
+        "zh": "中国語"
+    },
+    "footer": {
+        "fast_links": "クイックリンク",
+        "info": "情報",
+        "support": "カスタマーサポート",
+        "support_phone": "電話",
+        "support_mobile": "携帯",
+        "support_kakao": "KakaoTalk",
+        "support_email": "メール",
+        "address": "瑞草駅徒歩1分、教大駅徒歩3分の交通便利なコシウォンです。"
+    },
+    "intro_cards": {
+        "title": "Elivingtel のご紹介",
+        "contact": {
+            "title": "お問い合わせ",
+            "phone": "電話",
+            "email": "メール",
+            "kakao": "KakaoTalk ID",
+            "call": "電話する",
+            "kakao_channel": "Kakao チャンネル"
+        },
+        "access": {
+            "title": "ソウル最高のアクセス",
+            "items": [
+                "• 瑞草駅まで1分、徒歩ですぐ利用可能",
+                "• 教大駅まで5分、交通の中心地",
+                "• ソウルどこへでも便利に移動",
+                "• 出張・観光・ビジネスに最適"
+            ]
+        },
+        "global": {
+            "title": "外国人向けサービス",
+            "items": [
+                "• 英語・日本語・中国語で対応可能",
+                "• 海外旅行客・外国人ビジネス歓迎",
+                "• 文化の違いに配慮した親切なサービス"
+            ]
+        }
+    },
+    "home": {
+        "title": "eリビングテルへようこそ",
+        "section1": "瑞草駅すぐの好立地。\nソウル全域へスムーズにアクセスできます。",
+        "section2": "時間を大切にするあなたへ。\n駅近で効率的なインフラを体験してください。",
+        "section3": "多言語対応でスムーズにコミュニケーション可能。\n英語・中国語・日本語"
+    },
+    "home_common_facilities": {
+        "title": "共用施設",
+        "items": {
+            "wifi": { "name": "無料Wi‑Fi", "description": "全室高速インターネット" },
+            "kitchen": { "name": "キッチン/食事", "description": "ご飯・キムチ・ラーメン・コーヒー無料" },
+            "laundry": { "name": "洗濯設備", "description": "洗濯機・乾燥機・洗剤提供" },
+            "convenience": { "name": "便利設備", "description": "浄水器・電子レンジ完備" },
+            "full_option": { "name": "フルオプション", "description": "ベッド・冷蔵庫・机完備" },
+            "security": { "name": "防犯/安全", "description": "24時間CCTV・デジタルドアロック" }
+        }
+    },
+    "about": {
+        "title": "Elivingtel のご紹介",
+        "environment": {
+            "title": "最適な周辺環境",
+            "description": "公共機関・生活便利施設が近接",
+            "public": {
+                "title": "公共機関",
+                "body": "国立図書館、大検察庁、大法院、瑞草保健所、瑞草警察署、瑞草郵便局など各種公共機関が近く、業務や生活に便利です。"
+            },
+            "life": {
+                "title": "生活便利施設",
+                "body": "病院、薬局、銀行、コンビニ、スーパー、飲食店などが徒歩圏内にあり、学習環境としても最適です。"
+            }
+        },
+        "global": {
+            "title": "グローバルサービス",
+            "body": "英語・中国語・日本語での対応が可能なため、外国人の方も安心してご相談・ご入居いただけます。"
+        },
+        "security": {
+            "title": "徹底した防犯・安全設備",
+            "description": "安心して過ごせる安全な空間",
+            "items": [
+                "管理者24時間常駐およびCCTV完備",
+                "規定に準拠した自動火災感知機と非常灯設備",
+                "消火器・警鐘・携帯用非常灯など完備",
+                "非常口および避難設備で安全に避難可能"
+            ]
+        }
+    },
+    "facilities": {
+        "title": "施設案内",
+        "subtitle": "客室タイプを確認して選択してください"
+    },
+    "common_facilities": {
+        "title": "共用施設",
+        "subtitle": "快適で便利な共用施設をご提供します",
+        "items": {
+            "wifi": {
+                "name": "無料Wi‑Fi",
+                "description": "高速インターネットを全館で無料利用できます。"
+            },
+            "kitchen": {
+                "name": "共用キッチン",
+                "description": "設備の整ったキッチンで簡単な料理が可能です。"
+            },
+            "shower": {
+                "name": "共用シャワールーム",
+                "description": "清潔で広い共用シャワールームをご利用いただけます。"
+            },
+            "laundry": {
+                "name": "ランドリー",
+                "description": "洗濯機と乾燥機を無料でご利用いただけます。"
+            },
+            "hvac": {
+                "name": "エアコン / 暖房",
+                "description": "エアコンと暖房設備が完備されています。"
+            },
+            "fire": {
+                "name": "火災感知 / 非常灯",
+                "description": "規定に準拠した自動火災感知機と非常灯設備。"
+            }
+        }
+    },
+    "contact": {
+        "title": "お問い合わせ",
+        "subtitle": "ご不明点がございましたらいつでもご連絡ください。",
+        "info": {
+            "facility": {
+                "title": "施設案内",
+                "items": [
+                    "瑞草駅1分、教大駅5分の便利な立地です。",
+                    "食事（ご飯・キムチ）提供。洗濯機、冷蔵庫、ベッド、机、椅子など無料提供。",
+                    "中央冷暖房で、有線/無線インターネット利用可能（無料）。"
+                ]
+            },
+            "nearby": {
+                "title": "周辺環境",
+                "body": "ソウル教育大学、カトリック大学ソウル聖母病院、大法院、検察庁、芸術の殿堂、良才駅、中央法院、公園、銀行、郵便局、スーパーなどが近くにあります。"
+            },
+            "service": {
+                "title": "提供サービス",
+                "items": [
+                    "食事提供（ご飯・キムチ）",
+                    "クレジットカード決済可",
+                    "現金領収書発行可",
+                    "外国語対応（英語・中国語・日本語）"
+                ]
+            }
+        }
+    },
+    "contact_cards": {
+        "support": {
+            "title": "カスタマーサポート",
+            "description": "いつでもお問い合わせください",
+            "email": "メール: webmaster@elivingtel.co.kr"
+        },
+        "kakao": {
+            "title": "KakaoTalk お問い合わせ",
+            "id": "KakaoTalk ID: e-livingtel",
+            "description": "KakaoTalk チャンネルを追加してお問い合わせください。",
+            "button": "KakaoTalk を開く"
+        }
+    },
+    "home_contact": {
+        "kakao_inquiry": "KakaoTalk で問い合わせ"
+    },
+    "directions": {
+        "title": "アクセス",
+        "location": "位置",
+        "transport": "交通手段",
+        "address": "ソウル特別市 瑞草区 盤浦大路30キル 12-3 ソグァンビル 2階",
+        "address_short": "ソウル特別市 瑞草区 瑞草洞 1552-15",
+        "walking": "瑞草駅1番出口から直進し右折（徒歩1分）",
+        "subway": {
+            "title": "地下鉄",
+            "items": [
+                "2号線 瑞草駅 徒歩1分",
+                "3号線 教大駅 徒歩5分"
+            ]
+        },
+        "bus": {
+            "title": "バス",
+            "items": [
+                "146、241、463 など"
+            ]
+        }
+    },
+    "location": {
+        "title": "アクセス",
+        "subtitle": "交通手段と周辺の便利施設をご確認ください",
+        "location": "位置",
+        "address_label": "住所",
+        "address_lines": [
+            "ソウル特別市 瑞草区 盤浦大路30キル 12-3 ソグァンビル 2階",
+            "(瑞草洞 1552-15)"
+        ],
+        "transport": {
+            "title": "交通手段",
+            "subway": {
+                "title": "地下鉄",
+                "lines": [
+                    "2号線 瑞草駅 1番出口 徒歩1分",
+                    "3号線 教大駅 徒歩5分",
+                    "ソウル主要エリアへアクセス良好"
+                ]
+            },
+            "bus": {
+                "title": "バス",
+                "lines": [
+                    "市内バス利用可能",
+                    "146、241、463 など"
+                ]
+            },
+            "car": {
+                "title": "車",
+                "lines": [
+                    "ナビで「ソグァンビル」または住所を検索してください"
+                ]
+            }
+        },
+        "nearby": {
+            "title": "周辺施設",
+            "description": "徒歩圏内の生活インフラ",
+            "shopping": {
+                "title": "ショッピング",
+                "items": [
+                    "コンビニ / スーパー",
+                    "オリーブヤング / ダイソー"
+                ]
+            },
+            "food": {
+                "title": "飲食",
+                "items": [
+                    "各種飲食店",
+                    "カフェ"
+                ]
+            }
+        }
+    },
+    "keywords": {
+        "foreigners": {
+            "title": "外国人歓迎",
+            "description": "英語・中国語・日本語対応"
+        },
+        "noDeposit": {
+            "title": "保証金なし",
+            "description": "負担の少ない入居"
+        },
+        "shortTerm": {
+            "title": "短期滞在",
+            "description": "柔軟な利用期間"
+        },
+        "security": {
+            "title": "24時間セキュリティ",
+            "description": "完全CCTVセキュリティ"
+        }
+    },
+    "faq": {
+        "title": "よくある質問",
+        "items": {
+            "deposit": {
+                "question": "保証金は必要ですか？",
+                "answer": "はい。鍵保証金として現金1万ウォンをお預かりし、退室時にお返しします。"
+            },
+            "foreigners": {
+                "question": "外国人の利用は可能ですか？",
+                "answer": "はい、外国人の方もご利用可能です。"
+            },
+            "short_term": {
+                "question": "短期利用は可能ですか？",
+                "answer": "はい、短期利用も可能です。"
+            }
+        }
+    },
+    "room_tabs": {
+        "date": "最低宿泊",
+        "features": "特徴",
+        "cta": "詳細お問い合わせ",
+        "plans": {
+            "shower_window_1": {
+                "name": "シャワー室 + 窓のある部屋1",
+                "description": "個人シャワー室と大きな窓がある快適な部屋",
+                "features": ["個人シャワー室", "外窓あり", "無料Wi-Fi"]
+            },
+            "shower_small_window_2": {
+                "name": "シャワー室 + 小さな窓のある部屋2",
+                "description": "お得な価格の個人シャワー室付き部屋",
+                "features": ["個人シャワー室", "小型外窓", "無料Wi-Fi"]
+            },
+            "shower_corridor_1": {
+                "name": "シャワー室 + 廊下側部屋1",
+                "description": "静かで居心地の良い内側の部屋",
+                "features": ["個人シャワー室", "内窓（廊下側）", "無料Wi-Fi"]
+            },
+            "window_room": {
+                "name": "窓のある部屋",
+                "description": "窓付きのお得な部屋",
+                "features": ["共用シャワー室", "大型外窓", "中央冷房", "無料Wi-Fi"]
+            },
+            "corridor_room_2": {
+                "name": "廊下側部屋2",
+                "description": "実用的な廊下側部屋",
+                "features": ["共用シャワー室", "内窓（廊下側）", "中央冷房", "無料Wi-Fi"]
+            },
+            "corridor_room": {
+                "name": "廊下側部屋",
+                "description": "最安価格の実用的な部屋",
+                "features": ["共用シャワー室", "内窓（廊下側）", "中央冷房", "無料Wi-Fi"]
+            }
+        }
+    }
+}
