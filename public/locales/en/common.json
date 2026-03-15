@@ -310,8 +310,8 @@
     },
     "keywords": {
         "foreigners": {
-            "title": "Foreigners Welcome",
-            "description": "English·Chinese·Japanese support"
+            "title": "Languages",
+            "description": "English·Chinese·Japanese"
         },
         "noDeposit": {
             "title": "No Deposit",
@@ -378,6 +378,33 @@
                 "description": "Lowest price practical room",
                 "features": ["Shared shower", "Internal window (corridor)", "Central AC", "Free Wi-Fi"]
             }
+        }
+    },
+    "carousel": {
+        "slide1": {
+            "title": "Premium Location Near Station",
+            "subtitle": "Stay comfortably at reasonable costs",
+            "alt": "Interior view of shared kitchen at Seocho Station goshiwon"
+        },
+        "slide2": {
+            "title": "From Short-term to Long-term Stay",
+            "subtitle": "Flexible usage according to your schedule",
+            "alt": "Shared kitchen photo at Elivingtel Gangnam short-term accommodation"
+        },
+        "slide3": {
+            "title": "Spacious Shared Kitchen",
+            "subtitle": "Comfortable communal cooking space",
+            "alt": "Interior of shared kitchen at Elivingtel foreigner accommodation Seocho Station"
+        },
+        "slide4": {
+            "title": "Private or Shared Shower Options",
+            "subtitle": "Convenient usage according to your lifestyle",
+            "alt": "Kitchen facilities view at Seocho Station goshiwon"
+        },
+        "slide5": {
+            "title": "About 60 Rooms Available",
+            "subtitle": "Quick guidance for your preferred room type",
+            "alt": "Kitchen photo at Elivingtel Gangnam short-term accommodation"
         }
     }
 }

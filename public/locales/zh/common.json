@@ -379,5 +379,32 @@
                 "features": ["公共淋浴间", "内窗（走廊侧）", "中央空调", "免费 Wi-Fi"]
             }
         }
+    },
+    "carousel": {
+        "slide1": {
+            "title": "车站附近优质地段",
+            "subtitle": "以合理费用舒适居住",
+            "alt": "瑞草站考试院共用厨房内部"
+        },
+        "slide2": {
+            "title": "从短期到长期住宿",
+            "subtitle": "根据日程灵活使用",
+            "alt": "江南短期住宿Elivingtel共用厨房照片"
+        },
+        "slide3": {
+            "title": "宽敞的共用厨房",
+            "subtitle": "舒适烹饪的共同空间",
+            "alt": "瑞草站外国人住宿Livingtel共用厨房内部"
+        },
+        "slide4": {
+            "title": "可选择个人或共用淋浴间",
+            "subtitle": "根据生活方式方便使用",
+            "alt": "瑞草站考试院厨房设施"
+        },
+        "slide5": {
+            "title": "约60间客房运营",
+            "subtitle": "快速介绍您想要的房型",
+            "alt": "江南短期住宿Elivingtel厨房照片"
+        }
     }
 }

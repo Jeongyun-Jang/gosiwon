@@ -40,7 +40,7 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
   return (
     <>
       <StructuredData data={structuredData} />
-      <section className="relative">
+      <section className="relative" style={{backgroundImage: 'url("/images/bg/bg-default.png")', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat'}}>
         <div className="container px-0 md:px-4">
           <div>
             <div className="md:col-span-2">
@@ -48,21 +48,21 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
             </div>
           </div> 
         </div>
+        <KeywordsSection />
       </section>
-      <KeywordsSection />
-      <section className="h-screen flex items-center justify-center section1-container relative">
+      <section className="h-screen flex items-center justify-center section1-container relative" style={{backgroundImage: 'url("/images/bg/bg-default.png")', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat'}}>
         <div className="container">
-          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-center text-[#191f28] leading-[1.4] section1 whitespace-pre-wrap">{t("home.section1")}</h1>
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-[#191f28] leading-[2] section1 whitespace-pre-wrap">{t("home.section1")}</h1>
         </div>
       </section>
       <section className="h-screen flex items-center justify-center section2-container relative">
         <div className="container">
-          <p className="text-3xl md:text-5xl lg:text-6xl font-bold text-center text-[#191f28] leading-[1.4] section2 whitespace-pre-wrap">{t("home.section2")}</p>
+          <p className="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-[#191f28] leading-[2] section2 whitespace-pre-wrap">{t("home.section2")}</p>
         </div>
       </section>
       <section className="h-screen flex items-center justify-center section3-container relative">
         <div className="container">
-          <p className="text-3xl md:text-5xl lg:text-6xl font-bold text-center text-[#191f28] leading-[1.4] section3 whitespace-pre-wrap">{t("home.section3")}</p>
+          <p className="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-[#191f28] leading-[2] section3 whitespace-pre-wrap">{t("home.section3")}</p>
         </div>
       </section>
       <IntroCardsSection />
