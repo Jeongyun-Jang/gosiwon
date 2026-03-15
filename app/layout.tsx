@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     description: "편안하고 안락한 숙박을 제공하는 Elivingtel입니다.",
   },
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
   },
 }
 
