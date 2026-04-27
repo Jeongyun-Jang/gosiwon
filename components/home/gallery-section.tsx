@@ -12,12 +12,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react"
 const PREVIEW_COUNT = 3
 
 const galleryImageSources = [
-  "/images/common/1.jpeg",
   "/images/common/2.png",
-  "/images/common/3.jpeg",
-  "/images/common/4.jpeg",
-  "/images/common/5.jpeg",
-  "/images/common/6.jpeg",
+  "/images/common/3.png",
   "/images/room/1-1.png",
   "/images/room/1-2.png",
   "/images/room/1-3.png",
@@ -244,11 +240,11 @@ export function GallerySection() {
                 </div>
               </div>
               <div className="p-4">
-                <DialogTitle>{galleryImages[selectedIndex].title}</DialogTitle>
-                <DialogDescription className="mt-2">
+                <DialogTitle className="sr-only">{galleryImages[selectedIndex].title}</DialogTitle>
+                <DialogDescription className="sr-only">
                   {galleryImages[selectedIndex].alt}
                 </DialogDescription>
-                <div className="mt-2 text-sm text-stone-600 text-center">
+                <div className="text-sm text-stone-600 text-center">
                   {selectedIndex + 1} / {galleryImages.length}
                 </div>
               </div>

@@ -7,24 +7,41 @@ interface TooltipProps {
     content: React.ReactNode
     children: React.ReactNode
     className?: string
+    alwaysVisible?: boolean
 }
 
-export function SimpleTooltip({ content, children, className }: TooltipProps) {
-    const [isVisible, setIsVisible] = React.useState(false)
+const tooltipBubbleClass =
+    "absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 text-xs text-white bg-black rounded shadow-lg whitespace-nowrap z-50 pointer-events-none"
+
+function TooltipBubble({ content }: { content: React.ReactNode }) {
+    return (
+        <div className={tooltipBubbleClass}>
+            {content}
+            <div className="absolute top-full left-1/2 -translate-x-1/2 -mt-1 border-4 border-transparent border-t-black" />
+        </div>
+    )
+}
+
+export function SimpleTooltip({ content, children, className, alwaysVisible = false }: TooltipProps) {
+    const [isHovered, setIsHovered] = React.useState(false)
+
+    if (alwaysVisible) {
+        return (
+            <div className={cn("relative inline-block", className)}>
+                {children}
+                <TooltipBubble content={content} />
+            </div>
+        )
+    }
 
     return (
         <div
             className={cn("relative inline-block", className)}
-            onMouseEnter={() => setIsVisible(true)}
-            onMouseLeave={() => setIsVisible(false)}
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
         >
             {children}
-            {isVisible && (
-                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 text-xs text-white bg-black rounded shadow-lg whitespace-nowrap z-50">
-                    {content}
-                    <div className="absolute top-full left-1/2 -translate-x-1/2 -mt-1 border-4 border-transparent border-t-black" />
-                </div>
-            )}
+            {isHovered && <TooltipBubble content={content} />}
         </div>
     )
 }

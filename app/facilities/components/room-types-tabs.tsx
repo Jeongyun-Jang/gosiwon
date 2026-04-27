@@ -111,9 +111,9 @@ export function RoomTypesTabs() {
               </button>
             )
 
-            if (tab.tooltip) {
+            if (tab.tooltip && activeTab === tab.value) {
               return (
-                <SimpleTooltip key={tab.value} content={t(tab.tooltip)}>
+                <SimpleTooltip key={tab.value} content={t(tab.tooltip)} alwaysVisible>
                   {button}
                 </SimpleTooltip>
               )
