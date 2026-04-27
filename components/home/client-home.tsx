@@ -4,6 +4,7 @@ import { MainCarousel } from "@/components/home/main-carousel"
 import { KeywordsSection } from "@/components/home/keywords-section"
 import { CommonFacilitiesSection } from "@/components/home/common-facilities-section"
 import { RoomTypesTabs } from "@/app/facilities/components/room-types-tabs"
+import { GallerySection } from "@/app/facilities/components/gallery-section"
 
 import { IntroCardsSection } from "@/components/home/intro-cards-section"
 import { DirectionsSection } from "@/components/home/directions-section"
@@ -11,7 +12,6 @@ import { FAQSection } from "@/components/home/faq-section"
 import { StructuredData } from "@/components/structured-data"
 import { Reveal } from "@/components/reveal"
 import { useTranslation } from "react-i18next"
-import { GallerySection } from "./gallery-section"
 
 type JsonLd = Record<string, unknown>
 
@@ -46,7 +46,7 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
               <Reveal key={idx} variant="up" delay={idx * 120} duration={900}>
                 <div className="flex flex-col md:flex-row md:items-start gap-6 md:gap-12">
                   <div className="md:w-32 shrink-0">
-                    <span className="block text-4xl md:text-6xl font-bold text-accent/90 tracking-tight leading-none">
+                    <span className="block text-4xl md:text-5xl font-bold text-accent/90 tracking-tight leading-none">
                       {String(idx + 1).padStart(2, "0")}
                     </span>
                     <span className="block w-12 h-px bg-neutral-300 mt-5" />

@@ -184,37 +184,42 @@ export function GallerySection() {
       </section>
 
       <Dialog open={isOpen} onOpenChange={setIsOpen}>
-        <DialogContent className="max-w-4xl w-full p-0">
+        <DialogContent className="max-w-4xl w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] p-0 gap-0 max-h-[95vh] sm:max-h-[90vh] flex flex-col overflow-hidden">
           {selectedIndex !== null && (
-            <div className="relative">
-              <Button
-                variant="ghost"
-                size="icon"
-                className="absolute left-2 top-1/2 -translate-y-1/2 z-10 bg-black/50 hover:bg-black/70 text-white"
-                onClick={goToPrevious}
-                aria-label={t("ui.prev_image")}
-              >
-                <ChevronLeft className="h-6 w-6" />
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="absolute right-2 top-1/2 -translate-y-1/2 z-10 bg-black/50 hover:bg-black/70 text-white"
-                onClick={goToNext}
-                aria-label={t("ui.next_image")}
-              >
-                <ChevronRight className="h-6 w-6" />
-              </Button>
-              <div className="relative aspect-video bg-stone-200">
+            <>
+              <DialogTitle className="sr-only">{galleryImages[selectedIndex].title}</DialogTitle>
+              <DialogDescription className="sr-only">
+                {galleryImages[selectedIndex].alt}
+              </DialogDescription>
+              <div className="relative flex-1 min-h-0 bg-stone-200">
                 <Image
                   src={galleryImages[selectedIndex].src}
                   alt={galleryImages[selectedIndex].alt}
                   fill
+                  sizes="(max-width: 768px) 100vw, 80vw"
                   className="object-contain"
                 />
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="absolute left-1 sm:left-2 top-1/2 -translate-y-1/2 z-10 h-9 w-9 sm:h-10 sm:w-10 bg-black/50 hover:bg-black/70 text-white"
+                  onClick={goToPrevious}
+                  aria-label={t("ui.prev_image")}
+                >
+                  <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
+                </Button>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="absolute right-1 sm:right-2 top-1/2 -translate-y-1/2 z-10 h-9 w-9 sm:h-10 sm:w-10 bg-black/50 hover:bg-black/70 text-white"
+                  onClick={goToNext}
+                  aria-label={t("ui.next_image")}
+                >
+                  <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
+                </Button>
               </div>
               {/* 전체 이미지 썸네일 스트립 - 클릭시 해당 이미지로 이동 */}
-              <div className="p-3 border-t border-stone-200 bg-stone-50">
+              <div className="shrink-0 p-2 sm:p-3 border-t border-stone-200 bg-stone-50">
                 <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-thin">
                   {galleryImages.map((image, index) => (
                     <button
@@ -222,7 +227,7 @@ export function GallerySection() {
                       type="button"
                       onClick={() => setSelectedIndex(index)}
                       className={cn(
-                        "relative shrink-0 w-16 h-16 rounded-md overflow-hidden border-2 transition-colors",
+                        "relative shrink-0 w-12 h-12 sm:w-16 sm:h-16 rounded-md overflow-hidden border-2 transition-colors",
                         selectedIndex === index
                           ? "border-blue-900 ring-2 ring-blue-900/30"
                           : "border-transparent hover:border-stone-300"
@@ -239,16 +244,10 @@ export function GallerySection() {
                   ))}
                 </div>
               </div>
-              <div className="p-4">
-                <DialogTitle className="sr-only">{galleryImages[selectedIndex].title}</DialogTitle>
-                <DialogDescription className="sr-only">
-                  {galleryImages[selectedIndex].alt}
-                </DialogDescription>
-                <div className="text-sm text-stone-600 text-center">
-                  {selectedIndex + 1} / {galleryImages.length}
-                </div>
+              <div className="shrink-0 px-4 py-2 sm:py-3 text-xs sm:text-sm text-stone-600 text-center">
+                {selectedIndex + 1} / {galleryImages.length}
               </div>
-            </div>
+            </>
           )}
         </DialogContent>
       </Dialog>

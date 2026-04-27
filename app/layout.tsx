@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US", "ja_JP", "zh_CN"],
     images: [
       {
-        url: "/images/main/main-01.png",
+        url: "/images/room/1-1.png",
         width: 1200,
         height: 630,
         alt: "Elivingtel — Seocho Station Goshiwon, Gangnam, Seoul",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     title: "Elivingtel | Seocho Station Goshiwon · Gangnam Short-Stay",
     description:
       "1-min from Seocho Stn. Private rooms in Gangnam, Seoul. Multilingual support: EN / JA / ZH / KO.",
-    images: ["/images/main/main-01.png"],
+    images: ["/images/room/1-1.png"],
   },
   robots: {
     index: true,
