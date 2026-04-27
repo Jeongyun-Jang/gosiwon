@@ -30,13 +30,14 @@ export function FloatingContactButton() {
 
   return (
     <>
-      {isOpen && (
-        <div
-          onClick={() => setIsOpen(false)}
-          className="fixed inset-0 z-40 bg-blue/30 md:hidden"
-          aria-hidden="true"
-        />
-      )}
+      <div
+        onClick={() => setIsOpen(false)}
+        className={cn(
+          "fixed inset-0 z-40 bg-black/20 backdrop-blur-sm transition-opacity duration-300",
+          isOpen ? "opacity-100" : "pointer-events-none opacity-0"
+        )}
+        aria-hidden="true"
+      />
 
       <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3 md:bottom-8 md:right-8">
         {isOpen && (
