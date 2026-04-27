@@ -44,8 +44,7 @@ export function MainCarousel() {
       subtitle: t("carousel.slide4.subtitle"),
     },
     {
-            src: "/images/main/main-03.png",
-
+      src: "/images/main/main-03.png",
       alt: t("carousel.slide5.alt"),
       title: t("carousel.slide5.title"),
       subtitle: t("carousel.slide5.subtitle"),
@@ -76,8 +75,8 @@ export function MainCarousel() {
             return (
               <CarouselItem key={index} className="pl-0 relative">
                 <div className="relative w-full h-[560px] md:h-[640px] lg:h-[720px] overflow-hidden">
-                  {/* Mobile: white gradient background (image hidden) */}
-                  <div className="absolute inset-0 md:hidden bg-gradient-to-r from-neutral-100 via-neutral-50 to-white" />
+                  {/* Mobile: solid accent background (image hidden) */}
+                  <div className="absolute inset-0 md:hidden bg-accent/10" />
 
                   <Image
                     src={image.src}
@@ -126,7 +125,7 @@ export function MainCarousel() {
                             <Button
                               variant="outline"
                               size="lg"
-                              className="w-full sm:w-auto bg-transparent md:bg-white/10 border-neutral-300 md:border-white/30 text-neutral-900 md:text-white hover:bg-neutral-900 md:hover:bg-white hover:text-white md:hover:text-neutral-900 backdrop-blur-md"
+                              className="bg-white w-full sm:w-auto bg-transparent md:bg-white/10 border-neutral-300 md:border-white/30 text-neutral-900 md:text-white hover:bg-neutral-900 md:hover:bg-white hover:text-white md:hover:text-neutral-900 backdrop-blur-md"
                             >
                               <Phone className="h-4 w-4" />
                               010-3204-4961
