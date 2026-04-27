@@ -1,11 +1,20 @@
 import Script from "next/script"
 
-export function StructuredData({ data }: { data: object }) {
+type JsonLd = Record<string, unknown>
+
+export function StructuredData({ data }: { data: JsonLd | JsonLd[] }) {
+  const items = Array.isArray(data) ? data : [data]
   return (
-    <Script
-      id="structured-data"
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
-    />
+    <>
+      {items.map((item, idx) => (
+        <Script
+          key={idx}
+          id={`structured-data-${idx}`}
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(item) }}
+        />
+      ))}
+    </>
   )
 }

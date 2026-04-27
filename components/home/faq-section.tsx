@@ -2,9 +2,8 @@
 
 import { useState } from "react"
 import { useTranslation } from "react-i18next"
-import { Plus, MessageCircle, Phone } from "lucide-react"
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
+import { Plus } from "lucide-react"
+import { Reveal } from "@/components/reveal"
 
 export function FAQSection() {
   const { t } = useTranslation()
@@ -26,39 +25,27 @@ export function FAQSection() {
     <section className="section surface">
       <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-14">
-          {/* Left column — heading + CTA */}
-          <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
+          {/* Left column — heading */}
+          <Reveal variant="left" className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
             <span className="eyebrow mb-4">FAQ</span>
             <h2 className="section-title mt-4 mb-5 text-balance">
               {t("faq.title")}
             </h2>
-            <p className="section-subtitle mb-8">
-              궁금한 점은 언제든 문의해 주세요. 빠르게 답변 드립니다.
+            <p className="section-subtitle">
+              {t("home_extras.faq_subtitle")}
             </p>
-            <div className="flex flex-col sm:flex-row lg:flex-col gap-3 max-w-sm">
-              <a href="tel:01032044961">
-                <Button variant="cta" className="w-full">
-                  <Phone className="h-4 w-4" />
-                  010-3204-4961
-                </Button>
-              </a>
-              <a href="https://pf.kakao.com/_xoDLzX" target="_blank" rel="noopener noreferrer">
-                <Button variant="outline" className="w-full">
-                  <MessageCircle className="h-4 w-4" />
-                  카카오톡 문의
-                </Button>
-              </a>
-            </div>
-          </div>
+          </Reveal>
 
           {/* Right column — FAQ items */}
           <div className="lg:col-span-7">
             <div className="space-y-3">
-              {faqItems.map((item) => {
+              {faqItems.map((item, idx) => {
                 const isOpen = openItems.includes(item.id)
                 return (
-                  <div
+                  <Reveal
                     key={item.id}
+                    variant="up"
+                    delay={80 * idx}
                     className={`bg-white rounded-2xl border transition-all duration-300 ${
                       isOpen
                         ? "border-neutral-900 shadow-card"
@@ -92,7 +79,7 @@ export function FAQSection() {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </Reveal>
                 )
               })}
             </div>

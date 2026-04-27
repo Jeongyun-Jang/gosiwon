@@ -122,11 +122,11 @@
         "title": "公共设施",
         "items": {
             "wifi": { "name": "免费 Wi-Fi", "description": "全室高速上网" },
-            "kitchen": { "name": "厨房/餐饮", "description": "米饭·泡菜·方便面·咖啡免费" },
+            "kitchen": { "name": "厨房/餐饮", "description": "米饭·泡菜 免费" },
+            "shower": { "name": "公用淋浴间", "description": "宽敞洁净的淋浴空间" },
             "laundry": { "name": "洗衣设施", "description": "洗衣机·烘干机·洗涤剂提供" },
-            "convenience": { "name": "便利设施", "description": "饮水机·微波炉配备" },
-            "full_option": { "name": "全套设施", "description": "床铺·冰箱·书桌配备" },
-            "security": { "name": "保安/安全", "description": "24小时CCTV·数字门锁" }
+            "hvac": { "name": "冷暖空调", "description": "空调·暖气完备" },
+            "fire": { "name": "消防安全", "description": "感应器·应急灯·喷淋系统" }
         }
     },
     "home": {
@@ -413,5 +413,54 @@
             "subtitle": "快速介绍您想要的房型",
             "alt": "江南短期住宿Elivingtel厨房照片"
         }
+    },
+    "ui": {
+        "show_more": "查看更多",
+        "prev_image": "上一张",
+        "next_image": "下一张",
+        "room_image_alt": "客房图片 {{index}}"
+    },
+    "page_about": {
+        "hero_subtitle": "位于瑞草中心，步行可达公共机构与生活便利设施，热情欢迎外国客人，安全舒适的住宿。",
+        "cta_title": "有疑问，欢迎随时咨询",
+        "cta_description": "电话或KakaoTalk快速回复。",
+        "cta_contact_link": "前往咨询页面"
+    },
+    "page_facilities_gallery": {
+        "title": "客房照片一览",
+        "subtitle": "通过真实客房照片提前感受氛围。"
+    },
+    "room_card": {
+        "private_shower": "独立淋浴",
+        "shared_shower": "共用淋浴",
+        "currency_unit": "韩元",
+        "badge_popular": "人气",
+        "badge_lowest_price": "最低价",
+        "daily_from": "1日起"
+    },
+    "home_extras": {
+        "common_facilities_subtitle": "生活所需一应俱全，入住第一天就舒适自在。",
+        "intro_cards_subtitle": "瑞草中心，价格合理，热情欢迎外国客人的舒适住宿。",
+        "faq_subtitle": "有疑问，欢迎随时咨询。",
+        "directions_detail_button": "详细路线",
+        "carousel_location_badge": "瑞草站1号出口步行1分钟",
+        "carousel_cta_inquiry": "立即咨询"
+    },
+    "home_gallery": {
+        "images": [
+            { "title": "厨房 1", "alt": "瑞草站考试院共用厨房内部" },
+            { "title": "厨房 2", "alt": "江南短期住宿Elivingtel共用厨房照片" },
+            { "title": "厨房 3", "alt": "瑞草站外国人住宿Livingtel共用厨房内部" },
+            { "title": "厨房 4", "alt": "瑞草站考试院厨房设施" },
+            { "title": "厨房 5", "alt": "江南短期住宿Elivingtel厨房照片" },
+            { "title": "厨房 6", "alt": "瑞草站考试院共用厨房内部照片" },
+            { "title": "客房 1", "alt": "瑞草站考试院私人房间内部" },
+            { "title": "客房 2", "alt": "江南短期住宿Elivingtel房间照片" },
+            { "title": "客房 3", "alt": "瑞草站外国人住宿Livingtel内部" },
+            { "title": "客房 4", "alt": "瑞草站考试院客房内部" },
+            { "title": "客房 5", "alt": "江南短期住宿Elivingtel私人房间照片" },
+            { "title": "客房 7", "alt": "瑞草站考试院Livingtel房间内部" },
+            { "title": "客房 8", "alt": "江南短期住宿Elivingtel客房照片" }
+        ]
     }
 }

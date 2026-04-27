@@ -2,25 +2,36 @@
 
 import * as React from "react"
 import Image from "next/image"
+import { useTranslation } from "react-i18next"
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
 import { ChevronLeft, ChevronRight, Camera } from "lucide-react"
 
 const INITIAL_VISIBLE_COUNT = 9
 
-const galleryImages = [
-  { src: "/images/room/1-1.jpeg", alt: "객실 이미지 1", title: "객실 1" },
-  { src: "/images/room/1-2.jpeg", alt: "객실 이미지 2", title: "객실 2" },
-  { src: "/images/room/1-3.jpeg", alt: "객실 이미지 3", title: "객실 3" },
-  { src: "/images/room/1-5.jpeg", alt: "객실 이미지 5", title: "객실 5" },
-  { src: "/images/room/1-7.jpeg", alt: "객실 이미지 7", title: "객실 7" },
-  { src: "/images/room/1-8.jpeg", alt: "객실 이미지 8", title: "객실 8" },
+const galleryImageSources = [
+  { src: "/images/room/1-1.png", index: 1 },
+  { src: "/images/room/1-2.png", index: 2 },
+  { src: "/images/room/1-3.png", index: 3 },
+  { src: "/images/room/1-5.png", index: 5 },
+  { src: "/images/room/1-7.png", index: 7 },
+  { src: "/images/room/1-8.png", index: 8 },
 ]
 
 export function GallerySection() {
+  const { t } = useTranslation()
   const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
   const [isOpen, setIsOpen] = React.useState(false)
   const [showAll, setShowAll] = React.useState(false)
+
+  const galleryImages = React.useMemo(
+    () =>
+      galleryImageSources.map((image) => ({
+        src: image.src,
+        alt: t("ui.room_image_alt", { index: image.index }),
+      })),
+    [t]
+  )
 
   const visibleImages = showAll ? galleryImages : galleryImages.slice(0, INITIAL_VISIBLE_COUNT)
   const hasMore = galleryImages.length > INITIAL_VISIBLE_COUNT
@@ -38,14 +49,14 @@ export function GallerySection() {
   const goToPrevious = React.useCallback(() => {
     setSelectedIndex((prev) => {
       if (prev === null) return null
-      return prev === 0 ? galleryImages.length - 1 : prev - 1
+      return prev === 0 ? galleryImageSources.length - 1 : prev - 1
     })
   }, [])
 
   const goToNext = React.useCallback(() => {
     setSelectedIndex((prev) => {
       if (prev === null) return null
-      return prev === galleryImages.length - 1 ? 0 : prev + 1
+      return prev === galleryImageSources.length - 1 ? 0 : prev + 1
     })
   }, [])
 
@@ -68,9 +79,9 @@ export function GallerySection() {
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-10 md:mb-14">
             <span className="eyebrow mb-4">Gallery</span>
-            <h2 className="section-title mt-4 mb-3 text-balance">사진으로 보는 객실</h2>
+            <h2 className="section-title mt-4 mb-3 text-balance">{t("page_facilities_gallery.title")}</h2>
             <p className="section-subtitle mx-auto">
-              실제 객실 사진을 통해 분위기를 미리 확인하세요.
+              {t("page_facilities_gallery.subtitle")}
             </p>
           </div>
 
@@ -99,7 +110,7 @@ export function GallerySection() {
           {hasMore && !showAll && (
             <div className="mt-10 md:mt-12 text-center">
               <Button onClick={() => setShowAll(true)} variant="outline" size="lg">
-                더보기
+                {t("ui.show_more")}
               </Button>
             </div>
           )}
@@ -110,24 +121,6 @@ export function GallerySection() {
         <DialogContent className="max-w-5xl w-full p-0 bg-accent/10 border-none">
           {selectedIndex !== null && (
             <div className="relative">
-              <Button
-                variant="ghost"
-                size="icon"
-                className="absolute left-3 top-1/2 -translate-y-1/2 z-10 bg-white/10 hover:bg-white/20 text-white backdrop-blur"
-                onClick={goToPrevious}
-                aria-label="이전 이미지"
-              >
-                <ChevronLeft className="h-6 w-6" />
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="absolute right-3 top-1/2 -translate-y-1/2 z-10 bg-white/10 hover:bg-white/20 text-white backdrop-blur"
-                onClick={goToNext}
-                aria-label="다음 이미지"
-              >
-                <ChevronRight className="h-6 w-6" />
-              </Button>
               <div className="relative aspect-video bg-black">
                 <Image
                   src={galleryImages[selectedIndex].src}
@@ -135,14 +128,26 @@ export function GallerySection() {
                   fill
                   className="object-contain"
                 />
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="absolute left-3 top-1/2 -translate-y-1/2 z-10 bg-white/10 hover:bg-white/20 text-white backdrop-blur"
+                  onClick={goToPrevious}
+                  aria-label={t("ui.prev_image")}
+                >
+                  <ChevronLeft className="h-6 w-6" />
+                </Button>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 z-10 bg-white/10 hover:bg-white/20 text-white backdrop-blur"
+                  onClick={goToNext}
+                  aria-label={t("ui.next_image")}
+                >
+                  <ChevronRight className="h-6 w-6" />
+                </Button>
               </div>
               <div className="p-5 md:p-6 text-white">
-                <DialogTitle className="text-lg font-bold">
-                  {galleryImages[selectedIndex].title}
-                </DialogTitle>
-                <DialogDescription className="mt-1 text-sm text-white/60">
-                  {galleryImages[selectedIndex].alt}
-                </DialogDescription>
                 <div className="mt-3 text-xs text-white/40 tracking-wide">
                   {selectedIndex + 1} / {galleryImages.length}
                 </div>

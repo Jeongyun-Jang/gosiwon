@@ -123,11 +123,11 @@
         "title": "공용시설",
         "items": {
             "wifi": { "name": "무료 Wi-Fi", "description": "전체실 고속 인터넷" },
-            "kitchen": { "name": "주방/식사", "description": "밥·김치·라면·커피 무료" },
+            "kitchen": { "name": "주방/식사", "description": "밥·김치 무료" },
+            "shower": { "name": "공용 샤워실", "description": "넓고 청결한 샤워 공간" },
             "laundry": { "name": "세탁시설", "description": "세탁기·건조기·세제 제공" },
-            "convenience": { "name": "편의시설", "description": "정수기·전자레인지 구비" },
-            "full_option": { "name": "풀옵션", "description": "침대·냉장고·책상 구비" },
-            "security": { "name": "방범/안전", "description": "24시간 CCTV·디지털 도어락·스프링클러 완비" }
+            "hvac": { "name": "냉·난방", "description": "에어컨·난방 완비" },
+            "fire": { "name": "화재안전", "description": "감지기·비상등·스프링클러" }
         }
     },
     "home": {
@@ -377,5 +377,54 @@
             "subtitle": "원하는 타입의 객실 빠른 안내 가능",
             "alt": "강남 단기숙소 Elivingtel 주방 사진"
         }
+    },
+    "ui": {
+        "show_more": "더보기",
+        "prev_image": "이전 이미지",
+        "next_image": "다음 이미지",
+        "room_image_alt": "객실 이미지 {{index}}"
+    },
+    "page_about": {
+        "hero_subtitle": "서초의 중심에서 공공기관·생활 편의 시설을 도보권에 두고, 외국인 손님까지 환영하는 안전하고 편안한 숙소.",
+        "cta_title": "궁금한 점, 편하게 물어봐 주세요",
+        "cta_description": "전화 또는 카카오톡으로 빠르게 답변드립니다.",
+        "cta_contact_link": "상담 페이지 가기"
+    },
+    "page_facilities_gallery": {
+        "title": "사진으로 보는 객실",
+        "subtitle": "실제 객실 사진을 통해 분위기를 미리 확인하세요."
+    },
+    "room_card": {
+        "private_shower": "개별 샤워실",
+        "shared_shower": "공용 샤워실",
+        "currency_unit": "원",
+        "badge_popular": "인기",
+        "badge_lowest_price": "최저가",
+        "daily_from": "1일~"
+    },
+    "home_extras": {
+        "common_facilities_subtitle": "일상에 필요한 모든 것이 갖춰진, 입주 첫날부터 편안한 공간.",
+        "intro_cards_subtitle": "서초의 중심, 합리적인 가격, 그리고 외국인까지 환영하는 편안한 숙소.",
+        "faq_subtitle": "궁금한 점은 언제든 문의해 주세요.",
+        "directions_detail_button": "자세한 길찾기",
+        "carousel_location_badge": "서초역 1번 출구 도보 1분",
+        "carousel_cta_inquiry": "상담 문의하기"
+    },
+    "home_gallery": {
+        "images": [
+            { "title": "주방 1", "alt": "서초역 고시원 공용 주방 내부 모습" },
+            { "title": "주방 2", "alt": "강남 단기숙소 Elivingtel 공용 주방 사진" },
+            { "title": "주방 3", "alt": "서초역 외국인 숙소 리빙텔 공용 주방 내부" },
+            { "title": "주방 4", "alt": "서초역 고시원 주방 시설 모습" },
+            { "title": "주방 5", "alt": "강남 단기숙소 Elivingtel 주방 사진" },
+            { "title": "주방 6", "alt": "서초역 고시원 공용 주방 내부 사진" },
+            { "title": "객실 1", "alt": "서초역 고시원 개인실 내부 모습" },
+            { "title": "객실 2", "alt": "강남 단기숙소 Elivingtel 방 사진" },
+            { "title": "객실 3", "alt": "서초역 외국인 숙소 리빙텔 내부" },
+            { "title": "객실 4", "alt": "서초역 고시원 객실 내부 모습" },
+            { "title": "객실 5", "alt": "강남 단기숙소 Elivingtel 개인실 사진" },
+            { "title": "객실 7", "alt": "서초역 고시원 리빙텔 방 내부" },
+            { "title": "객실 8", "alt": "강남 단기숙소 Elivingtel 객실 사진" }
+        ]
     }
 }

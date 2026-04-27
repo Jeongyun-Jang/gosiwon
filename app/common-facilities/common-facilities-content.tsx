@@ -10,6 +10,7 @@ import {
   AirVent,
   Sparkles,
 } from "lucide-react"
+import { Reveal } from "@/components/reveal"
 
 export function CommonFacilitiesContent() {
   const { t } = useTranslation()

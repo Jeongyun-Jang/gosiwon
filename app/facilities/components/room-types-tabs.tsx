@@ -8,49 +8,40 @@ import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { SimpleTooltip } from "@/components/ui/simple-tooltip"
 import { Check, ArrowRight } from "lucide-react"
+import { Reveal } from "@/components/reveal"
 
 const roomTypes = [
   {
     key: "shower_window_1",
     price: "450,000",
-    period: "1개월",
     type: "shower",
-    day: "1일~",
-    image: "/images/room/1-1.jpeg",
-    badge: "인기",
+    image: "/images/room/1-1.png",
+    badgeKey: "room_card.badge_popular",
   },
   {
     key: "shower_small_window_2",
     price: "400,000",
-    period: "1개월",
     type: "shower",
-    day: "1일~",
-    image: "/images/room/1-2.jpeg",
+    image: "/images/room/1-2.png",
   },
   {
     key: "shower_corridor_1",
     price: "400,000",
-    period: "1개월",
     type: "shower",
-    day: "1일~",
-    image: "/images/room/1-3.jpeg",
+    image: "/images/room/1-3.png",
   },
   {
     key: "mini_window",
     price: "350,000",
-    period: "1개월",
     type: "mini",
-    day: "1일~",
-    image: "/images/room/1-5.jpeg",
+    image: "/images/room/1-5.png",
   },
   {
     key: "mini_corridor",
     price: "300,000",
-    period: "1개월",
     type: "mini",
-    day: "1일~",
-    image: "/images/room/1-7.jpeg",
-    badge: "최저가",
+    image: "/images/room/1-7.png",
+    badgeKey: "room_card.badge_lowest_price",
   },
 ] as const
 
@@ -59,11 +50,9 @@ type ActiveTab = "all" | "shower" | "mini"
 type RoomType = {
   key: string
   price: string
-  period: string
   type: "shower" | "mini"
-  day: string
   image: string
-  badge?: string
+  badgeKey?: string
 }
 
 type TabConfig = {
@@ -96,12 +85,12 @@ export function RoomTypesTabs() {
 
   return (
     <section className="section">
-      <div className="text-center max-w-2xl mx-auto mb-12 md:mb-14">
+      <Reveal variant="up" className="text-center max-w-2xl mx-auto mb-12 md:mb-14">
         <span className="eyebrow mb-4">Rooms & Pricing</span>
         <h2 className="section-title mt-4 mb-4 text-balance">{t("pricing.title")}</h2>
         <p className="section-subtitle mx-auto mb-2">{t("pricing.range")}</p>
         <p className="text-sm text-neutral-500">{t("pricing.daily_price")}</p>
-      </div>
+      </Reveal>
 
       <div className="flex justify-center mb-10 md:mb-12">
         <div className="inline-flex p-1.5 bg-neutral-100 rounded-full items-center gap-1">
@@ -148,9 +137,12 @@ export function RoomTypesTabs() {
           )
 
           return (
-            <article
-              key={index}
-              className="group rounded-3xl overflow-hidden bg-white border border-neutral-200/80 shadow-soft flex flex-col"
+            <Reveal
+              as="article"
+              key={`${activeTab}-${index}`}
+              variant="up"
+              delay={80 * index}
+              className="group rounded-3xl overflow-hidden bg-white border border-neutral-200/80 shadow-soft flex flex-col hover-lift"
             >
               <div className="aspect-[4/3] bg-neutral-100 relative overflow-hidden">
                 <Image
@@ -160,13 +152,13 @@ export function RoomTypesTabs() {
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover img-hover"
                 />
-                {room.badge && (
+                {room.badgeKey && (
                   <span className="absolute top-4 left-4 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white text-neutral-900 shadow-soft">
-                    {room.badge}
+                    {t(room.badgeKey)}
                   </span>
                 )}
                 <div className="absolute top-4 right-4 inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-black/40 text-white backdrop-blur">
-                  {room.type === "shower" ? "개별 샤워실" : "공용 샤워실"}
+                  {room.type === "shower" ? t("room_card.private_shower") : t("room_card.shared_shower")}
                 </div>
               </div>
               <div className="flex flex-col flex-1 p-6 md:p-7">
@@ -182,7 +174,7 @@ export function RoomTypesTabs() {
                   <span className="text-3xl font-bold text-neutral-900 tracking-tight">
                     {room.price}
                   </span>
-                  <span className="text-sm text-neutral-500">원 / {room.period}</span>
+                  <span className="text-sm text-neutral-500">{t("room_card.currency_unit")} / {t("pricing.period_monthly")}</span>
                 </div>
                 <ul className="space-y-2.5 mb-6 flex-1">
                   {features.map(([key, feature]) => (
@@ -201,7 +193,7 @@ export function RoomTypesTabs() {
                   </Button>
                 </Link>
               </div>
-            </article>
+            </Reveal>
           )
         })}
       </div>

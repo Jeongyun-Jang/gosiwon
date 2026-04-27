@@ -128,11 +128,11 @@
         "title": "共用施設",
         "items": {
             "wifi": { "name": "無料Wi‑Fi", "description": "全室高速インターネット" },
-            "kitchen": { "name": "キッチン/食事", "description": "ご飯・キムチ・ラーメン・コーヒー無料" },
+            "kitchen": { "name": "キッチン/食事", "description": "ご飯・キムチ 無料" },
+            "shower": { "name": "共用シャワー室", "description": "広く清潔なシャワー空間" },
             "laundry": { "name": "洗濯設備", "description": "洗濯機・乾燥機・洗剤提供" },
-            "convenience": { "name": "便利設備", "description": "浄水器・電子レンジ完備" },
-            "full_option": { "name": "フルオプション", "description": "ベッド・冷蔵庫・机完備" },
-            "security": { "name": "防犯/安全", "description": "24時間CCTV・デジタルドアロック" }
+            "hvac": { "name": "冷暖房", "description": "エアコン・暖房完備" },
+            "fire": { "name": "火災安全", "description": "感知器・非常灯・スプリンクラー" }
         }
     },
     "about": {
@@ -413,5 +413,54 @@
             "subtitle": "希望の客室タイプを迅速にご案内",
             "alt": "江南短期滞在Elivingtelキッチン写真"
         }
+    },
+    "ui": {
+        "show_more": "もっと見る",
+        "prev_image": "前の画像",
+        "next_image": "次の画像",
+        "room_image_alt": "客室画像 {{index}}"
+    },
+    "page_about": {
+        "hero_subtitle": "瑞草の中心で公共機関・生活便利施設を徒歩圏に置き、外国人のお客様も歓迎する安心で快適な宿泊施設。",
+        "cta_title": "ご質問はお気軽にどうぞ",
+        "cta_description": "お電話またはKakaoTalkで素早くお答えします。",
+        "cta_contact_link": "お問い合わせページへ"
+    },
+    "page_facilities_gallery": {
+        "title": "写真で見る客室",
+        "subtitle": "実際の客室写真で雰囲気を事前にご確認ください。"
+    },
+    "room_card": {
+        "private_shower": "個別シャワー",
+        "shared_shower": "共用シャワー",
+        "currency_unit": "ウォン",
+        "badge_popular": "人気",
+        "badge_lowest_price": "最安値",
+        "daily_from": "1日〜"
+    },
+    "home_extras": {
+        "common_facilities_subtitle": "暮らしに必要なものがすべて揃った、入居初日から快適な空間。",
+        "intro_cards_subtitle": "瑞草の中心、リーズナブルな価格、そして外国人も歓迎する快適な宿泊。",
+        "faq_subtitle": "ご不明な点はいつでもお問い合わせください。",
+        "directions_detail_button": "詳しい道順",
+        "carousel_location_badge": "瑞草駅1番出口より徒歩1分",
+        "carousel_cta_inquiry": "お問い合わせ"
+    },
+    "home_gallery": {
+        "images": [
+            { "title": "キッチン 1", "alt": "瑞草駅コシウォン共用キッチンの内部" },
+            { "title": "キッチン 2", "alt": "江南短期宿泊Elivingtel共用キッチン写真" },
+            { "title": "キッチン 3", "alt": "瑞草駅外国人宿泊リビングテル共用キッチン内部" },
+            { "title": "キッチン 4", "alt": "瑞草駅コシウォンキッチン施設" },
+            { "title": "キッチン 5", "alt": "江南短期宿泊Elivingtelキッチン写真" },
+            { "title": "キッチン 6", "alt": "瑞草駅コシウォン共用キッチン内部の写真" },
+            { "title": "客室 1", "alt": "瑞草駅コシウォン個室の内部" },
+            { "title": "客室 2", "alt": "江南短期宿泊Elivingtelの部屋写真" },
+            { "title": "客室 3", "alt": "瑞草駅外国人宿泊リビングテル内部" },
+            { "title": "客室 4", "alt": "瑞草駅コシウォン客室の内部" },
+            { "title": "客室 5", "alt": "江南短期宿泊Elivingtel個室写真" },
+            { "title": "客室 7", "alt": "瑞草駅コシウォンリビングテル部屋内部" },
+            { "title": "客室 8", "alt": "江南短期宿泊Elivingtel客室写真" }
+        ]
     }
 }

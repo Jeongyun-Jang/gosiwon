@@ -5,6 +5,7 @@ import { KakaoMap } from "@/components/kakao-map"
 import { MapPin, Train, Bus, Navigation } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { Reveal } from "@/components/reveal"
 
 export function DirectionsSection() {
   const { t } = useTranslation()
@@ -12,22 +13,22 @@ export function DirectionsSection() {
   return (
     <section className="section bg-white">
       <div className="container">
-        <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+        <Reveal variant="up" className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
           <span className="eyebrow mb-4">Location</span>
           <h2 className="section-title mt-4 mb-4 text-balance">{t("directions.title")}</h2>
           <p className="section-subtitle mx-auto">{t("directions.address")}</p>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-5 md:gap-6">
           {/* Map */}
-          <div className="lg:col-span-3 rounded-3xl overflow-hidden border border-neutral-200/80 shadow-soft bg-white">
+          <Reveal variant="left" className="lg:col-span-3 rounded-3xl overflow-hidden border border-neutral-200/80 shadow-soft bg-white">
             <div className="aspect-[4/3] lg:aspect-auto lg:h-full min-h-[320px]">
               <KakaoMap latitude={37.4915} longitude={127.0094} level={3} />
             </div>
-          </div>
+          </Reveal>
 
           {/* Transport details */}
-          <div className="lg:col-span-2 flex flex-col gap-5 md:gap-6">
+          <Reveal variant="right" delay={120} className="lg:col-span-2 flex flex-col gap-5 md:gap-6">
             <div className="rounded-3xl border border-neutral-200/80 bg-white p-7 md:p-8 shadow-soft">
               <div className="flex items-center gap-3 mb-5">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent">
@@ -65,11 +66,11 @@ export function DirectionsSection() {
               <Link href="/location" className="inline-block mt-6">
                 <Button variant="outline" size="sm" className="group">
                   <Navigation className="h-3.5 w-3.5" />
-                  자세한 길찾기
+                  {t("home_extras.directions_detail_button")}
                 </Button>
               </Link>
             </div>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>

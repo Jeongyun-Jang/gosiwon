@@ -12,7 +12,7 @@ export function ContactCards() {
       {/* Phone */}
       <div className="rounded-3xl bg-accent/10 text-accent p-7 md:p-9 relative overflow-hidden flex flex-col">
         <div className="absolute -top-16 -right-16 w-48 h-48 bg-accent/30 rounded-full blur-3xl" />
-        <div className="relative flex">
+        <div className="relative flex gap-3">
           <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-navy backdrop-blur mb-6">
             <Phone className="h-5 w-5 text-accent-bright" />
           </span>

@@ -10,7 +10,9 @@
       "Bash(curl -s -o /dev/null -w \"common-facilities: %{http_code}\\\\n\" http://localhost:3478/common-facilities)",
       "Bash(curl -s -o /dev/null -w \"location: %{http_code}\\\\n\" http://localhost:3478/location)",
       "Bash(kill bq6bk38a8 *)",
-      "Bash(pkill -f \"next dev -p 3478\")"
+      "Bash(pkill -f \"next dev -p 3478\")",
+      "Bash(node -e \"['ko','en','ja','zh'].forEach\\(l => { try { JSON.parse\\(require\\('fs'\\).readFileSync\\('public/locales/'+l+'/common.json','utf8'\\)\\); console.log\\(l, 'OK'\\); } catch\\(e\\) { console.error\\(l, 'ERR', e.message\\); } }\\)\")",
+      "Bash(pnpm exec *)"
     ]
   }
 }

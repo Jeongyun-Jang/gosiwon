@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next"
 import { Building2, Globe, ShieldCheck, Check, Sparkles, Phone, ArrowRight } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { Reveal } from "@/components/reveal"
 
 export function AboutContent() {
   const { t } = useTranslation()
@@ -15,7 +16,7 @@ export function AboutContent() {
         <div className="absolute -top-40 -left-40 w-96 h-96 bg-accent/20 rounded-full blur-3xl" />
         <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
         <div className="container relative py-20 md:py-28">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl fade-in-up">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-medium tracking-wide mb-6">
               <Sparkles className="h-3.5 w-3.5 text-accent-bright" />
               About Elivingtel
@@ -24,8 +25,7 @@ export function AboutContent() {
               {t("about.title")}
             </h1>
             <p className="text-base md:text-lg text-white/70 leading-relaxed max-w-2xl">
-              서초의 중심에서 공공기관·생활 편의 시설을 도보권에 두고, 외국인 손님까지 환영하는
-              안전하고 편안한 숙소.
+              {t("page_about.hero_subtitle")}
             </p>
           </div>
         </div>
@@ -36,7 +36,7 @@ export function AboutContent() {
         <div className="container">
           <div className="max-w-5xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
-              <div className="md:col-span-4">
+              <Reveal variant="left" className="md:col-span-4">
                 <span className="eyebrow mb-4">01 — Environment</span>
                 <h2 className="text-2xl md:text-3xl font-bold text-neutral-900 mt-4 mb-4 leading-tight">
                   {t("about.environment.title")}
@@ -44,9 +44,9 @@ export function AboutContent() {
                 <p className="text-neutral-500 leading-relaxed">
                   {t("about.environment.description")}
                 </p>
-              </div>
+              </Reveal>
               <div className="md:col-span-8 space-y-5">
-                <div className="rounded-2xl border border-neutral-200/80 bg-white p-6 md:p-7 shadow-soft">
+                <Reveal variant="up" delay={120} className="rounded-2xl border border-neutral-200/80 bg-white p-6 md:p-7 shadow-soft hover-lift">
                   <div className="flex items-center gap-3 mb-3">
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent">
                       <Building2 className="h-5 w-5" />
@@ -58,8 +58,8 @@ export function AboutContent() {
                   <p className="text-neutral-600 leading-relaxed">
                     {t("about.environment.public.body")}
                   </p>
-                </div>
-                <div className="rounded-2xl border border-neutral-200/80 bg-white p-6 md:p-7 shadow-soft">
+                </Reveal>
+                <Reveal variant="up" delay={200} className="rounded-2xl border border-neutral-200/80 bg-white p-6 md:p-7 shadow-soft hover-lift">
                   <div className="flex items-center gap-3 mb-3">
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent">
                       <Sparkles className="h-5 w-5" />
@@ -71,7 +71,7 @@ export function AboutContent() {
                   <p className="text-neutral-600 leading-relaxed">
                     {t("about.environment.life.body")}
                   </p>
-                </div>
+                </Reveal>
               </div>
             </div>
           </div>
@@ -83,14 +83,14 @@ export function AboutContent() {
         <div className="container">
           <div className="max-w-5xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
-              <div className="md:col-span-4">
+              <Reveal variant="left" className="md:col-span-4">
                 <span className="eyebrow mb-4">02 — Global</span>
                 <h2 className="text-2xl md:text-3xl font-bold text-neutral-900 mt-4 mb-4 leading-tight">
                   {t("about.global.title")}
                 </h2>
-              </div>
-              <div className="md:col-span-8">
-                <div className="rounded-2xl bg-white border border-neutral-200/80 p-7 md:p-8 shadow-soft">
+              </Reveal>
+              <Reveal variant="right" delay={120} className="md:col-span-8">
+                <div className="rounded-2xl bg-white border border-neutral-200/80 p-7 md:p-8 shadow-soft hover-lift">
                   <div className="flex items-center gap-3 mb-5">
                     <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-accent text-white">
                       <Globe className="h-5 w-5" />
@@ -105,7 +105,7 @@ export function AboutContent() {
                     {t("about.global.body")}
                   </p>
                 </div>
-              </div>
+              </Reveal>
             </div>
           </div>
         </div>
@@ -116,7 +116,7 @@ export function AboutContent() {
         <div className="container">
           <div className="max-w-5xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
-              <div className="md:col-span-4">
+              <Reveal variant="left" className="md:col-span-4">
                 <span className="eyebrow mb-4">03 — Safety</span>
                 <h2 className="text-2xl md:text-3xl font-bold text-neutral-900 mt-4 mb-4 leading-tight">
                   {t("about.security.title")}
@@ -124,8 +124,8 @@ export function AboutContent() {
                 <p className="text-neutral-500 leading-relaxed">
                   {t("about.security.description")}
                 </p>
-              </div>
-              <div className="md:col-span-8">
+              </Reveal>
+              <Reveal variant="right" delay={120} className="md:col-span-8">
                 <div className="rounded-2xl bg-slate-900 text-white p-7 md:p-9 relative overflow-hidden">
                   <div className="absolute -top-20 -right-20 w-64 h-64 bg-accent/20 rounded-full blur-3xl" />
                   <div className="relative">
@@ -146,7 +146,7 @@ export function AboutContent() {
                     </ul>
                   </div>
                 </div>
-              </div>
+              </Reveal>
             </div>
           </div>
         </div>
@@ -155,11 +155,11 @@ export function AboutContent() {
       {/* CTA */}
       <section className="section-tight bg-white border-t border-neutral-100">
         <div className="container">
-          <div className="rounded-3xl bg-gradient-to-br from-neutral-100 to-neutral-50 p-8 md:p-14 text-center max-w-4xl mx-auto">
+          <Reveal variant="up" className="rounded-3xl bg-gradient-to-br from-neutral-100 to-neutral-50 p-8 md:p-14 text-center max-w-4xl mx-auto">
             <h3 className="text-2xl md:text-3xl font-bold text-neutral-900 mb-3 text-balance">
-              궁금한 점, 편하게 물어봐 주세요
+              {t("page_about.cta_title")}
             </h3>
-            <p className="text-neutral-500 mb-7">전화 또는 카카오톡으로 빠르게 답변드립니다.</p>
+            <p className="text-neutral-500 mb-7">{t("page_about.cta_description")}</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href="tel:01032044961">
                 <Button variant="cta" size="lg">
@@ -169,12 +169,12 @@ export function AboutContent() {
               </a>
               <Link href="/contact">
                 <Button variant="outline" size="lg" className="group">
-                  상담 페이지 가기
+                  {t("page_about.cta_contact_link")}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </Button>
               </Link>
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
     </div>

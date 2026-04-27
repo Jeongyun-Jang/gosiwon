@@ -3,6 +3,7 @@
 import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
+import { useTranslation } from "react-i18next"
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
@@ -10,37 +11,49 @@ import { ChevronLeft, ChevronRight } from "lucide-react"
 
 const PREVIEW_COUNT = 3
 
-const galleryImages = [
-  { src: "/images/common/1.jpeg", alt: "서초역 고시원 공용 주방 내부 모습", title: "주방 1"},
-  { src: "/images/common/2.jpeg", alt: "강남 단기숙소 Elivingtel 공용 주방 사진", title: "주방 2"},
-  { src: "/images/common/3.jpeg", alt: "서초역 외국인 숙소 리빙텔 공용 주방 내부", title: "주방 3"},
-  { src: "/images/common/4.jpeg", alt: "서초역 고시원 주방 시설 모습", title: "주방 4"},
-  { src: "/images/common/5.jpeg", alt: "강남 단기숙소 Elivingtel 주방 사진", title: "주방 5"},
-  { src: "/images/common/6.jpeg", alt: "서초역 고시원 공용 주방 내부 사진", title: "주방 6"},
-  { src: "/images/room/1-1.jpeg", alt: "서초역 고시원 개인실 내부 모습", title: "객실 1" },
-  { src: "/images/room/1-2.jpeg", alt: "강남 단기숙소 Elivingtel 방 사진", title: "객실 2" },
-  { src: "/images/room/1-3.jpeg", alt: "서초역 외국인 숙소 리빙텔 내부", title: "객실 3" },
-  { src: "/images/room/1-4.jpeg", alt: "서초역 고시원 객실 내부 모습", title: "객실 4" },
-  { src: "/images/room/1-5.jpeg", alt: "강남 단기숙소 Elivingtel 개인실 사진", title: "객실 5" },
-  //{ src: "/images/room/1-6.jpeg", alt: "객실 이미지 6", title: "객실 6" },
-  { src: "/images/room/1-7.jpeg", alt: "서초역 고시원 리빙텔 방 내부", title: "객실 7" },
-  { src: "/images/room/1-8.jpeg", alt: "강남 단기숙소 Elivingtel 객실 사진", title: "객실 8" },
+const galleryImageSources = [
+  "/images/common/1.jpeg",
+  "/images/common/2.png",
+  "/images/common/3.jpeg",
+  "/images/common/4.jpeg",
+  "/images/common/5.jpeg",
+  "/images/common/6.jpeg",
+  "/images/room/1-1.png",
+  "/images/room/1-2.png",
+  "/images/room/1-3.png",
+  "/images/room/1-4.png",
+  "/images/room/1-5.png",
+  "/images/room/1-7.png",
+  "/images/room/1-8.png",
 ]
 
 export function GallerySection() {
+  const { t } = useTranslation()
   const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
   const [isOpen, setIsOpen] = React.useState(false)
   const [currentIndex, setCurrentIndex] = React.useState(0)
 
+  const galleryImages = React.useMemo(() => {
+    const meta = t("home_gallery.images", { returnObjects: true }) as Array<{
+      title: string
+      alt: string
+    }>
+    return galleryImageSources.map((src, i) => ({
+      src,
+      alt: meta?.[i]?.alt ?? "",
+      title: meta?.[i]?.title ?? "",
+    }))
+  }, [t])
+
   const previewIndices = React.useMemo(() => {
     return Array.from({ length: PREVIEW_COUNT }, (_, i) => {
-      return (currentIndex + i) % galleryImages.length
+      return (currentIndex + i) % galleryImageSources.length
     })
   }, [currentIndex])
 
   const previewImages = React.useMemo(() => {
     return previewIndices.map((index) => galleryImages[index])
-  }, [previewIndices])
+  }, [previewIndices, galleryImages])
 
   const openModal = (index: number) => {
     setSelectedIndex(index)
@@ -53,24 +66,24 @@ export function GallerySection() {
   }
 
   const goToPreviousPreview = React.useCallback(() => {
-    setCurrentIndex((prev) => (prev === 0 ? galleryImages.length - 1 : prev - 1))
+    setCurrentIndex((prev) => (prev === 0 ? galleryImageSources.length - 1 : prev - 1))
   }, [])
 
   const goToNextPreview = React.useCallback(() => {
-    setCurrentIndex((prev) => (prev === galleryImages.length - 1 ? 0 : prev + 1))
+    setCurrentIndex((prev) => (prev === galleryImageSources.length - 1 ? 0 : prev + 1))
   }, [])
 
   const goToPrevious = React.useCallback(() => {
     setSelectedIndex((prev) => {
       if (prev === null) return null
-      return prev === 0 ? galleryImages.length - 1 : prev - 1
+      return prev === 0 ? galleryImageSources.length - 1 : prev - 1
     })
   }, [])
 
   const goToNext = React.useCallback(() => {
     setSelectedIndex((prev) => {
       if (prev === null) return null
-      return prev === galleryImages.length - 1 ? 0 : prev + 1
+      return prev === galleryImageSources.length - 1 ? 0 : prev + 1
     })
   }, [])
 
@@ -95,7 +108,7 @@ export function GallerySection() {
             {/* <h2 className="text-3xl font-bold text-stone-900">시설 미리보기</h2> */}
             <Link href="/facilities">
               <Button variant="outline" size="lg" className="min-w-[120px]">
-                더보기
+                {t("ui.show_more")}
                 <ChevronRight className="h-6 w-6" />
               </Button>
             </Link>
@@ -123,7 +136,7 @@ export function GallerySection() {
                   e.stopPropagation()
                   goToPreviousPreview()
                 }}
-                aria-label="이전 이미지"
+                aria-label={t("ui.prev_image")}
               >
                 <ChevronLeft className="h-6 w-6" />
               </Button>
@@ -136,7 +149,7 @@ export function GallerySection() {
                   e.stopPropagation()
                   goToNextPreview()
                 }}
-                aria-label="다음 이미지"
+                aria-label={t("ui.next_image")}
               >
                 <ChevronRight className="h-6 w-6" />
               </Button>
@@ -183,7 +196,7 @@ export function GallerySection() {
                 size="icon"
                 className="absolute left-2 top-1/2 -translate-y-1/2 z-10 bg-black/50 hover:bg-black/70 text-white"
                 onClick={goToPrevious}
-                aria-label="이전 이미지"
+                aria-label={t("ui.prev_image")}
               >
                 <ChevronLeft className="h-6 w-6" />
               </Button>
@@ -192,7 +205,7 @@ export function GallerySection() {
                 size="icon"
                 className="absolute right-2 top-1/2 -translate-y-1/2 z-10 bg-black/50 hover:bg-black/70 text-white"
                 onClick={goToNext}
-                aria-label="다음 이미지"
+                aria-label={t("ui.next_image")}
               >
                 <ChevronRight className="h-6 w-6" />
               </Button>

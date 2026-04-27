@@ -122,11 +122,11 @@
         "title": "Common Facilities",
         "items": {
             "wifi": { "name": "Free Wi-Fi", "description": "High-speed internet in all rooms" },
-            "kitchen": { "name": "Kitchen/Meals", "description": "Rice, kimchi, ramen, coffee free" },
+            "kitchen": { "name": "Kitchen/Meals", "description": "Rice, kimchi free" },
+            "shower": { "name": "Shared Showers", "description": "Spacious and clean shower rooms" },
             "laundry": { "name": "Laundry Facilities", "description": "Washer, dryer, detergent provided" },
-            "convenience": { "name": "Convenience Facilities", "description": "Water purifier, microwave available" },
-            "full_option": { "name": "Full Options", "description": "Bed, fridge, desk provided" },
-            "security": { "name": "Security/Safety", "description": "24-hour CCTV, digital door lock" }
+            "hvac": { "name": "AC/Heating", "description": "Air conditioning and heating" },
+            "fire": { "name": "Fire Safety", "description": "Detectors, emergency lights, sprinklers" }
         }
     },
     "home": {
@@ -413,5 +413,54 @@
             "subtitle": "Quick guidance for your preferred room type",
             "alt": "Kitchen photo at Elivingtel Gangnam short-term accommodation"
         }
+    },
+    "ui": {
+        "show_more": "More",
+        "prev_image": "Previous image",
+        "next_image": "Next image",
+        "room_image_alt": "Room photo {{index}}"
+    },
+    "page_about": {
+        "hero_subtitle": "A safe and comfortable stay in the heart of Seocho — public offices and daily conveniences within walking distance, and international guests warmly welcomed.",
+        "cta_title": "Have a question? Feel free to ask.",
+        "cta_description": "We respond quickly by phone or KakaoTalk.",
+        "cta_contact_link": "Go to Contact page"
+    },
+    "page_facilities_gallery": {
+        "title": "Rooms in Photos",
+        "subtitle": "Get a feel for the rooms through actual photos."
+    },
+    "room_card": {
+        "private_shower": "Private shower",
+        "shared_shower": "Shared shower",
+        "currency_unit": "KRW",
+        "badge_popular": "Popular",
+        "badge_lowest_price": "Best price",
+        "daily_from": "From 1 day"
+    },
+    "home_extras": {
+        "common_facilities_subtitle": "Everything you need from day one, in one comfortable space.",
+        "intro_cards_subtitle": "Heart of Seocho, reasonable prices, and a comfortable stay welcoming guests from abroad.",
+        "faq_subtitle": "Have a question? Feel free to reach out anytime.",
+        "directions_detail_button": "Detailed directions",
+        "carousel_location_badge": "1 min walk from Seocho Stn Exit 1",
+        "carousel_cta_inquiry": "Inquire now"
+    },
+    "home_gallery": {
+        "images": [
+            { "title": "Kitchen 1", "alt": "Interior view of shared kitchen at Seocho Station goshiwon" },
+            { "title": "Kitchen 2", "alt": "Shared kitchen photo at Elivingtel Gangnam short-term stay" },
+            { "title": "Kitchen 3", "alt": "Interior of shared kitchen at Elivingtel Seocho Station" },
+            { "title": "Kitchen 4", "alt": "Kitchen facilities at Seocho Station goshiwon" },
+            { "title": "Kitchen 5", "alt": "Kitchen photo at Elivingtel Gangnam short-term stay" },
+            { "title": "Kitchen 6", "alt": "Interior photo of shared kitchen at Seocho Station goshiwon" },
+            { "title": "Room 1", "alt": "Interior of private room at Seocho Station goshiwon" },
+            { "title": "Room 2", "alt": "Room photo at Elivingtel Gangnam short-term stay" },
+            { "title": "Room 3", "alt": "Interior of Elivingtel Seocho Station accommodation" },
+            { "title": "Room 4", "alt": "Interior of room at Seocho Station goshiwon" },
+            { "title": "Room 5", "alt": "Private room photo at Elivingtel Gangnam short-term stay" },
+            { "title": "Room 7", "alt": "Interior of room at Seocho Station Livingtel" },
+            { "title": "Room 8", "alt": "Room photo at Elivingtel Gangnam short-term stay" }
+        ]
     }
 }
