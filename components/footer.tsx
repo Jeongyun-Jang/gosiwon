@@ -52,7 +52,6 @@ export function Footer() {
           <div>
             <h4 className="text-sm font-semibold mb-4 text-stone-900">{t('footer.support')}</h4>
             <div className="text-sm text-stone-600 space-y-2">
-              <p>{t("footer.support_phone")}: 02-584-0260</p>
               <p>{t("footer.support_mobile")}: 010-3204-4961</p>
               <p>{t("footer.support_kakao")}: e-livingtel</p>
               <p>{t("footer.support_email")}: webmaster@elivingtel.co.kr</p>

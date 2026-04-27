@@ -32,7 +32,7 @@ const structuredData = {
     latitude: "37.4915512",
     longitude: "127.0093989",
   },
-  telephone: "0507-1234-5678",
+  phone: "010-3204-4961",
   priceRange: "$$",
   amenityFeature: [
     {

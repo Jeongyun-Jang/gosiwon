@@ -6,6 +6,8 @@ import { CommonFacilitiesSection } from "@/components/home/common-facilities-sec
 import { PricingSection } from "@/components/home/pricing-section"
 import { ContactCard } from "@/components/home/contact-card"
 import { DirectionsCard } from "@/components/home/directions-card"
+import { RoomTypesTabs } from "@/app/facilities/components/room-types-tabs"
+
 import { IntroCardsSection } from "@/components/home/intro-cards-section"
 import { DirectionsSection } from "@/components/home/directions-section"
 import { FAQSection } from "@/components/home/faq-section"
@@ -67,7 +69,10 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
       </section>
       <IntroCardsSection />
       <CommonFacilitiesSection />
-      <PricingSection />
+      <div className="max-w-4xl mx-auto px-4"> 
+        <RoomTypesTabs />
+      </div>
+      {/* <PricingSection /> */}
       <DirectionsSection />
       <FAQSection />
    </>

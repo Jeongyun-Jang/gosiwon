@@ -35,23 +35,23 @@ const roomTypes = [
     image: "/images/room/1-3.jpeg",
   },
   {
-    key: "window_room",
+    key: "mini_window",
     price: "350,000",
-    period: "1개월",
-    type: "mini",
-    day: "1일~",
-    image: "/images/room/1-4.jpeg",
-  },
-  {
-    key: "corridor_room_2",
-    price: "400,000",
     period: "1개월",
     type: "mini",
     day: "1일~",
     image: "/images/room/1-5.jpeg",
   },
+  // {
+  //   key: "mini_corridor_2",
+  //   price: "400,000",
+  //   period: "1개월",
+  //   type: "mini",
+  //   day: "1일~",
+  //   image: "/images/room/1-5.jpeg",
+  // },
   {
-    key: "corridor_room",
+    key: "mini_corridor",
     price: "300,000",
     period: "1개월",
     type: "mini",
@@ -62,7 +62,14 @@ const roomTypes = [
 
 type ActiveTab = "all" | "shower" | "mini"
 
-type RoomType = (typeof roomTypes)[number]
+type RoomType = {
+  key: string
+  price: string
+  period: string
+  type: "shower" | "mini"
+  day: string
+  image: string
+}
 
 type TabConfig = {
   value: ActiveTab
@@ -98,9 +105,17 @@ export function RoomTypesTabs() {
 
   return (
     <section>
-      <div className="text-center mb-12">
-        <p className="text-muted-foreground text-lg mb-8">{t("pricing.subtitle")}</p>
-        <p className="text-muted-foreground text-lg mb-8">{t("pricing.range")}</p>
+      <div className="text-center mt-12 mb-8">
+        {/* <p className="text-muted-foreground text-lg mb-2">{t("pricing.subtitle")}</p>
+        <p className="text-muted-foreground text-lg mb-2">{t("pricing.range")}</p> */}
+          <h2 className="text-3xl font-bold text-stone-900 mb-8">{t("pricing.title")}</h2>
+          <p className="text-lg text-stone-600 ">
+            {t("pricing.range")}
+          </p>
+          <p className="text-stone-600 mb-8">
+            {t("pricing.daily_price")}
+          </p>
+
       
         <div className="inline-flex p-1 bg-stone-200 rounded-lg items-center gap-1">
           {tabs.map((tab) => {
@@ -163,7 +178,7 @@ export function RoomTypesTabs() {
               </div>
               <div className="border-t pt-4 mb-4">
                 <h4 className="text-sm font-semibold mb-2">{t("pricing.features", "특징")}</h4>
-                <ul className="space-y-2">
+                <ul className="space-y-2" style={{ height: '104px' }}>
                   {Object.entries(t(`pricing.plans.${room.key.replace(/_\d+$/, '')}.features`, { returnObjects: true }) as Record<string, string>).map(([key, feature]) => (
                     <li key={key} className="flex items-center text-sm text-muted-foreground">
                       <span className="text-primary mr-2">✓</span>

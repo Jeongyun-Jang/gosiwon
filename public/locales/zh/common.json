@@ -12,18 +12,20 @@
         "title": "使用信息及价格",
         "subtitle": "选择您的房间类型",
         "range": "30万～45万韩元",
-        "shower": "淋浴间 (私人浴室)",
-        "mini": "迷你房 (公共浴室)",
+        "shower": "淋浴间 (独立淋浴，共用厕所)",
+        "mini": "迷你房 (共用淋浴·厕所)",
         "all": "全部",
         "book": "立即预订",
         "detail": "咨询详情",
         "tooltip_shower": "独立淋浴：有",
         "tooltip_mini": "独立淋浴：无",
         "footer_note": "* 价格可能因季节而异。",
+        "daily_price": "日租金根据房型为2万～3万韩元。",
         "period_monthly": "1个月",
         "plans": {
             "shower_window": {
                 "name": "淋浴间 + 窗户房",
+                "description": "带个人淋浴间和外窗的客房",
                 "features": {
                     "private_shower": "个人淋浴间配备",
                     "external_window": "外窗",
@@ -32,6 +34,7 @@
             },
             "shower_small_window": {
                 "name": "淋浴间 + 小窗户房",
+                "description": "带个人淋浴间和小外窗的客房",
                 "features": {
                     "private_shower": "个人淋浴间配备",
                     "small_external_window": "外窗（小型）",
@@ -41,6 +44,7 @@
             },
             "shower_corridor": {
                 "name": "淋浴间 + 走廊房",
+                "description": "带个人淋浴间和内窗（走廊侧）的客房",
                 "features": {
                     "private_shower": "个人淋浴间配备",
                     "internal_window": "内窗（走廊侧）",
@@ -50,6 +54,7 @@
             },
             "mini_window": {
                 "name": "窗户房",
+                "description": "带外窗的迷你房",
                 "features": {
                     "shared_shower": "使用公共淋浴间",
                     "external_window": "外窗",
@@ -59,6 +64,7 @@
             },
             "mini_corridor": {
                 "name": "走廊房",
+                "description": "带内窗（走廊侧）的迷你房",
                 "features": {
                     "shared_shower": "使用公共淋浴间",
                     "internal_window": "内窗（走廊侧）",
@@ -239,7 +245,7 @@
         "title": "交通方式",
         "location": "位置",
         "transport": "交通",
-        "address": "首尔特别市 瑞草区 盘浦大路30街 12-3 西光大厦 2层",
+        "address": "首尔特别市 瑞草区 盘浦大路30街 12-3, 2层",
         "address_short": "首尔特别市 瑞草区 瑞草洞 1552-15",
         "walking": "从瑞草站1号出口直行后右转（步行1分钟）",
         "subway": {
@@ -335,11 +341,11 @@
             },
             "foreigners": {
                 "question": "外国人可以使用吗？",
-                "answer": "是的，外国朋友也可以使用。"
+                "answer": "是的，外国朋友也可以使用。可提供英语、中文、日语服务。"
             },
             "short_term": {
                 "question": "可以短期使用吗？",
-                "answer": "是的，短期使用也可以。"
+                "answer": "是的，短期使用也可以。日租金为2万～3万韩元。"
             }
         }
     },

@@ -89,6 +89,9 @@ export function PricingSection() {
           <p className="text-stone-600 mb-8">
             {t("pricing.range")}
           </p>
+          <p className="text-stone-600 mb-8">
+            {t("pricing.daily_price")}
+          </p>
 
           <div className="inline-flex p-1 bg-stone-200 rounded-lg items-center gap-1">
             <button

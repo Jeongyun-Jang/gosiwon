@@ -12,18 +12,20 @@
         "title": "利用情報および価格",
         "subtitle": "ご希望の客室タイプを選択してください",
         "range": "30万〜45万ウォン",
-        "shower": "シャワールーム (専用バス)",
-        "mini": "ミニルーム (共用バス)",
+        "shower": "シャワールーム (個別シャワー、共用トイレ)",
+        "mini": "ミニルーム (共用シャワー・トイレ)",
         "all": "すべて",
         "book": "予約する",
         "detail": "詳細問い合わせ",
         "tooltip_shower": "専用シャワーあり",
         "tooltip_mini": "専用シャワーなし",
         "footer_note": "* 価格はシーズンにより変動する場合があります。",
+        "daily_price": "1日料金は部屋タイプにより2万～3万ウォンです。",
         "period_monthly": "1ヶ月",
         "plans": {
             "shower_window": {
                 "name": "シャワー室 + 窓のある部屋",
+                "description": "個人シャワー室と外窓がある客室",
                 "features": {
                     "private_shower": "個人シャワー室完備",
                     "external_window": "外窓あり",
@@ -32,6 +34,7 @@
             },
             "shower_small_window": {
                 "name": "シャワー室 + 小さな窓のある部屋",
+                "description": "個人シャワー室と小さな外窓がある客室",
                 "features": {
                     "private_shower": "個人シャワー室完備",
                     "small_external_window": "外窓あり（小型）",
@@ -41,6 +44,7 @@
             },
             "shower_corridor": {
                 "name": "シャワー室 + 廊下側部屋",
+                "description": "個人シャワー室と内窓（廊下側）がある客室",
                 "features": {
                     "private_shower": "個人シャワー室完備",
                     "internal_window": "内窓（廊下側）",
@@ -50,6 +54,7 @@
             },
             "mini_window": {
                 "name": "窓のある部屋",
+                "description": "外窓があるミニルーム",
                 "features": {
                     "shared_shower": "共用シャワー室利用",
                     "external_window": "外窓あり",
@@ -59,6 +64,7 @@
             },
             "mini_corridor": {
                 "name": "廊下側部屋",
+                "description": "内窓（廊下側）があるミニルーム",
                 "features": {
                     "shared_shower": "共用シャワー室利用",
                     "internal_window": "内窓（廊下側）",
@@ -239,7 +245,7 @@
         "title": "アクセス",
         "location": "位置",
         "transport": "交通手段",
-        "address": "ソウル特別市 瑞草区 盤浦大路30キル 12-3 ソグァンビル 2階",
+        "address": "ソウル特別市 瑞草区 盤浦大路30キル 12-3, 2階",
         "address_short": "ソウル特別市 瑞草区 瑞草洞 1552-15",
         "walking": "瑞草駅1番出口から直進し右折（徒歩1分）",
         "subway": {
@@ -335,11 +341,11 @@
             },
             "foreigners": {
                 "question": "外国人の利用は可能ですか？",
-                "answer": "はい、外国人の方もご利用可能です。"
+                "answer": "はい、外国人の方もご利用可能です。英語、中国語、日本語で対応可能です。"
             },
             "short_term": {
                 "question": "短期利用は可能ですか？",
-                "answer": "はい、短期利用も可能です。"
+                "answer": "はい、短期利用も可能です。1日料金は2万～3万ウォンです。"
             }
         }
     },

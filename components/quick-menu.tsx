@@ -4,7 +4,6 @@ import { Phone, MessageCircle, Mail } from "lucide-react"
 import { useState } from "react"
 
 const CONTACT = {
-  tel: "02-584-0260",
   mobile: "010-3204-4961",
   kakao: "xoDLzX",
   email: "webmaster@elivingtel.co.kr",
@@ -47,7 +46,7 @@ export function QuickMenu() {
                 className="flex items-center gap-2 hover:text-blue-900 transition-colors"
               >
                 <Phone className="h-4 w-4 shrink-0" />
-                <span>Phone: {CONTACT.mobile}</span>
+                <span>{CONTACT.mobile}</span>
               </a>
             </li>
             <li>

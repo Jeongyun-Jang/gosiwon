@@ -12,18 +12,20 @@
         "title": "Pricing & Info",
         "subtitle": "Choose your room type",
         "range": "KRW 300,000–450,000",
-        "shower": "Shower Room (Private Bath)",
-        "mini": "Mini Room (Shared Bath)",
+        "shower": "Shower Room (Individual Shower, Shared Toilet)",
+        "mini": "Mini Room (Shared Shower & Toilet)",
         "all": "All",
         "book": "Book Now",
         "detail": "Inquiry",
         "tooltip_shower": "Private shower: Yes",
         "tooltip_mini": "Private shower: No",
         "footer_note": "* Prices may vary depending on the season.",
+        "daily_price": "Daily price: KRW 20,000–30,000 depending on room type.",
         "period_monthly": "1 month",
         "plans": {
             "shower_window": {
                 "name": "Shower + Window Room",
+                "description": "Room with private shower and external window",
                 "features": {
                     "private_shower": "Private shower room",
                     "external_window": "External window",
@@ -32,6 +34,7 @@
             },
             "shower_small_window": {
                 "name": "Shower + Small Window Room",
+                "description": "Room with private shower and small external window",
                 "features": {
                     "private_shower": "Private shower room",
                     "small_external_window": "External window (small)",
@@ -41,6 +44,7 @@
             },
             "shower_corridor": {
                 "name": "Shower + Corridor Room",
+                "description": "Room with private shower and internal window (corridor side)",
                 "features": {
                     "private_shower": "Private shower room",
                     "internal_window": "Internal window (corridor side)",
@@ -50,6 +54,7 @@
             },
             "mini_window": {
                 "name": "Window Room",
+                "description": "Mini room with external window",
                 "features": {
                     "shared_shower": "Shared shower room",
                     "external_window": "External window",
@@ -59,6 +64,7 @@
             },
             "mini_corridor": {
                 "name": "Corridor Room",
+                "description": "Mini room with internal window (corridor side)",
                 "features": {
                     "shared_shower": "Shared shower room",
                     "internal_window": "Internal window (corridor side)",
@@ -239,7 +245,7 @@
         "title": "Directions",
         "location": "Location",
         "transport": "Transportation",
-        "address": "2F, Seogwang Bldg, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
+        "address": "2F, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
         "address_short": "1552-15 Seocho-dong, Seocho-gu, Seoul",
         "walking": "Go straight from Exit 1 of Seocho Station and turn right (1 min walk)",
         "subway": {
@@ -335,11 +341,11 @@
             },
             "foreigners": {
                 "question": "Can foreigners use the facility?",
-                "answer": "Yes, foreigners are welcome to use our facility."
+                "answer": "Yes, foreigners are welcome to use our facility. English, Chinese, and Japanese are available."
             },
             "short_term": {
                 "question": "Is short-term stay available?",
-                "answer": "Yes, short-term stays are available."
+                "answer": "Yes, short-term stays are available. Daily rates are between 20,000–30,000 KRW."
             }
         }
     },

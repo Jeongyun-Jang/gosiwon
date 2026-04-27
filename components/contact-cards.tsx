@@ -1,9 +1,11 @@
 "use client"
 
 import { useTranslation } from "react-i18next"
+import Image from "next/image"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Phone, MessageCircle } from "lucide-react"
+
 
 export function ContactCards() {
   const { t } = useTranslation()
@@ -26,8 +28,7 @@ export function ContactCards() {
         <CardContent>
           <div className="space-y-4">
             <div>
-              <p className="text-2xl font-bold mb-2">02-584-0260</p>
-              <p className="text-lg font-semibold mb-1">PHONE: 010-3204-4961</p>
+              <p className="text-lg font-semibold mb-1">010-3204-4961</p>
               <p className="text-sm text-muted-foreground">
                 {t("contact_cards.support.email")}
               </p>
@@ -60,10 +61,22 @@ export function ContactCards() {
                 {t("contact_cards.kakao.description")}
               </p>
             </div>
-            <Button className="w-full" size="lg" variant="outline" onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}>
-              <MessageCircle className="h-4 w-4 mr-2" />
-              {t("contact_cards.kakao.button")}
-            </Button>
+            <button 
+              className="w-full flex items-center justify-center px-3 py-2 rounded-lg transition-colors hover:opacity-90"
+              style={{ backgroundColor: '#FEE500' }}
+              onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}
+            >
+              <Image
+                src="/images/logo/icon-kakao.png"
+                alt="Kakao Talk"
+                width={32}
+                height={32}
+                className="mr-3"
+              />
+              <span className="font-bold text-md" style={{ color: '#191919' }}>
+                {t("contact_cards.kakao.button")}
+              </span>
+            </button>
           </div>
         </CardContent>
       </Card>

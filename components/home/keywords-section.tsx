@@ -22,7 +22,7 @@ export function KeywordsSection() {
             return (
               <div
                 key={keyword.id}
-                className={`${keyword.color}  bg-gradient-to-r from-gray-50 to-gray-100 rounded-xl p-2 md:p-6 text-center cursor-pointer`}
+                className={`${keyword.color}  bg-gradient-to-r from-gray-50 to-gray-100 rounded-xl p-2 md:p-6 text-center`}
               >
                 <div className="flex gap-1">
                   <div className="flex justify-center mb-3">

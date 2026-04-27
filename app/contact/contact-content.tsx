@@ -9,7 +9,7 @@ export function ContactContent() {
 
   return (
     <div className="relative">
-      <div className="absolute inset-0 bg-[url('/images/bg/bg-place.png')] bg-cover bg-center bg-no-repeat filter blur-[5px]"></div>
+      <div className="absolute inset-0 bg-gray-50"></div>
       <div className="relative w-full py-16">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">

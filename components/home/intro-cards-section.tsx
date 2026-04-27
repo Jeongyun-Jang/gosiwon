@@ -22,13 +22,13 @@ export function IntroCardsSection() {
             </CardHeader>
             <CardContent>
               <div className="space-y-2">
-                <p>{t("intro_cards.contact.phone")}: 02-584-0260 / 010-3204-4961</p>
+                <p>{t("intro_cards.contact.phone")}: 010-3204-4961</p>
                 <p>{t("intro_cards.contact.email")}: webmaster@elivingtel.co.kr</p>
                 <p>{t("intro_cards.contact.kakao")}: e-livingtel</p>
               </div>
               <div className="flex gap-2 mt-4">
                 <Button className="w-full" asChild>
-                  <a href="tel:02-584-0260">{t("intro_cards.contact.call")}</a>
+                  <a href="010-3204-4961">{t("intro_cards.contact.call")}</a>
                 </Button>
                 <Button className="w-full" asChild>
                   <a href="https://pf.kakao.com/_xoDLzX" target="_blank" rel="noopener noreferrer">{t("intro_cards.contact.kakao_channel")}</a>
