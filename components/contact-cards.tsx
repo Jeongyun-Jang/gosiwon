@@ -2,84 +2,63 @@
 
 import { useTranslation } from "react-i18next"
 import Image from "next/image"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
 import { Phone, MessageCircle } from "lucide-react"
-
 
 export function ContactCards() {
   const { t } = useTranslation()
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-      {/* 전화 문의 */}
-      <Card>
-        <CardHeader>
-          <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-              <Phone className="h-6 w-6 text-primary" />
-            </div>
-            <div>
-              <CardTitle>{t("contact_cards.support.title")}</CardTitle>
-              <CardDescription>{t("contact_cards.support.description")}</CardDescription>
-            </div>
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
+      {/* Phone */}
+      <div className="rounded-3xl bg-accent/10 text-accent p-7 md:p-9 relative overflow-hidden flex flex-col">
+        <div className="absolute -top-16 -right-16 w-48 h-48 bg-accent/30 rounded-full blur-3xl" />
+        <div className="relative flex">
+          <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-navy backdrop-blur mb-6">
+            <Phone className="h-5 w-5 text-accent-bright" />
+          </span>
+          <div>
+            <h3 className="text-xl font-bold mb-1.5">{t("contact_cards.support.title")}</h3>
+            <p className="text-md text-navy mb-2">{t("contact_cards.support.description")}</p>
           </div>
-        </CardHeader>
-        <CardContent>
-          <div className="space-y-4">
-            <div>
-              <p className="text-lg font-semibold mb-1">010-3204-4961</p>
-              <p className="text-sm text-muted-foreground">
-                {t("contact_cards.support.email")}
-              </p>
-            </div>
-            {/* <Button className="w-full" size="lg">
-              <Phone className="h-4 w-4 mr-2" />
-              전화 걸기
-            </Button> */}
-          </div >
-        </CardContent>
-      </Card>
+        </div>
+        <div className="relative">
+          <a
+            href="tel:01032044961"
+            className="block text-3xl md:text-4xl font-bold text-navy tracking-tight mb-3"
+          >
+            010-3204-4961
+          </a>
+          <p className="text-xs text-navy">{t("contact_cards.support.email")}</p>
+        </div>
+      </div>
 
-      {/* 카카오톡 채널 */}
-      <Card>
-        <CardHeader>
-          <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-              <MessageCircle className="h-6 w-6 text-primary" />
-            </div>
-            <div>
-              <CardTitle>{t("contact_cards.kakao.title")}</CardTitle>
-            </div>
-          </div>
-        </CardHeader>
-        <CardContent>
-          <div className="space-y-4">
-            <div>
-              <p className="text-2xl font-bold mb-2">{t("contact_cards.kakao.id")}</p>
-              <p className="text-sm text-muted-foreground">
-                {t("contact_cards.kakao.description")}
-              </p>
-            </div>
-            <button 
-              className="w-full flex items-center justify-center px-3 py-2 rounded-lg transition-colors hover:opacity-90"
-              style={{ backgroundColor: '#FEE500' }}
-              onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}
-            >
-              <Image
-                src="/images/logo/icon-kakao.png"
-                alt="Kakao Talk"
-                width={32}
-                height={32}
-                className="mr-3"
-              />
-              <span className="font-bold text-md" style={{ color: '#191919' }}>
-                {t("contact_cards.kakao.button")}
-              </span>
-            </button>
-          </div>
-        </CardContent>
-      </Card>
+      {/* Kakao */}
+      <div className="rounded-3xl bg-white border border-neutral-200/80 p-7 md:p-9 shadow-soft flex flex-col">
+        <div className="flex-1">
+          <h3 className="text-xl font-bold text-neutral-900 mb-1.5">
+            {t("contact_cards.kakao.title")}
+          </h3>
+          <p className="text-sm text-neutral-500 mb-6">{t("contact_cards.kakao.description")}</p>
+          <p className="text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight mb-6">
+            {t("contact_cards.kakao.id")}
+          </p>
+        </div>
+        <button
+          className="w-full flex items-center justify-center gap-3 px-5 py-3.5 rounded-full transition-all hover:brightness-95 active:scale-[0.98]"
+          style={{ backgroundColor: "#FEE500" }}
+          onClick={() => window.open("https://pf.kakao.com/_xoDLzX", "_blank")}
+        >
+          <Image
+            src="/images/logo/icon-kakao.png"
+            alt="Kakao Talk"
+            width={24}
+            height={24}
+          />
+          <span className="font-bold text-sm" style={{ color: "#191919" }}>
+            {t("contact_cards.kakao.button")}
+          </span>
+        </button>
+      </div>
     </div>
   )
 }

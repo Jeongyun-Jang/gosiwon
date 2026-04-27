@@ -132,7 +132,7 @@
     "home": {
         "title": "Welcome to e Livingtel",
         "section1": "Prime location near Seocho Station, \nconnecting you quickly across Seoul.",
-        "section2": "Your time matters. \nExperience efficient infrastructure at a prime location.",
+        "section2": "Experience efficient infrastructure at a prime location.",
         "section3": "Multilingual support for easy communication. \nEnglish · Chinese · Japanese"
     },
     "about": {
@@ -267,6 +267,7 @@
         "subtitle": "Check transportation options and nearby conveniences",
         "location": "Location",
         "address_label": "Address",
+        "address": "2F, Seogwang Building, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
         "address_lines": [
             "2F, Seogwang Bldg, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
             "(1552-15 Seocho-dong, Seocho-gu, Seoul)"

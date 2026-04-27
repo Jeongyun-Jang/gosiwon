@@ -41,7 +41,7 @@ export default function RootLayout({
       <body className={inter.className}>
         <I18nProvider>
           <Header />
-          <main className="min-h-screen bg-stone-50">{children}</main>
+          <main className="min-h-screen bg-white">{children}</main>
           <Footer />
           {/* <QuickMenu /> */}
         </I18nProvider>

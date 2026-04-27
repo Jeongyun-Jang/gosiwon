@@ -7,25 +7,25 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:align-middle shadow-md hover:shadow-lg active:shadow-sm",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full text-sm font-semibold ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:align-middle active:scale-[0.98]",
   {
     variants: {
       variant: {
-        default: "bg-gradient-to-b from-gray-700 to-blue-900 text-white hover:from-gray-800 hover:to-blue-800 active:from-gray-900 active:to-blue-700",
-        cta: "bg-gradient-to-b from-gray-700 to-blue-900 text-white hover:from-gray-800 hover:to-blue-800 active:from-gray-900 active:to-blue-700",
+        default: "bg-neutral-900 text-white hover:bg-neutral-800 shadow-soft hover:shadow-card",
+        cta: "bg-accent text-accent-foreground hover:brightness-110 shadow-card hover:shadow-elevated",
         destructive:
           "bg-destructive text-destructive-foreground hover:bg-destructive/90",
         outline:
-          "border border-stone-200 bg-white hover:bg-stone-50 hover:text-stone-900",
+          "border border-neutral-200 bg-white hover:border-neutral-900 hover:bg-white",
         secondary:
-          "bg-stone-100 text-stone-900 hover:bg-stone-200",
-        ghost: "hover:bg-stone-100 hover:text-stone-900",
-        link: "text-blue-900 underline-offset-4 hover:underline hover:text-blue-800",
+          "bg-neutral-100 text-neutral-900 hover:bg-neutral-200",
+        ghost: "hover:bg-neutral-100 hover:text-neutral-900",
+        link: "text-accent underline-offset-4 hover:underline rounded-none",
       },
       size: {
-        default: "h-10 px-4 py-2",
-        sm: "h-9 rounded-lg px-3",
-        lg: "h-11 rounded-lg px-8",
+        default: "h-11 px-5",
+        sm: "h-9 px-4 text-xs",
+        lg: "h-12 px-7 text-base",
         icon: "h-10 w-10",
       },
     },

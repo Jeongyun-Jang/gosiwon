@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(pnpm build *)",
+      "Bash(npx next *)",
+      "Bash(curl -s -o /dev/null -w \"home: %{http_code}\\\\n\" http://localhost:3478/)",
+      "Bash(curl -s -o /dev/null -w \"about: %{http_code}\\\\n\" http://localhost:3478/about)",
+      "Bash(curl -s -o /dev/null -w \"facilities: %{http_code}\\\\n\" http://localhost:3478/facilities)",
+      "Bash(curl -s -o /dev/null -w \"common-facilities: %{http_code}\\\\n\" http://localhost:3478/common-facilities)",
+      "Bash(curl -s -o /dev/null -w \"location: %{http_code}\\\\n\" http://localhost:3478/location)",
+      "Bash(kill bq6bk38a8 *)",
+      "Bash(pkill -f \"next dev -p 3478\")"
+    ]
+  }
+}

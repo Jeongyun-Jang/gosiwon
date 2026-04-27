@@ -4,58 +4,68 @@
 
 @layer base {
   :root {
-    /* Primary Navy #1e3a8a */
-    --primary: 217 71% 33%;
-    --primary-foreground: 0 0% 98%;
-    /* Background #FAFAF8 */
-    --background: 60 20% 98%;
-    --foreground: 0 0% 17%;
-    /* Card */
+    /* Modern Stay palette — calm navy edition
+       - Primary: Charcoal #1A1A1A
+       - Accent: Deep navy #1E3A8A (calm, refined)
+       - Accent-bright: Lighter navy for use on dark surfaces
+       - Background: Pure white with cool surface
+    */
+    --primary: 0 0% 10%;
+    --primary-foreground: 0 0% 100%;
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 17%;
+    --card-foreground: 0 0% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 17%;
-    /* Text Main #2B2B2B / Text Sub #6B6B6B */
-    --secondary: 60 7% 90%;
-    --secondary-foreground: 0 0% 17%;
-    --muted: 60 7% 90%;
-    --muted-foreground: 0 0% 42%;
-    --accent: 217 71% 33%;
-    --accent-foreground: 0 0% 98%;
+    --popover-foreground: 0 0% 10%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 0 0% 40%;
+    /* Accent: Deep navy */
+    --accent: 222 76% 33%;
+    --accent-foreground: 0 0% 100%;
+    /* Accent-bright: Lighter navy for dark surfaces */
+    --accent-bright: 213 94% 68%;
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    /* Border #E6E6E2 */
-    --border: 60 8% 89%;
-    --input: 60 8% 89%;
-    --ring: 217 71% 33%;
-    /* Success #4CAF50 */
-    --success: 122 39% 49%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 92%;
+    --input: 220 13% 92%;
+    --ring: 222 76% 33%;
+    --success: 152 50% 45%;
     --success-foreground: 0 0% 100%;
-    --radius: 1rem;
+    --radius: 1.25rem;
+
+    /* Surface tones for cool sections */
+    --surface: 220 30% 97%;
+    --surface-foreground: 0 0% 10%;
   }
 
   .dark {
     --background: 0 0% 9%;
-    --foreground: 60 20% 98%;
+    --foreground: 0 0% 96%;
     --card: 0 0% 12%;
-    --card-foreground: 60 20% 98%;
+    --card-foreground: 0 0% 96%;
     --popover: 0 0% 12%;
-    --popover-foreground: 60 20% 98%;
-    --primary: 217 71% 33%;
-    --primary-foreground: 0 0% 98%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 0 0% 96%;
+    --primary-foreground: 0 0% 10%;
     --secondary: 0 0% 20%;
-    --secondary-foreground: 60 20% 98%;
+    --secondary-foreground: 0 0% 96%;
     --muted: 0 0% 20%;
-    --muted-foreground: 0 0% 55%;
-    --accent: 217 71% 33%;
-    --accent-foreground: 0 0% 98%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 213 94% 60%;
+    --accent-foreground: 0 0% 100%;
+    --accent-bright: 213 94% 72%;
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 96%;
     --border: 0 0% 20%;
     --input: 0 0% 20%;
-    --ring: 217 71% 33%;
-    --success: 122 39% 49%;
+    --ring: 213 94% 60%;
+    --success: 152 50% 45%;
     --success-foreground: 0 0% 100%;
+    --surface: 0 0% 14%;
+    --surface-foreground: 0 0% 96%;
   }
 }
 
@@ -63,8 +73,74 @@
   * {
     @apply border-border;
   }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
-    @apply bg-stone-50 text-stone-900;
+    @apply bg-white text-neutral-900 antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  ::selection {
+    background: hsl(var(--accent) / 0.2);
+    color: hsl(var(--foreground));
   }
 }
 
+@layer components {
+  .section {
+    @apply py-10 md:py-20;
+  }
+  .section-tight {
+    @apply py-14 md:py-20;
+  }
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold text-neutral-900 tracking-tight leading-[1.15];
+  }
+  .section-subtitle {
+    @apply text-base md:text-lg text-neutral-500 leading-relaxed max-w-2xl;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs md:text-sm font-semibold tracking-[0.18em] uppercase text-accent;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply inline-block w-6 h-px bg-accent;
+  }
+  .surface {
+    background-color: hsl(var(--surface));
+  }
+  .container-tight {
+    @apply container max-w-6xl;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  .img-hover {
+    @apply transition-transform duration-700 ease-out group-hover:scale-105;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 text-neutral-700;
+  }
+  .chip-accent {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-accent/10 text-accent;
+  }
+}
+
+@layer utilities {
+  .fade-in-up {
+    animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,8 +1,15 @@
 "use client"
 
 import { useTranslation } from "react-i18next"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Wifi, Utensils, Flashlight, ShowerHead as Shower, WashingMachine, AirVent } from "lucide-react"
+import {
+  Wifi,
+  Utensils,
+  Flashlight,
+  ShowerHead as Shower,
+  WashingMachine,
+  AirVent,
+  Sparkles,
+} from "lucide-react"
 
 export function CommonFacilitiesContent() {
   const { t } = useTranslation()
@@ -41,37 +48,57 @@ export function CommonFacilitiesContent() {
   ]
 
   return (
-    <div className="relative min-h-screen">
-      <div className="absolute inset-0 bg-gray-50"></div>
-      <div className="relative w-full py-16">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold mb-4">{t("common_facilities.title")}</h1>
-            <p className="text-muted-foreground text-lg">{t("common_facilities.subtitle")}</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {facilities.map((facility, index) => {
-              const Icon = facility.icon
-              return (
-                <Card key={index} className="hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-white/80 backdrop-blur-sm">
-                  <CardHeader className="text-center">
-                    <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-blue-50 to-blue-100 mb-4">
-                      <Icon className="h-10 w-10 text-blue-900" />
-                    </div>
-                    <CardTitle className="text-xl font-semibold text-stone-900">{facility.name}</CardTitle>
-                  </CardHeader>
-                  <CardContent className="text-center pt-0">
-                    <CardDescription className="text-base text-stone-600 leading-relaxed">
-                      {facility.description}
-                    </CardDescription>
-                  </CardContent>
-                </Card>
-              )
-            })}
+    <div>
+      {/* Hero */}
+      <section className="bg-slate-900 text-white relative overflow-hidden">
+        <div className="absolute -top-40 -left-40 w-96 h-96 bg-accent/15 rounded-full blur-3xl" />
+        <div className="container relative py-20 md:py-28">
+          <div className="max-w-3xl">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-medium tracking-wide mb-6">
+              <Sparkles className="h-3.5 w-3.5 text-accent-bright" />
+              Common Facilities
+            </span>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] mb-5 text-balance">
+              {t("common_facilities.title")}
+            </h1>
+            <p className="text-base md:text-lg text-white/70 leading-relaxed max-w-2xl">
+              {t("common_facilities.subtitle")}
+            </p>
           </div>
         </div>
-      </div>
+      </section>
+
+      {/* Facilities grid */}
+      <section className="section bg-white">
+        <div className="container">
+          <div className="max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+              {facilities.map((facility, index) => {
+                const Icon = facility.icon
+                return (
+                  <div
+                    key={index}
+                    className="relative rounded-3xl bg-white border border-neutral-200/80 p-7 md:p-8 overflow-hidden"
+                  >
+                    <div className="absolute top-0 right-0 w-32 h-32 bg-accent/5 rounded-full blur-2xl translate-x-1/2 -translate-y-1/2" />
+                    <div className="relative">
+                      <div className="w-14 h-14 rounded-2xl bg-accent/10 text-accent flex items-center justify-center mb-6">
+                        <Icon className="h-6 w-6" strokeWidth={1.75} />
+                      </div>
+                      <h3 className="text-lg md:text-xl font-bold text-neutral-900 mb-2 leading-tight">
+                        {facility.name}
+                      </h3>
+                      <p className="text-sm text-neutral-600 leading-relaxed">
+                        {facility.description}
+                      </p>
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   )
 }

@@ -4,10 +4,10 @@ import { useMemo, useState } from "react"
 import { useTranslation } from "react-i18next"
 import Link from "next/link"
 import Image from "next/image"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { SimpleTooltip } from "@/components/ui/simple-tooltip"
+import { Check, ArrowRight } from "lucide-react"
 
 const roomTypes = [
   {
@@ -17,6 +17,7 @@ const roomTypes = [
     type: "shower",
     day: "1일~",
     image: "/images/room/1-1.jpeg",
+    badge: "인기",
   },
   {
     key: "shower_small_window_2",
@@ -42,14 +43,6 @@ const roomTypes = [
     day: "1일~",
     image: "/images/room/1-5.jpeg",
   },
-  // {
-  //   key: "mini_corridor_2",
-  //   price: "400,000",
-  //   period: "1개월",
-  //   type: "mini",
-  //   day: "1일~",
-  //   image: "/images/room/1-5.jpeg",
-  // },
   {
     key: "mini_corridor",
     price: "300,000",
@@ -57,6 +50,7 @@ const roomTypes = [
     type: "mini",
     day: "1일~",
     image: "/images/room/1-7.jpeg",
+    badge: "최저가",
   },
 ] as const
 
@@ -69,6 +63,7 @@ type RoomType = {
   type: "shower" | "mini"
   day: string
   image: string
+  badge?: string
 }
 
 type TabConfig = {
@@ -88,10 +83,6 @@ const tabs: TabConfig[] = [
     label: "pricing.mini",
     tooltip: "pricing.tooltip_mini",
   },
-  // {
-  //   value: "all",
-  //   label: "전체보기",
-  // },
 ]
 
 export function RoomTypesTabs() {
@@ -104,30 +95,26 @@ export function RoomTypesTabs() {
   }, [activeTab])
 
   return (
-    <section>
-      <div className="text-center mt-12 mb-8">
-        {/* <p className="text-muted-foreground text-lg mb-2">{t("pricing.subtitle")}</p>
-        <p className="text-muted-foreground text-lg mb-2">{t("pricing.range")}</p> */}
-          <h2 className="text-3xl font-bold text-stone-900 mb-8">{t("pricing.title")}</h2>
-          <p className="text-lg text-stone-600 ">
-            {t("pricing.range")}
-          </p>
-          <p className="text-stone-600 mb-8">
-            {t("pricing.daily_price")}
-          </p>
+    <section className="section">
+      <div className="text-center max-w-2xl mx-auto mb-12 md:mb-14">
+        <span className="eyebrow mb-4">Rooms & Pricing</span>
+        <h2 className="section-title mt-4 mb-4 text-balance">{t("pricing.title")}</h2>
+        <p className="section-subtitle mx-auto mb-2">{t("pricing.range")}</p>
+        <p className="text-sm text-neutral-500">{t("pricing.daily_price")}</p>
+      </div>
 
-      
-        <div className="inline-flex p-1 bg-stone-200 rounded-lg items-center gap-1">
+      <div className="flex justify-center mb-10 md:mb-12">
+        <div className="inline-flex p-1.5 bg-neutral-100 rounded-full items-center gap-1">
           {tabs.map((tab) => {
             const button = (
               <button
                 key={tab.value}
                 onClick={() => setActiveTab(tab.value)}
                 className={cn(
-                  "px-4 py-2 text-sm font-medium rounded-md transition-colors",
+                  "px-5 md:px-6 py-2.5 text-sm font-semibold rounded-full transition-all duration-300",
                   activeTab === tab.value
-                    ? "bg-white text-stone-900 shadow-sm"
-                    : "text-stone-600 hover:bg-white/50"
+                    ? "bg-neutral-900 text-white shadow-soft"
+                    : "text-neutral-600 hover:text-neutral-900"
                 )}
                 type="button"
               >
@@ -148,51 +135,75 @@ export function RoomTypesTabs() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {filteredRoomTypes.map((room, index) => (
-          <Card key={index} className="overflow-hidden">
-            <div className="aspect-video bg-gradient-to-br from-slate-200 to-slate-300 relative">
-              <Image
-                src={room.image}
-                alt={t(`pricing.plans.${room.key.replace(/_\d+$/, '')}.name`, room.key)}
-                fill
-                className="object-cover"
-              />
-            </div>
-            <CardHeader>
-              <CardTitle>{t(`pricing.plans.${room.key.replace(/_\d+$/, '')}.name`, room.key)}</CardTitle>
-              <CardDescription>
-                {t(`pricing.plans.${room.key.replace(/_\d+$/, '')}.description`, '')}
-                <div className="mt-2">
-                  <span className="text-2xl font-bold text-stone-900">{room.price}원</span>
-                  <span className="text-stone-600"> / {room.period}</span>
-                </div>
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <div className="space-y-3 mb-4">
-                <div className="flex justify-between text-sm">
-                  <span className="text-muted-foreground">{t("pricing.date", "이용가능일")}</span>
-                  <span className="font-medium">{room.day}</span>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+        {filteredRoomTypes.map((room, index) => {
+          const baseKey = room.key.replace(/_\d+$/, "")
+          const name = t(`pricing.plans.${baseKey}.name`, room.key)
+          const description = t(`pricing.plans.${baseKey}.description`, "")
+          const features = Object.entries(
+            t(`pricing.plans.${baseKey}.features`, { returnObjects: true }) as Record<
+              string,
+              string
+            >
+          )
+
+          return (
+            <article
+              key={index}
+              className="group rounded-3xl overflow-hidden bg-white border border-neutral-200/80 shadow-soft flex flex-col"
+            >
+              <div className="aspect-[4/3] bg-neutral-100 relative overflow-hidden">
+                <Image
+                  src={room.image}
+                  alt={name}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover img-hover"
+                />
+                {room.badge && (
+                  <span className="absolute top-4 left-4 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white text-neutral-900 shadow-soft">
+                    {room.badge}
+                  </span>
+                )}
+                <div className="absolute top-4 right-4 inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-black/40 text-white backdrop-blur">
+                  {room.type === "shower" ? "개별 샤워실" : "공용 샤워실"}
                 </div>
               </div>
-              <div className="border-t pt-4 mb-4">
-                <h4 className="text-sm font-semibold mb-2">{t("pricing.features", "특징")}</h4>
-                <ul className="space-y-2" style={{ height: '104px' }}>
-                  {Object.entries(t(`pricing.plans.${room.key.replace(/_\d+$/, '')}.features`, { returnObjects: true }) as Record<string, string>).map(([key, feature]) => (
-                    <li key={key} className="flex items-center text-sm text-muted-foreground">
-                      <span className="text-primary mr-2">✓</span>
-                      {feature}
+              <div className="flex flex-col flex-1 p-6 md:p-7">
+                <h3 className="text-lg md:text-xl font-bold text-neutral-900 mb-1.5 leading-tight">
+                  {name}
+                </h3>
+                {description && (
+                  <p className="text-sm text-neutral-500 mb-5 line-clamp-2 leading-relaxed">
+                    {description}
+                  </p>
+                )}
+                <div className="flex items-baseline gap-2 mb-5 pb-5 border-b border-neutral-100">
+                  <span className="text-3xl font-bold text-neutral-900 tracking-tight">
+                    {room.price}
+                  </span>
+                  <span className="text-sm text-neutral-500">원 / {room.period}</span>
+                </div>
+                <ul className="space-y-2.5 mb-6 flex-1">
+                  {features.map(([key, feature]) => (
+                    <li key={key} className="flex items-start gap-2.5 text-sm text-neutral-600">
+                      <span className="flex h-5 w-5 items-center justify-center rounded-full bg-accent/10 text-accent mt-0.5 shrink-0">
+                        <Check className="h-3 w-3" strokeWidth={3} />
+                      </span>
+                      <span>{feature}</span>
                     </li>
                   ))}
                 </ul>
+                <Link href="/contact" className="mt-auto">
+                  <Button className="w-full group/btn" variant="default">
+                    {t("pricing.book", "예약하기")}
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-0.5" />
+                  </Button>
+                </Link>
               </div>
-              <Link href="/rooms">
-                <Button className="w-full">{t("pricing.book", "예약하기")}</Button>
-              </Link>
-            </CardContent>
-          </Card>
-        ))}
+            </article>
+          )
+        })}
       </div>
     </section>
   )

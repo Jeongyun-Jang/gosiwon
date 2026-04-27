@@ -3,9 +3,6 @@
 import { MainCarousel } from "@/components/home/main-carousel"
 import { KeywordsSection } from "@/components/home/keywords-section"
 import { CommonFacilitiesSection } from "@/components/home/common-facilities-section"
-import { PricingSection } from "@/components/home/pricing-section"
-import { ContactCard } from "@/components/home/contact-card"
-import { DirectionsCard } from "@/components/home/directions-card"
 import { RoomTypesTabs } from "@/app/facilities/components/room-types-tabs"
 
 import { IntroCardsSection } from "@/components/home/intro-cards-section"
@@ -14,8 +11,8 @@ import { FAQSection } from "@/components/home/faq-section"
 import { StructuredData } from "@/components/structured-data"
 import { useTranslation } from "react-i18next"
 
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { gsap } from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
 
 import { useEffect } from "react"
 
@@ -27,54 +24,71 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
   const { t } = useTranslation()
 
   useEffect(() => {
-    const initAnimations = () => {
-      gsap.registerPlugin(ScrollTrigger);
-      gsap.set(".section1", {autoAlpha: 0});
-      gsap.to(".section1", {autoAlpha: 1, duration: 2, scrollTrigger: {trigger: ".section1-container", start: "top 80%", once: true}});
-      gsap.set(".section2", {autoAlpha: 0});
-      gsap.to(".section2", {autoAlpha: 1, duration: 2, scrollTrigger: {trigger: ".section2-container", start: "top 80%", once: true}});
-      gsap.set(".section3", {autoAlpha: 0});
-      gsap.to(".section3", {autoAlpha: 1, duration: 2, scrollTrigger: {trigger: ".section3-container", start: "top 80%", once: true}});
-    };
-    initAnimations();
-  }, []);
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    if (prefersReducedMotion) return
+
+    gsap.registerPlugin(ScrollTrigger)
+    gsap.set(".value-statement", { autoAlpha: 0, y: 32 })
+    gsap.to(".value-statement", {
+      autoAlpha: 1,
+      y: 0,
+      duration: 1.1,
+      stagger: 0.2,
+      ease: "power3.out",
+      scrollTrigger: { trigger: ".value-statements", start: "top 80%", once: true },
+    })
+  }, [])
 
   return (
     <>
       <StructuredData data={structuredData} />
-      <section className="relative" style={{backgroundImage: 'url("/images/bg/bg-default.png")', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat'}}>
-        <div className="container px-0 md:px-4">
-          <div>
-            <div className="md:col-span-2">
-              <MainCarousel />
-            </div>
-          </div> 
-        </div>
+
+      {/* Hero */}
+      <section className="relative">
+        <MainCarousel />
         <KeywordsSection />
       </section>
-      <section className="h-screen flex items-center justify-center section1-container relative" style={{backgroundImage: 'url("/images/bg/bg-default.png")', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat'}}>
+
+      {/* Value statements */}
+      <section
+        className="value-statements section bg-white"
+        aria-labelledby="value-statements-heading"
+      >
+        <h2 id="value-statements-heading" className="sr-only">
+          {t("home.title")}
+        </h2>
         <div className="container">
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-[#191f28] leading-[2] section1 whitespace-pre-wrap">{t("home.section1")}</h1>
+          <div className="max-w-4xl mx-auto space-y-20 md:space-y-28">
+            {[t("home.section1"), t("home.section2"), t("home.section3")].map((text, idx) => (
+              <div key={idx} className="value-statement">
+                <div className="flex flex-col md:flex-row md:items-start gap-6 md:gap-12">
+                  <div className="md:w-32 shrink-0">
+                    <span className="block text-5xl md:text-6xl font-bold text-accent/90 tracking-tight leading-none">
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
+                    <span className="block w-12 h-px bg-neutral-300 mt-5" />
+                  </div>
+                  <h3 className="flex-1 text-2xl md:text-3xl lg:text-4xl font-bold text-neutral-900 leading-[1.3] tracking-tight whitespace-pre-wrap text-balance">
+                    {text}
+                  </h3>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
-      <section className="h-screen flex items-center justify-center section2-container relative">
-        <div className="container">
-          <p className="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-[#191f28] leading-[2] section2 whitespace-pre-wrap">{t("home.section2")}</p>
-        </div>
-      </section>
-      <section className="h-screen flex items-center justify-center section3-container relative">
-        <div className="container">
-          <p className="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-[#191f28] leading-[2] section3 whitespace-pre-wrap">{t("home.section3")}</p>
-        </div>
-      </section>
+
       <IntroCardsSection />
       <CommonFacilitiesSection />
-      <div className="max-w-4xl mx-auto px-4"> 
-        <RoomTypesTabs />
-      </div>
-      {/* <PricingSection /> */}
+
+      <section className="bg-white">
+        <div className="container">
+          <RoomTypesTabs />
+        </div>
+      </section>
+
       <DirectionsSection />
       <FAQSection />
-   </>
+    </>
   )
 }
