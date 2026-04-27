@@ -21,7 +21,7 @@ export function AboutContent() {
               <Sparkles className="h-3.5 w-3.5 text-accent-bright" />
               About Elivingtel
             </span>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] mb-5 text-balance">
+            <h1 className="text-4xl md:text-5xl lg:text-5xl font-bold tracking-tight leading-[1.1] mb-5 text-balance">
               {t("about.title")}
             </h1>
             <p className="text-base md:text-lg text-white/70 leading-relaxed max-w-2xl">

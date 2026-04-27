@@ -43,21 +43,6 @@ export function ContactCards() {
             {t("contact_cards.kakao.id")}
           </p>
         </div>
-        <button
-          className="w-full flex items-center justify-center gap-3 px-5 py-3.5 rounded-full transition-all hover:brightness-95 active:scale-[0.98]"
-          style={{ backgroundColor: "#FEE500" }}
-          onClick={() => window.open("https://pf.kakao.com/_xoDLzX", "_blank")}
-        >
-          <Image
-            src="/images/logo/icon-kakao.png"
-            alt="Kakao Talk"
-            width={24}
-            height={24}
-          />
-          <span className="font-bold text-sm" style={{ color: "#191919" }}>
-            {t("contact_cards.kakao.button")}
-          </span>
-        </button>
       </div>
     </div>
   )

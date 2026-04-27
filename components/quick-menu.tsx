@@ -40,15 +40,15 @@ export function QuickMenu() {
               </a>
             </li>
             <li>
-              <a
+              {/* <a
                 href={`https://pf.kakao.com/_${CONTACT.kakao}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2"
-              >
+              > */}
                 <MessageCircle className="h-4 w-4 shrink-0" />
-                <span>카카오톡ID: e-livingtel </span>
-              </a>
+                <span>카카오톡ID: lovebicycle </span>
+              {/* </a> */}
             </li>
             <li>
               <a

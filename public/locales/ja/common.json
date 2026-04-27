@@ -130,7 +130,7 @@
             "wifi": { "name": "無料Wi‑Fi", "description": "全室高速インターネット" },
             "kitchen": { "name": "キッチン/食事", "description": "ご飯・キムチ 無料" },
             "shower": { "name": "共用シャワー室", "description": "広く清潔なシャワー空間" },
-            "laundry": { "name": "洗濯設備", "description": "洗濯機・乾燥機・洗剤提供" },
+            "laundry": { "name": "洗濯設備", "description": "洗濯機 提供" },
             "hvac": { "name": "冷暖房", "description": "エアコン・暖房完備" },
             "fire": { "name": "火災安全", "description": "感知器・非常灯・スプリンクラー" }
         }
@@ -233,7 +233,7 @@
         },
         "kakao": {
             "title": "KakaoTalk お問い合わせ",
-            "id": "KakaoTalk ID: e-livingtel",
+            "id": "KakaoTalk ID: lovebicycle",
             "description": "KakaoTalk チャンネルを追加してお問い合わせください。",
             "button": "KakaoTalk を開く"
         }
@@ -448,9 +448,10 @@
     },
     "home_gallery": {
         "images": [
+            { "title": "キッチン 1", "alt": "瑞草駅コシウォン共用キッチンの内部" },
             { "title": "キッチン 2", "alt": "江南短期宿泊Elivingtel共用キッチン写真" },
-            { "title": "キッチン 3", "alt": "瑞草駅外国人宿泊リビングテル共用キッチン内部" },
-            { "title": "キッチン 4", "alt": "瑞草駅コシウォンキッチン施設" },
+            { "title": "キッチン 5", "alt": "江南短期宿泊Elivingtelキッチン写真" },
+            { "title": "キッチン 6", "alt": "瑞草駅コシウォン共用キッチン内部の写真" },
             { "title": "客室 1", "alt": "瑞草駅コシウォン個室の内部" },
             { "title": "客室 2", "alt": "江南短期宿泊Elivingtelの部屋写真" },
             { "title": "客室 3", "alt": "瑞草駅外国人宿泊リビングテル内部" },

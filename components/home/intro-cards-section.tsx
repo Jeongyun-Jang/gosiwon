@@ -38,7 +38,7 @@ export function IntroCardsSection() {
                 </li>
                 <li className="flex items-center gap-3">
                   <MessageCircle className="h-4 w-4 text-white/50 shrink-0" />
-                  <span>e-livingtel</span>
+                  <span>lovebicycle</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail className="h-4 w-4 text-white/50 shrink-0" />
@@ -56,7 +56,7 @@ export function IntroCardsSection() {
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </Button>
-              <Button
+              {/* <Button
                 variant="outline"
                 className="w-full bg-[#f9e000] border-white/20 text-black hover:bg-white shadow-none"
                 asChild
@@ -74,7 +74,7 @@ export function IntroCardsSection() {
                   />
                   <span>{t("intro_cards.contact.kakao_channel")}</span>
                 </a>
-              </Button>
+              </Button> */}
             </div>
           </Reveal>
 

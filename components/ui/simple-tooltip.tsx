@@ -11,7 +11,7 @@ interface TooltipProps {
 }
 
 const tooltipBubbleClass =
-    "absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 text-xs text-white bg-black rounded shadow-lg whitespace-nowrap z-50 pointer-events-none"
+    "absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 text-xs text-white bg-black rounded shadow-lg whitespace-nowrap z-40 pointer-events-none"
 
 function TooltipBubble({ content }: { content: React.ReactNode }) {
     return (

@@ -124,7 +124,7 @@
             "wifi": { "name": "Free Wi-Fi", "description": "High-speed internet in all rooms" },
             "kitchen": { "name": "Kitchen/Meals", "description": "Rice, kimchi free" },
             "shower": { "name": "Shared Showers", "description": "Spacious and clean shower rooms" },
-            "laundry": { "name": "Laundry Facilities", "description": "Washer, dryer, detergent provided" },
+            "laundry": { "name": "Laundry Facilities", "description": "Washer provided" },
             "hvac": { "name": "AC/Heating", "description": "Air conditioning and heating" },
             "fire": { "name": "Fire Safety", "description": "Detectors, emergency lights, sprinklers" }
         }
@@ -233,7 +233,7 @@
         },
         "kakao": {
             "title": "KakaoTalk Inquiry",
-            "id": "KakaoTalk ID: e-livingtel",
+            "id": "KakaoTalk ID: lovebicycle",
             "description": "Add us on KakaoTalk channel and message us.",
             "button": "Open KakaoTalk"
         }
@@ -448,9 +448,10 @@
     },
     "home_gallery": {
         "images": [
+            { "title": "Kitchen 1", "alt": "Interior view of shared kitchen at Seocho Station goshiwon" },
             { "title": "Kitchen 2", "alt": "Shared kitchen photo at Elivingtel Gangnam short-term stay" },
-            { "title": "Kitchen 3", "alt": "Interior of shared kitchen at Elivingtel Seocho Station" },
-            { "title": "Kitchen 4", "alt": "Kitchen facilities at Seocho Station goshiwon" },
+            { "title": "Kitchen 5", "alt": "Kitchen photo at Elivingtel Gangnam short-term stay" },
+            { "title": "Kitchen 6", "alt": "Interior photo of shared kitchen at Seocho Station goshiwon" },
             { "title": "Room 1", "alt": "Interior of private room at Seocho Station goshiwon" },
             { "title": "Room 2", "alt": "Room photo at Elivingtel Gangnam short-term stay" },
             { "title": "Room 3", "alt": "Interior of Elivingtel Seocho Station accommodation" },

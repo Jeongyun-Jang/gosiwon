@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "서초역 고시원 Elivingtel 공용시설 | Common Facilities · Free Wi-Fi, Kitchen, Laundry",
   description:
-    "서초역 고시원 Elivingtel 공용시설 — 무료 Wi-Fi, 공용 주방(밥/김치 무료), 세탁기·건조기, 24시간 CCTV. Common facilities at Seocho goshiwon: free Wi-Fi, shared kitchen with free rice/kimchi/ramen/coffee, washer & dryer, 24h CCTV. 共用施設 / 公共设施.",
+    "서초역 고시원 Elivingtel 공용시설 — 무료 Wi-Fi, 공용 주방(밥/김치 무료), 세탁기 제공, 24시간 CCTV. Common facilities at Seocho goshiwon: free Wi-Fi, shared kitchen with free rice/kimchi/ramen/coffee, washer & dryer, 24h CCTV. 共用施設 / 公共设施.",
   keywords: [
     "서초역 고시원 공용시설",
     "서초역 리빙텔",

@@ -73,7 +73,7 @@ export function Footer() {
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/5 text-accent-bright">
                   <MessageCircle className="h-3.5 w-3.5" />
                 </span>
-                <span className="text-neutral-300">e-livingtel</span>
+                <span className="text-neutral-300">lovebicycle</span>
               </li>
               <li className="flex items-center gap-3">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/5 text-accent-bright">

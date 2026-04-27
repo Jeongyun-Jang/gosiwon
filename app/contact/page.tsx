@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "서초역 고시원 Elivingtel 상담문의 | Contact · KakaoTalk · Phone (EN/JA/ZH/KO)",
   description:
-    "서초역 고시원 Elivingtel 상담문의. 전화 010-3204-4961 또는 카카오톡 채널 (e-livingtel)로 문의하세요. Contact Seocho Station goshiwon Elivingtel by phone or KakaoTalk. English / Japanese / Chinese / Korean inquiries welcome. お問い合わせ / 联系我们.",
+    "서초역 고시원 Elivingtel 상담문의. 전화 010-3204-4961 또는 카카오톡 채널 (lovebicycle)로 문의하세요. Contact Seocho Station goshiwon Elivingtel by phone or KakaoTalk. English / Japanese / Chinese / Korean inquiries welcome. お問い合わせ / 联系我们.",
   keywords: [
     "서초역 고시원 상담문의",
     "서초역 리빙텔 문의",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact | 서초역 고시원 Elivingtel 상담문의",
     description:
-      "Phone 010-3204-4961 or KakaoTalk @e-livingtel. Multilingual inquiries (EN / JA / ZH / KO).",
+      "Phone 010-3204-4961 or KakaoTalk @lovebicycle. Multilingual inquiries (EN / JA / ZH / KO).",
     url: "/contact",
     images: ["/images/main/main-05.png"],
     locale: "ko_KR",

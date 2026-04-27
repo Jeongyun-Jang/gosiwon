@@ -21,6 +21,7 @@ const galleryImageSources = [
   "/images/room/1-5.png",
   "/images/room/1-7.png",
   "/images/room/1-8.png",
+  "/images/room/1-9.png",
 ]
 
 export function GallerySection() {

@@ -16,6 +16,7 @@ const galleryImageSources = [
   { src: "/images/room/1-5.png", index: 5 },
   { src: "/images/room/1-7.png", index: 7 },
   { src: "/images/room/1-8.png", index: 8 },
+  { src: "/images/room/1-9.png", index: 9 },
 ]
 
 export function GallerySection() {

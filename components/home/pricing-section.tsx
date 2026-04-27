@@ -158,12 +158,12 @@ export function PricingSection() {
                     </li>
                   ))}
                 </ul>
-                <Button 
+                {/* <Button 
                   className="w-full bg-blue-900 hover:bg-blue-800 text-white font-medium transition-colors"
                   onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}
                 >
                   {t("pricing.book")}
-                </Button>
+                </Button> */}
               </CardContent>
             </Card>
           ))}
@@ -172,7 +172,7 @@ export function PricingSection() {
           <p className="text-sm text-muted-foreground mb-4">
             {t("pricing.footer_note")}
           </p>
-          <Button variant="outline" onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}>{t("pricing.detail")}</Button>
+          {/* <Button variant="outline" onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}>{t("pricing.detail")}</Button> */}
         </div>
       </div>
     </section>

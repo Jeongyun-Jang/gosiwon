@@ -31,7 +31,8 @@ export function MainCarousel() {
       subtitle: t("carousel.slide1.subtitle"),
     },
     {
-      src: "/images/main/main-03.png",
+            src: "/images/main/main-05.png",
+
       alt: t("carousel.slide3.alt"),
       title: t("carousel.slide3.title"),
       subtitle: t("carousel.slide3.subtitle"),
@@ -43,7 +44,8 @@ export function MainCarousel() {
       subtitle: t("carousel.slide4.subtitle"),
     },
     {
-      src: "/images/main/main-05.png",
+            src: "/images/main/main-03.png",
+
       alt: t("carousel.slide5.alt"),
       title: t("carousel.slide5.title"),
       subtitle: t("carousel.slide5.subtitle"),
@@ -74,44 +76,47 @@ export function MainCarousel() {
             return (
               <CarouselItem key={index} className="pl-0 relative">
                 <div className="relative w-full h-[560px] md:h-[640px] lg:h-[720px] overflow-hidden">
+                  {/* Mobile: white gradient background (image hidden) */}
+                  <div className="absolute inset-0 md:hidden bg-gradient-to-r from-neutral-100 via-neutral-50 to-white" />
+
                   <Image
                     src={image.src}
                     alt={image.alt}
                     fill
                     priority={index === 0}
                     sizes="100vw"
-                    className={`object-cover transition-transform duration-[6000ms] ease-out ${
+                    className={`hidden md:block object-cover transition-transform duration-[6000ms] ease-out ${
                       isActive ? "scale-105" : "scale-100"
                     }`}
                   />
-                  {/* Layered gradient overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-black/20" />
-                  <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-transparent to-transparent" />
+                  {/* Layered gradient overlay (desktop only) */}
+                  <div className="absolute inset-0 hidden md:block bg-gradient-to-t from-black/70 via-black/30 to-black/20" />
+                  <div className="absolute inset-0 hidden md:block bg-gradient-to-r from-black/50 via-transparent to-transparent" />
 
                   {/* Hero content */}
-                  <div className="absolute inset-0 flex items-end md:items-center">
+                  <div className="absolute inset-0 flex items-center">
                     <div className="container">
                       <div
                         key={`${index}-${isActive ? "in" : "out"}`}
-                        className={`max-w-2xl text-white pb-16 md:pb-0 ${
+                        className={`max-w-2xl text-neutral-900 md:text-white ${
                           isActive ? "fade-in-up" : "opacity-0"
                         }`}
                       >
-                        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs font-medium tracking-wide mb-5 md:mb-6">
+                        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900/5 md:bg-white/15 backdrop-blur-md border border-neutral-900/10 md:border-white/20 text-xs font-medium tracking-wide mb-5 md:mb-6">
                           <MapPin className="h-3.5 w-3.5" />
                           {t("home_extras.carousel_location_badge")}
                         </span>
                         <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight mb-4 md:mb-5 text-balance">
                           {image.title}
                         </h2>
-                        <p className="text-base md:text-xl text-white/85 leading-relaxed max-w-xl mb-7 md:mb-9">
+                        <p className="text-base md:text-xl text-neutral-600 md:text-white/85 leading-relaxed max-w-xl mb-7 md:mb-9">
                           {image.subtitle}
                         </p>
                         <div className="flex flex-col sm:flex-row gap-3">
                           <Link href="/contact">
                             <Button
                               size="lg"
-                              className="group w-full sm:w-auto bg-white text-neutral-900 hover:bg-white shadow-elevated"
+                              className="group w-full sm:w-auto bg-neutral-900 md:bg-white text-white md:text-neutral-900 hover:bg-neutral-800 md:hover:bg-white shadow-elevated"
                             >
                               {t("home_extras.carousel_cta_inquiry")}
                               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -121,7 +126,7 @@ export function MainCarousel() {
                             <Button
                               variant="outline"
                               size="lg"
-                              className="w-full sm:w-auto bg-white/10 border-white/30 text-white hover:bg-white hover:text-neutral-900 backdrop-blur-md"
+                              className="w-full sm:w-auto bg-transparent md:bg-white/10 border-neutral-300 md:border-white/30 text-neutral-900 md:text-white hover:bg-neutral-900 md:hover:bg-white hover:text-white md:hover:text-neutral-900 backdrop-blur-md"
                             >
                               <Phone className="h-4 w-4" />
                               010-3204-4961
@@ -149,7 +154,9 @@ export function MainCarousel() {
             key={idx}
             onClick={() => api?.scrollTo(idx)}
             className={`h-1.5 rounded-full transition-all duration-300 ${
-              idx === current ? "w-8 bg-white" : "w-1.5 bg-white/50 hover:bg-white/75"
+              idx === current
+                ? "w-8 bg-neutral-900 md:bg-white"
+                : "w-1.5 bg-neutral-400 md:bg-white/50 hover:bg-neutral-600 md:hover:bg-white/75"
             }`}
             aria-label={`Go to slide ${idx + 1}`}
           />

@@ -10,8 +10,8 @@ import { cn } from "@/lib/utils"
 const CONTACT = {
   mobile: "010-3204-4961",
   mobileTel: "01032044961",
-  kakaoId: "e-livingtel",
-  kakaoUrl: "https://pf.kakao.com/_xoDLzX",
+  kakaoId: "lovebicycle",
+  // kakaoUrl: "https://pf.kakao.com/_xoDLzX",
   email: "webmaster@elivingtel.co.kr",
 }
 
@@ -107,7 +107,7 @@ export function FloatingContactButton() {
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </Button>
-              <Button
+              {/* <Button
                 asChild
                 variant="outline"
                 className="h-11 w-full rounded-xl border-0 bg-[#FEE500] text-[14px] font-semibold text-black hover:bg-[#FEE500]/90"
@@ -125,7 +125,7 @@ export function FloatingContactButton() {
                   />
                   <span>{t("intro_cards.contact.kakao_channel")}</span>
                 </a>
-              </Button>
+              </Button> */}
             </div>
           </div>
         )}

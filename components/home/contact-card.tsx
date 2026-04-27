@@ -28,12 +28,12 @@ export function ContactCard() {
               이메일: webmaster@elivingtel.co.kr
             </p> */}
           </div>
-          <div className="flex gap-x-2">
+          {/* <div className="flex gap-x-2">
             <Button className="w-full" size="lg" onClick={() => window.open('https://pf.kakao.com/_xoDLzX', '_blank')}>
               <MessageCircle className="h-4 w-4 mr-2 align-middle" />
               {t("home_contact.kakao_inquiry")}
             </Button>
-          </div>
+          </div> */}
         </div >
       </CardContent>
     </Card>
