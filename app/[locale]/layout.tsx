@@ -1,9 +1,11 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import dynamic from "next/dynamic"
 import { Inter } from "next/font/google"
 import "../globals.css"
 import { I18nProvider } from "@/components/i18n-provider"
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
+import { FloatingContactButton } from "@/components/floating-contact-button"
 import {
   DEFAULT_LOCALE,
   HREFLANG,
@@ -15,13 +17,6 @@ import {
   localeCanonical,
   type Locale,
 } from "@/lib/locale"
-
-const Header = dynamic(() => import("@/components/header").then((mod) => mod.Header), { ssr: false })
-const Footer = dynamic(() => import("@/components/footer").then((mod) => mod.Footer), { ssr: false })
-const FloatingContactButton = dynamic(
-  () => import("@/components/floating-contact-button").then((mod) => mod.FloatingContactButton),
-  { ssr: false }
-)
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -135,6 +130,10 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
       },
     },
     formatDetection: { telephone: true, address: true, email: true },
+    icons: {
+      icon: "/images/logo/icon-kakao.png",
+      apple: "/images/logo/icon-kakao.png",
+    },
   }
 }
 
