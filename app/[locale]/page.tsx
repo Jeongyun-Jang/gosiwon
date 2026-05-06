@@ -15,25 +15,25 @@ const PAGE_META: Record<Locale, { title: string; description: string; image: str
     title: "서초역 고시원 Elivingtel | 강남 단기숙소·외국인 환영 리빙텔",
     description:
       "서초역 도보 1분 Elivingtel. 강남 단기숙소, 영어·일본어·중국어 응대. 개인 샤워실·외창·24시간 CCTV. 1일 2~3만 원, 키 보증금 1만 원.",
-    image: "/images/main/main-01.png",
+    image: "/images/og/og-image.png",
   },
   en: {
     title: "Elivingtel | Seocho Station Goshiwon · Gangnam Short-Stay Seoul",
     description:
       "Seocho Station goshiwon — 1-min walk from Line 2 Seocho Stn. Affordable private rooms in Gangnam, Seoul. Multilingual staff (EN/JA/ZH/KO). KRW 20,000–30,000/day.",
-    image: "/images/main/main-01.png",
+    image: "/images/og/og-image.png",
   },
   ja: {
     title: "Elivingtel | 瑞草駅コシウォン・ソウル江南の短期滞在",
     description:
       "ソウル地下鉄2号線・瑞草駅徒歩1分のコシウォン。江南エリアの個室短期滞在。英語・日本語・中国語対応。1日2~3万ウォンから。",
-    image: "/images/main/main-01.png",
+    image: "/images/og/og-image.png",
   },
   zh: {
     title: "Elivingtel | 瑞草站考试院・首尔江南短租公寓",
     description:
       "首尔地铁2号线瑞草站步行1分钟。江南地区个人房间短租，工作人员可使用英语·日语·中文·韩语。每日2~3万韩元起。",
-    image: "/images/main/main-01.png",
+    image: "/images/og/og-image.png",
   },
 }
 

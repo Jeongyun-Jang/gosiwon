@@ -247,7 +247,7 @@
         "location": "Location",
         "transport": "Transportation",
         "address": "3F, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul 06647",
-        "address_short": "1552-15 Seocho-dong, Seocho-gu, Seoul",
+        "address_short": "3F, 12-3 Banpo-daero 30-gil, Seocho-gu, Seoul",
         "walking": "Go straight from Exit 1 of Seocho Station and turn right (1 min walk)",
         "subway": {
             "title": "Subway",

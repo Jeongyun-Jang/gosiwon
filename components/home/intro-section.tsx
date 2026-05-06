@@ -37,7 +37,7 @@ export function IntroSection() {
           <Card>
             <CardHeader>
               <CardTitle>오시는 길</CardTitle>
-              <CardDescription>서울특별시 서초구 서초동 1552-15</CardDescription>
+              <CardDescription>서울특별시 서초구 반포대로30길 12-3, 3층</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="aspect-video rounded-lg overflow-hidden">

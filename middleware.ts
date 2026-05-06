@@ -3,6 +3,9 @@ import { DEFAULT_LOCALE, LOCALES, type Locale, isLocale } from "@/lib/locale"
 
 const LOCALE_COOKIE = "NEXT_LOCALE"
 
+const BOT_UA =
+  /googlebot|bingbot|applebot|duckduckbot|baiduspider|yandexbot|yeti|daumoa|naverbot|facebookexternalhit|facebookcatalog|twitterbot|linkedinbot|slackbot|slack-imgproxy|telegrambot|whatsapp|kakaotalk-scrap|line-poker|discordbot|embedly|pinterest|skypeuripreview|redditbot|vkshare|w3c_validator|bitlybot/i
+
 function detectLocale(request: NextRequest): Locale {
   const cookie = request.cookies.get(LOCALE_COOKIE)?.value
   if (cookie && isLocale(cookie)) return cookie
@@ -39,7 +42,16 @@ export function middleware(request: NextRequest) {
   const url = request.nextUrl.clone()
   url.pathname = target
   url.search = search
+
+  const userAgent = request.headers.get("user-agent") ?? ""
+  if (BOT_UA.test(userAgent)) {
+    const botResponse = NextResponse.rewrite(url)
+    botResponse.headers.set("Vary", "User-Agent")
+    return botResponse
+  }
+
   const response = NextResponse.redirect(url)
+  response.headers.set("Vary", "User-Agent")
   response.cookies.set(LOCALE_COOKIE, locale, {
     path: "/",
     maxAge: 60 * 60 * 24 * 365,
