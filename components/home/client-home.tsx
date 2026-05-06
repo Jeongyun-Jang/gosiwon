@@ -3,8 +3,8 @@
 import { MainCarousel } from "@/components/home/main-carousel"
 import { KeywordsSection } from "@/components/home/keywords-section"
 import { CommonFacilitiesSection } from "@/components/home/common-facilities-section"
-import { RoomTypesTabs } from "@/app/facilities/components/room-types-tabs"
-import { GallerySection } from "@/app/facilities/components/gallery-section"
+import { RoomTypesTabs } from "@/app/[locale]/facilities/components/room-types-tabs"
+import { GallerySection } from "@/app/[locale]/facilities/components/gallery-section"
 
 import { IntroCardsSection } from "@/components/home/intro-cards-section"
 import { DirectionsSection } from "@/components/home/directions-section"

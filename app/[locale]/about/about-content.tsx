@@ -5,9 +5,11 @@ import { Building2, Globe, ShieldCheck, Check, Sparkles, Phone, ArrowRight } fro
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/reveal"
+import { useLocalizedHref } from "@/lib/use-locale"
 
 export function AboutContent() {
   const { t } = useTranslation()
+  const href = useLocalizedHref()
 
   return (
     <div>
@@ -167,7 +169,7 @@ export function AboutContent() {
                   010-3204-4961
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href={href("/contact")}>
                 <Button variant="outline" size="lg" className="group">
                   {t("page_about.cta_contact_link")}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

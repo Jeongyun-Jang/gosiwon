@@ -6,9 +6,11 @@ import { MapPin, Train, Bus, Navigation } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/reveal"
+import { useLocalizedHref } from "@/lib/use-locale"
 
 export function DirectionsSection() {
   const { t } = useTranslation()
+  const href = useLocalizedHref()
 
   return (
     <section className="section bg-white">
@@ -63,7 +65,7 @@ export function DirectionsSection() {
                   </div>
                 </div>
               </div>
-              <Link href="/location" className="inline-block mt-6">
+              <Link href={href("/location")} className="inline-block mt-6">
                 <Button variant="outline" size="sm" className="group">
                   <Navigation className="h-3.5 w-3.5" />
                   {t("home_extras.directions_detail_button")}

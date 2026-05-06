@@ -1,74 +1,71 @@
 import type { Metadata } from "next"
 import ClientHome from "@/components/home/client-home"
+import {
+  DEFAULT_LOCALE,
+  OG_LOCALE,
+  SITE_URL,
+  buildLanguageAlternates,
+  isLocale,
+  localeCanonical,
+  type Locale,
+} from "@/lib/locale"
 
-const SITE_URL = "https://elivingtel.com"
+const PAGE_META: Record<Locale, { title: string; description: string; image: string }> = {
+  ko: {
+    title: "서초역 고시원 Elivingtel | 강남 단기숙소·외국인 환영 리빙텔",
+    description:
+      "서초역 도보 1분 Elivingtel. 강남 단기숙소, 영어·일본어·중국어 응대. 개인 샤워실·외창·24시간 CCTV. 1일 2~3만 원, 키 보증금 1만 원.",
+    image: "/images/main/main-01.png",
+  },
+  en: {
+    title: "Elivingtel | Seocho Station Goshiwon · Gangnam Short-Stay Seoul",
+    description:
+      "Seocho Station goshiwon — 1-min walk from Line 2 Seocho Stn. Affordable private rooms in Gangnam, Seoul. Multilingual staff (EN/JA/ZH/KO). KRW 20,000–30,000/day.",
+    image: "/images/main/main-01.png",
+  },
+  ja: {
+    title: "Elivingtel | 瑞草駅コシウォン・ソウル江南の短期滞在",
+    description:
+      "ソウル地下鉄2号線・瑞草駅徒歩1分のコシウォン。江南エリアの個室短期滞在。英語・日本語・中国語対応。1日2~3万ウォンから。",
+    image: "/images/main/main-01.png",
+  },
+  zh: {
+    title: "Elivingtel | 瑞草站考试院・首尔江南短租公寓",
+    description:
+      "首尔地铁2号线瑞草站步行1分钟。江南地区个人房间短租，工作人员可使用英语·日语·中文·韩语。每日2~3万韩元起。",
+    image: "/images/main/main-01.png",
+  },
+}
 
-export const metadata: Metadata = {
-  title:
-    "서초역 고시원 Elivingtel | Seocho Goshiwon · Gangnam Short-Stay (English / 日本語 / 中文)",
-  description:
-    "서초역 도보 1분 Elivingtel. 강남 단기숙소·외국인 환영 리빙텔, 영어·일본어·중국어 응대. Seocho Station goshiwon, 1-min walk from Line 2 Seocho Stn. Affordable private rooms in Gangnam, Seoul, with multilingual staff. ソウル江南の短期滞在・首尔江南短租房间.",
-  keywords: [
-    "서초역 고시원",
-    "서초역 리빙텔",
-    "강남 고시원",
-    "서초 단기 숙소",
-    "서초역 원룸텔",
-    "서초역 외국인 숙소",
-    "서초역 단기임대",
-    "강남 단기 숙박",
-    "서초 법원 근처 숙소",
-    "서초역 남성 전용 고시원",
-    "Seocho Station goshiwon",
-    "Seocho goshiwon",
-    "Seocho-gu accommodation",
-    "Gangnam short term stay",
-    "cheap stay Seoul",
-    "Seoul monthly rent",
-    "Seoul accommodation for foreigners",
-    "ソウル コシウォン",
-    "ソウル 短期 滞在",
-    "江南 短期 宿泊",
-    "瑞草駅 宿泊",
-    "首尔 短租 公寓",
-    "江南 月租",
-    "首尔 长租 房间",
-  ],
-  alternates: {
-    canonical: "/",
-    languages: {
-      ko: "/",
-      en: "/",
-      ja: "/",
-      "zh-CN": "/",
-      "x-default": "/",
+export async function generateMetadata({
+  params,
+}: {
+  params: { locale: string }
+}): Promise<Metadata> {
+  const locale = (isLocale(params.locale) ? params.locale : DEFAULT_LOCALE) as Locale
+  const m = PAGE_META[locale]
+  return {
+    title: m.title,
+    description: m.description,
+    alternates: {
+      canonical: localeCanonical(locale, "/"),
+      languages: buildLanguageAlternates("/"),
     },
-  },
-  openGraph: {
-    title:
-      "서초역 고시원 Elivingtel | Seocho Goshiwon · Gangnam Short-Stay",
-    description:
-      "서초역 1분 거리 Elivingtel. 강남 단기숙소, 외국어 가능 (EN / JA / ZH). Affordable private rooms in Gangnam, Seoul.",
-    url: SITE_URL,
-    images: [
-      {
-        url: "/images/main/main-01.png",
-        width: 1200,
-        height: 630,
-        alt: "Elivingtel - 서초역 고시원 / Seocho Station Goshiwon, Gangnam, Seoul",
-      },
-    ],
-    locale: "ko_KR",
-    alternateLocale: ["en_US", "ja_JP", "zh_CN"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title:
-      "서초역 고시원 Elivingtel | Seocho Goshiwon · Gangnam Short-Stay",
-    description:
-      "서초역 1분 거리. 강남 단기숙소, 영어·일본어·중국어 응대.",
-    images: ["/images/main/main-01.png"],
-  },
+    openGraph: {
+      title: m.title,
+      description: m.description,
+      url: localeCanonical(locale, "/"),
+      images: [{ url: m.image, width: 1200, height: 630, alt: m.title }],
+      locale: OG_LOCALE[locale],
+      alternateLocale: Object.values(OG_LOCALE).filter((l) => l !== OG_LOCALE[locale]),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: m.title,
+      description: m.description,
+      images: [m.image],
+    },
+  }
 }
 
 const structuredData = {
@@ -84,7 +81,7 @@ const structuredData = {
     "首尔瑞草考试院",
   ],
   description:
-    "Seocho Station Goshiwon Elivingtel — 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Affordable private rooms in Gangnam, Seoul, with English / Japanese / Chinese / Korean support. 서초역 도보 1분, 강남·서초 단기숙소·외국인 환영 리빙텔.",
+    "Seocho Station Goshiwon Elivingtel — 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Affordable private rooms in Gangnam, Seoul, with English / Japanese / Chinese / Korean support.",
   url: SITE_URL,
   image: [
     `${SITE_URL}/images/main/main-01.png`,
@@ -152,12 +149,7 @@ const breadcrumbData = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      name: "Home",
-      item: SITE_URL,
-    },
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
   ],
 }
 

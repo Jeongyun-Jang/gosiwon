@@ -8,6 +8,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { ChevronLeft, ChevronRight } from "lucide-react"
+import { useLocalizedHref } from "@/lib/use-locale"
 
 const PREVIEW_COUNT = 3
 
@@ -26,6 +27,7 @@ const galleryImageSources = [
 
 export function GallerySection() {
   const { t } = useTranslation()
+  const href = useLocalizedHref()
   const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
   const [isOpen, setIsOpen] = React.useState(false)
   const [currentIndex, setCurrentIndex] = React.useState(0)
@@ -103,7 +105,7 @@ export function GallerySection() {
         <div className="container">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
             {/* <h2 className="text-3xl font-bold text-stone-900">시설 미리보기</h2> */}
-            <Link href="/facilities">
+            <Link href={href("/facilities")}>
               <Button variant="outline" size="lg" className="min-w-[120px]">
                 {t("ui.show_more")}
                 <ChevronRight className="h-6 w-6" />

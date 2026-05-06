@@ -3,15 +3,17 @@
 import Link from "next/link"
 import { useTranslation } from "react-i18next"
 import { Phone, MessageCircle, Mail, MapPin } from "lucide-react"
+import { useLocalizedHref } from "@/lib/use-locale"
 
 export function Footer() {
   const { t } = useTranslation()
+  const href = useLocalizedHref()
   return (
     <footer className="border-t border-neutral-200 bg-slate-900 text-neutral-300">
       <div className="container py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12">
           <div className="md:col-span-5">
-            <Link href="/" className="inline-flex items-center gap-2.5">
+            <Link href={href("/")} className="inline-flex items-center gap-2.5">
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white text-neutral-900 font-bold text-sm">
                 E
               </span>
@@ -34,22 +36,22 @@ export function Footer() {
             </h4>
             <ul className="space-y-3 text-sm">
               <li>
-                <Link href="/about" className="text-neutral-300">
+                <Link href={href("/about")} className="text-neutral-300">
                   {t("nav.about")}
                 </Link>
               </li>
               <li>
-                <Link href="/facilities" className="text-neutral-300">
+                <Link href={href("/facilities")} className="text-neutral-300">
                   {t("nav.facilities")}
                 </Link>
               </li>
               <li>
-                <Link href="/common-facilities" className="text-neutral-300">
+                <Link href={href("/common-facilities")} className="text-neutral-300">
                   {t("nav.common")}
                 </Link>
               </li>
               <li>
-                <Link href="/location" className="text-neutral-300">
+                <Link href={href("/location")} className="text-neutral-300">
                   {t("nav.location")}
                 </Link>
               </li>

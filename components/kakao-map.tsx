@@ -17,8 +17,8 @@ declare global {
 }
 
 export function KakaoMap({
-  latitude = 37.4915, // 반포대로30길 12-3 서광빌딩 위도
-  longitude = 127.0094, // 반포대로30길 12-3 서광빌딩 경도
+  latitude = 37.4915, // 반포대로30길 12-3 위도
+  longitude = 127.0094, // 반포대로30길 12-3 경도
   level = 3,
   className = "",
 }: KakaoMapProps) {
@@ -59,7 +59,7 @@ export function KakaoMap({
 
       // 인포윈도우 추가 (선택사항)
       const infowindow = new window.kakao.maps.InfoWindow({
-        content: '<div style="padding:5px;font-size:12px;">서광빌딩 2층</div>',
+        content: '<div style="padding:5px;font-size:12px;">반포대로30길 12-3, 3층</div>',
       })
       infowindow.open(map, marker)
 

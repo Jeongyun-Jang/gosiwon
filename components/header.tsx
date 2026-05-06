@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import { Home, Info, Building, Bed, Users, MapPin, Phone, Menu, X } from "lucide-react"
 import { useTranslation } from "react-i18next"
-import i18n from "@/lib/i18n"
+import { useLocale, useLocalizedHref } from "@/lib/use-locale"
 import { cn } from "@/lib/utils"
 
 const NAV_ITEMS = [
@@ -21,6 +21,8 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const { t } = useTranslation()
+  const locale = useLocale()
+  const href = useLocalizedHref()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
@@ -39,13 +41,13 @@ export function Header() {
       )}
     >
       <div className="container flex h-16 md:h-20 items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5 group">
+        <Link href={href("/")} className="flex items-center gap-2.5 group">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent text-white font-bold text-sm tracking-tight">
             E
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-base md:text-lg font-bold text-neutral-900 tracking-tight">
-              {i18n.language === "ko" ? "리빙텔" : "Livingtel"}
+              {locale === "ko" ? "리빙텔" : "Livingtel"}
             </span>
             <span className="text-[10px] md:text-[11px] text-neutral-500 tracking-wide">
               Comfort & Convenient Stay
@@ -57,7 +59,7 @@ export function Header() {
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
-              href={item.href}
+              href={href(item.href)}
               className="relative px-3.5 py-2 text-sm font-medium text-neutral-700"
             >
               {t(`nav.${item.key}`)}
@@ -69,7 +71,7 @@ export function Header() {
           <div className="hidden md:block">
             <LanguageSwitcher />
           </div>
-          <Link href="/contact" className="hidden md:inline-flex">
+          <Link href={href("/contact")} className="hidden md:inline-flex">
             <Button variant="cta" size="sm" className="h-9 px-4">
               {t("nav.contact")}
             </Button>
@@ -95,7 +97,7 @@ export function Header() {
                 return (
                   <Link
                     key={item.href}
-                    href={item.href}
+                    href={href(item.href)}
                     className="flex items-center gap-3 py-3 text-base font-medium text-neutral-800"
                     onClick={() => setIsOpen(false)}
                   >

@@ -14,11 +14,13 @@ import {
 import { Button } from "@/components/ui/button"
 import { ArrowRight, MapPin, Phone } from "lucide-react"
 import type { UseEmblaCarouselType } from "embla-carousel-react"
+import { useLocalizedHref } from "@/lib/use-locale"
 
 type EmblaApi = UseEmblaCarouselType[1]
 
 export function MainCarousel() {
   const { t } = useTranslation()
+  const href = useLocalizedHref()
   const [api, setApi] = React.useState<EmblaApi | undefined>(undefined)
   const [current, setCurrent] = React.useState(0)
   const [count, setCount] = React.useState(0)
@@ -112,7 +114,7 @@ export function MainCarousel() {
                           {image.subtitle}
                         </p>
                         <div className="flex flex-col sm:flex-row gap-3">
-                          <Link href="/contact">
+                          <Link href={href("/contact")}>
                             <Button
                               size="lg"
                               className="group w-full sm:w-auto bg-neutral-900 md:bg-white text-white md:text-neutral-900 hover:bg-neutral-800 md:hover:bg-white shadow-elevated"

@@ -14,7 +14,20 @@
       "Bash(node -e \"['ko','en','ja','zh'].forEach\\(l => { try { JSON.parse\\(require\\('fs'\\).readFileSync\\('public/locales/'+l+'/common.json','utf8'\\)\\); console.log\\(l, 'OK'\\); } catch\\(e\\) { console.error\\(l, 'ERR', e.message\\); } }\\)\")",
       "Bash(pnpm exec *)",
       "Bash(grep -o \"tooltip_shower[^}]\\\\{0,200\\\\}\" /Users/jeongyunjang/workspace/elivingtel/.next/server/app/page.js)",
-      "Bash(grep -o \"SimpleTooltip[^\\)]\\\\{20,200\\\\}tooltip_shower[^\\)]\\\\{0,200\\\\}\" /Users/jeongyunjang/workspace/elivingtel/.next/server/app/page.js)"
+      "Bash(grep -o \"SimpleTooltip[^\\)]\\\\{20,200\\\\}tooltip_shower[^\\)]\\\\{0,200\\\\}\" /Users/jeongyunjang/workspace/elivingtel/.next/server/app/page.js)",
+      "Bash(node -e 'JSON.parse\\(require\\('\\\\''fs'\\\\''\\).readFileSync\\('\\\\''/Users/jeongyunjang/workspace/elivingtel/public/locales/__TRACKED_VAR__/common.json'\\\\'', '\\\\''utf8'\\\\''\\)\\)')",
+      "Bash(mkdir -p /Users/jeongyunjang/workspace/elivingtel/app/\\\\[locale\\\\])",
+      "Bash(git mv *)",
+      "Bash(pnpm dev *)",
+      "Bash(curl -sS -o /dev/null -w \"GET / -> %{http_code} \\(redirect: %{redirect_url}\\)\\\\n\" http://localhost:3000/ -H \"Accept-Language: en-US\")",
+      "Bash(curl -sS -o /dev/null -w \"GET /en -> %{http_code}\\\\n\" http://localhost:3000/en)",
+      "Bash(curl -sS -o /dev/null -w \"GET /ko -> %{http_code}\\\\n\" http://localhost:3000/ko)",
+      "Bash(curl -sS -o /dev/null -w \"GET /ja/about -> %{http_code}\\\\n\" http://localhost:3000/ja/about)",
+      "Bash(curl -sS -o /dev/null -w \"GET /zh/contact -> %{http_code}\\\\n\" http://localhost:3000/zh/contact)",
+      "Bash(curl -sS http://localhost:3000/ko)",
+      "Bash(curl -sS http://localhost:3000/en)",
+      "Bash(curl -sS http://localhost:3000/ja/about)",
+      "Bash(curl -sS http://localhost:3000/sitemap.xml)"
     ]
   }
 }

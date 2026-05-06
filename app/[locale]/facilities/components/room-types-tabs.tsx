@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils"
 import { SimpleTooltip } from "@/components/ui/simple-tooltip"
 import { Check, ArrowRight } from "lucide-react"
 import { Reveal } from "@/components/reveal"
+import { useLocalizedHref } from "@/lib/use-locale"
 
 const roomTypes = [
   {
@@ -76,6 +77,7 @@ const tabs: TabConfig[] = [
 
 export function RoomTypesTabs() {
   const { t } = useTranslation()
+  const href = useLocalizedHref()
   const [activeTab, setActiveTab] = useState<ActiveTab>("shower")
 
   const filteredRoomTypes = useMemo<RoomType[]>(() => {
@@ -186,7 +188,7 @@ export function RoomTypesTabs() {
                     </li>
                   ))}
                 </ul>
-                <Link href="/contact" className="mt-auto">
+                <Link href={href("/contact")} className="mt-auto">
                   <Button className="w-full group/btn" variant="default">
                     {t("pricing.book", "예약하기")}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-0.5" />
