@@ -28,7 +28,16 @@ export function ContactCards() {
           >
             010-3204-4961
           </a>
-          <p className="text-xs text-navy">{t("contact_cards.support.email")}</p>
+          <p className="text-xs text-navy mb-5">{t("contact_cards.support.email")}</p>
+          <a
+            href="tel:01032044961"
+            className="group flex w-full items-center justify-center gap-2.5 rounded-full bg-accent/90 text-white px-6 h-14 text-base font-bold shadow-card hover:shadow-elevated active:scale-[0.98] transition-all duration-200"
+          >
+            <span className="flex h-8 w-8 items-center justify-center rounded-full transition-colors">
+              <Phone className="h-4 w-4" />
+            </span>
+            {t("contact_cards.support.button")}
+          </a>
         </div>
       </div>
 

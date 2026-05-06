@@ -229,7 +229,8 @@
         "support": {
             "title": "客户支持中心",
             "description": "欢迎随时咨询",
-            "email": "邮箱: webmaster@elivingtel.co.kr"
+            "email": "邮箱: webmaster@elivingtel.co.kr",
+            "button": "立即拨打"
         },
         "kakao": {
             "title": "KakaoTalk 咨询",
@@ -409,7 +410,7 @@
             "alt": "瑞草站考试院厨房设施"
         },
         "slide5": {
-            "title": "约60间客房运营",
+            "title": "多种类型客房运营",
             "subtitle": "快速介绍您想要的房型",
             "alt": "江南短期住宿Elivingtel厨房照片"
         }

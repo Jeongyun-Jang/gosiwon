@@ -230,7 +230,8 @@
         "support": {
             "title": "고객지원센터",
             "description": "언제든 문의주세요",
-            "email": "이메일: webmaster@elivingtel.co.kr"
+            "email": "이메일: webmaster@elivingtel.co.kr",
+            "button": "전화하기"
         },
         "kakao": {
             "title": "카카오톡 문의",
@@ -355,12 +356,12 @@
         "slide1": {
             "title": "초역세권 프리미엄 입지",
             "subtitle": "합리적인 비용으로 편안하게 머무를 수 있습니다",
-            "alt": "서초역 고시원 공용 주방 내부 모습"
+            "alt": "서초역 고시원 내부 모습"
         },
         "slide2": {
             "title": "단기 숙박부터 장기 거주까지",
             "subtitle": "일정에 맞춰 자유롭게 이용 가능합니다",
-            "alt": "강남 단기숙소 Elivingtel 공용 주방 사진"
+            "alt": "강남 단기숙소 Elivingtel 사진"
         },
         "slide3": {
             "title": "넓은 공용 주방",
@@ -370,12 +371,12 @@
         "slide4": {
             "title": "개인·공용 샤워실 선택 가능",
             "subtitle": "생활 스타일에 맞춰 편리하게 이용",
-            "alt": "서초역 고시원 주방 시설 모습"
+            "alt": "서초역 고시원 시설 모습"
         },
         "slide5": {
-            "title": "약60여 개 객실 운영",
+            "title": "여러 타입의 객실 운영",
             "subtitle": "원하는 타입의 객실 빠른 안내 가능",
-            "alt": "강남 단기숙소 Elivingtel 주방 사진"
+            "alt": "강남 단기숙소 Elivingtel 사진"
         }
     },
     "ui": {

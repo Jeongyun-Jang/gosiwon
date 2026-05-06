@@ -229,7 +229,8 @@
         "support": {
             "title": "Support Center",
             "description": "Contact us anytime",
-            "email": "Email: webmaster@elivingtel.co.kr"
+            "email": "Email: webmaster@elivingtel.co.kr",
+            "button": "Call Now"
         },
         "kakao": {
             "title": "KakaoTalk Inquiry",
@@ -409,7 +410,7 @@
             "alt": "Kitchen facilities view at Seocho Station goshiwon"
         },
         "slide5": {
-            "title": "About 60 Rooms Available",
+            "title": "Various Room Types Available",
             "subtitle": "Quick guidance for your preferred room type",
             "alt": "Kitchen photo at Elivingtel Gangnam short-term accommodation"
         }

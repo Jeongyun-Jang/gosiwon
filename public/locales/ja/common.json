@@ -229,7 +229,8 @@
         "support": {
             "title": "カスタマーサポート",
             "description": "いつでもお問い合わせください",
-            "email": "メール: webmaster@elivingtel.co.kr"
+            "email": "メール: webmaster@elivingtel.co.kr",
+            "button": "電話する"
         },
         "kakao": {
             "title": "KakaoTalk お問い合わせ",
@@ -409,7 +410,7 @@
             "alt": "瑞草駅コシウォンキッチン施設"
         },
         "slide5": {
-            "title": "約60室の客室運営",
+            "title": "多様なタイプの客室運営",
             "subtitle": "希望の客室タイプを迅速にご案内",
             "alt": "江南短期滞在Elivingtelキッチン写真"
         }
