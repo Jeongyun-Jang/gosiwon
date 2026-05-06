@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next"
 
-const SITE_URL = "https://elivingtel.com"
+import { SITE_URL } from "@/lib/locale"
 
 export default function robots(): MetadataRoute.Robots {
   return {

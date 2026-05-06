@@ -1,6 +1,16 @@
 import type { Metadata } from "next"
 import { ContactContent } from "./contact-content"
 import { buildPageMetadata } from "@/lib/page-metadata"
+import { buildBreadcrumbJsonLd } from "@/lib/breadcrumb"
+import { DEFAULT_LOCALE, isLocale, type Locale } from "@/lib/locale"
+import { StructuredData } from "@/components/structured-data"
+
+const BREADCRUMB: Record<Locale, string> = {
+  ko: "상담문의",
+  en: "Contact",
+  ja: "お問い合わせ",
+  zh: "联系我们",
+}
 
 export async function generateMetadata({
   params,
@@ -42,6 +52,12 @@ export async function generateMetadata({
   )
 }
 
-export default function ContactPage() {
-  return <ContactContent />
+export default function ContactPage({ params }: { params: { locale: string } }) {
+  const locale = (isLocale(params.locale) ? params.locale : DEFAULT_LOCALE) as Locale
+  return (
+    <>
+      <StructuredData data={buildBreadcrumbJsonLd(locale, "/contact", BREADCRUMB)} />
+      <ContactContent />
+    </>
+  )
 }

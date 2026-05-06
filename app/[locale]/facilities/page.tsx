@@ -1,6 +1,16 @@
 import type { Metadata } from "next"
 import { FacilitiesContent } from "./facilities-content"
 import { buildPageMetadata } from "@/lib/page-metadata"
+import { buildBreadcrumbJsonLd } from "@/lib/breadcrumb"
+import { DEFAULT_LOCALE, isLocale, type Locale } from "@/lib/locale"
+import { StructuredData } from "@/components/structured-data"
+
+const BREADCRUMB: Record<Locale, string> = {
+  ko: "시설안내",
+  en: "Rooms & Facilities",
+  ja: "施設・客室",
+  zh: "设施与房型",
+}
 
 export async function generateMetadata({
   params,
@@ -42,6 +52,12 @@ export async function generateMetadata({
   )
 }
 
-export default function FacilitiesPage() {
-  return <FacilitiesContent />
+export default function FacilitiesPage({ params }: { params: { locale: string } }) {
+  const locale = (isLocale(params.locale) ? params.locale : DEFAULT_LOCALE) as Locale
+  return (
+    <>
+      <StructuredData data={buildBreadcrumbJsonLd(locale, "/facilities", BREADCRUMB)} />
+      <FacilitiesContent />
+    </>
+  )
 }

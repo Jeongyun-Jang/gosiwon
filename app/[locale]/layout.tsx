@@ -1,7 +1,6 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { Inter } from "next/font/google"
-import "../globals.css"
 import { I18nProvider } from "@/components/i18n-provider"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
@@ -131,8 +130,9 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
     },
     formatDetection: { telephone: true, address: true, email: true },
     icons: {
-      icon: "/images/logo/icon-kakao.png",
-      apple: "/images/logo/icon-kakao.png",
+      icon: "/images/logo/favicon.png",
+      shortcut: "/images/logo/favicon.png",
+      apple: "/images/logo/favicon.png",
     },
   }
 }

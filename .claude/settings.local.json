@@ -30,7 +30,11 @@
       "Bash(curl -sS http://localhost:3000/sitemap.xml)",
       "Bash(curl -sS http://localhost:3000/ja)",
       "Bash(curl -sS http://localhost:3000/zh/about)",
-      "Bash(curl -sS http://localhost:3000/zh/contact)"
+      "Bash(curl -sS http://localhost:3000/zh/contact)",
+      "Bash(curl -sI \"https://www.elivingtel.co.kr/images/og/og-image.png\")",
+      "Bash(curl -sI \"https://www.elivingtel.co.kr/\")",
+      "Bash(curl -v -I \"https://www.elivingtel.co.kr/images/og/og-image.png\")",
+      "WebFetch(domain:elivingtel.com)"
     ]
   }
 }

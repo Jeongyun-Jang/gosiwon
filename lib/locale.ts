@@ -17,7 +17,7 @@ export const OG_LOCALE: Record<Locale, string> = {
   zh: "zh_CN",
 }
 
-export const SITE_URL = "https://elivingtel.com"
+export const SITE_URL = "https://www.elivingtel.co.kr"
 
 export function isLocale(value: string): value is Locale {
   return (LOCALES as readonly string[]).includes(value)
