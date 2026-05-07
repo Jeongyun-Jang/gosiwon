@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elivingtel | 서초역 고시원 · Seocho Goshiwon</title>
+    <meta name="description" content="Elivingtel — Seocho Station Goshiwon, Gangnam, Seoul. Multilingual staff: KO / EN / JA / ZH." />
+    <link rel="canonical" href="https://www.elivingtel.co.kr/ko/" />
+    <link rel="alternate" hreflang="ko" href="https://www.elivingtel.co.kr/ko/" />
+    <link rel="alternate" hreflang="en" href="https://www.elivingtel.co.kr/en/" />
+    <link rel="alternate" hreflang="ja" href="https://www.elivingtel.co.kr/ja/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://www.elivingtel.co.kr/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.elivingtel.co.kr/ko/" />
+    <meta http-equiv="refresh" content="0;url=/ko/" />
+    <script>
+      (function () {
+        try {
+          var supported = ['ko', 'en', 'ja', 'zh'];
+          var saved = document.cookie.replace(/(?:^|.*;\s*)NEXT_LOCALE\s*=\s*([^;]*).*$|^.*$/, '$1');
+          var locale = supported.indexOf(saved) >= 0 ? saved : null;
+          if (!locale) {
+            var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'ko'];
+            for (var i = 0; i < langs.length; i++) {
+              var tag = String(langs[i] || '').toLowerCase();
+              var primary = tag.split('-')[0];
+              if (tag.indexOf('zh') === 0) { locale = 'zh'; break; }
+              if (supported.indexOf(primary) >= 0) { locale = primary; break; }
+            }
+          }
+          if (!locale) locale = 'ko';
+          var qs = window.location.search || '';
+          var hash = window.location.hash || '';
+          window.location.replace('/' + locale + '/' + qs + hash);
+        } catch (e) {
+          window.location.replace('/ko/');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p>Please choose a language / 언어를 선택하세요:</p>
+      <ul>
+        <li><a href="/ko/">한국어</a></li>
+        <li><a href="/en/">English</a></li>
+        <li><a href="/ja/">日本語</a></li>
+        <li><a href="/zh/">中文</a></li>
+      </ul>
+    </noscript>
+  </body>
+</html>
