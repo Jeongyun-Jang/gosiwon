@@ -41,16 +41,40 @@ export function ContactCards() {
         </div>
       </div>
 
-      {/* Kakao */}
-      <div className="rounded-3xl bg-white border border-neutral-200/80 p-7 md:p-9 shadow-soft flex flex-col">
-        <div className="flex-1">
+      {/* Messengers */}
+      <div className="rounded-3xl bg-white border border-neutral-200/80 p-7 md:p-9 shadow-soft flex flex-col gap-5">
+        <div>
           <h3 className="text-xl font-bold text-neutral-900 mb-1.5">
             {t("contact_cards.kakao.title")}
           </h3>
-          <p className="text-sm text-neutral-500 mb-6">{t("contact_cards.kakao.description")}</p>
-          <p className="text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight mb-6">
+          <p className="text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight">
             {t("contact_cards.kakao.id")}
           </p>
+        </div>
+        <div className="border-t border-neutral-200/80 pt-5 flex flex-col gap-3">
+          <div className="flex items-center justify-between">
+            <span className="text-sm font-semibold text-neutral-500">WeChat ID</span>
+            <span className="text-base md:text-lg font-bold text-neutral-900 tracking-tight">
+              lovebicycles
+            </span>
+          </div>
+          <div className="flex items-center justify-between">
+            <span className="text-sm font-semibold text-neutral-500">LINE ID</span>
+            <span className="text-base md:text-lg font-bold text-neutral-900 tracking-tight">
+              lovebicycles
+            </span>
+          </div>
+          <div className="flex items-center justify-between">
+            <span className="text-sm font-semibold text-neutral-500">WhatsApp</span>
+            <a
+              href="https://wa.me/821032044961"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-base md:text-lg font-bold text-neutral-900 tracking-tight hover:text-accent transition-colors"
+            >
+              +82 10-3204-4961
+            </a>
+          </div>
         </div>
       </div>
     </div>
