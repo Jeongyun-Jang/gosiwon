@@ -36,7 +36,16 @@
       "Bash(curl -v -I \"https://www.elivingtel.co.kr/images/og/og-image.png\")",
       "WebFetch(domain:elivingtel.com)",
       "Bash(kill 30580 30552 30550)",
-      "Bash(pkill -f \"next dev\")"
+      "Bash(pkill -f \"next dev\")",
+      "Bash(curl -s -o /dev/null -w \"\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"Root /: HTTP %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"Path /ko: HTTP %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/ko)",
+      "Bash(curl -s -o /dev/null -w \"Path /en/about: HTTP %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/en/about)",
+      "Bash(rm -rf /Users/jeongyunjang/workspace/elivingtel/.next && echo \"done\")"
+    ],
+    "additionalDirectories": [
+      "/tmp",
+      "/Users/jeongyunjang/workspace/elivingtel/.next"
     ]
   }
 }

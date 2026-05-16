@@ -18,21 +18,21 @@ const PAGE_META: Record<Locale, { title: string; description: string; image: str
     image: "/images/og/og-image.png",
   },
   en: {
-    title: "Elivingtel | Seocho Station Goshiwon · Gangnam Short-Stay Seoul",
+    title: "Elivingtel | Cheap Seoul Accommodation in Gangnam · Monthly & Long-Term Stay",
     description:
-      "Seocho Station goshiwon — 1-min walk from Line 2 Seocho Stn. Affordable private rooms in Gangnam, Seoul. Multilingual staff (EN/JA/ZH/KO). KRW 20,000–30,000/day.",
+      "Cheap accommodation in Gangnam, Seoul — 1-min walk from Seocho Stn (Line 2). Private rooms for monthly rental & long-term stay, foreigners welcome. KRW 20,000–30,000/day, daily / weekly / monthly. Refundable KRW 10,000 key deposit only. EN/JA/ZH/KO staff. Great for digital nomads, exchange students, working holiday, plastic-surgery recovery & long-stay travelers.",
     image: "/images/og/og-image.png",
   },
   ja: {
-    title: "Elivingtel | 瑞草駅コシウォン・ソウル江南の短期滞在",
+    title: "Elivingtel | 江南の安い宿・ソウル月極&長期滞在 外国人歓迎",
     description:
-      "ソウル地下鉄2号線・瑞草駅徒歩1分のコシウォン。江南エリアの個室短期滞在。英語・日本語・中国語対応。1日2~3万ウォンから。",
+      "ソウル江南・瑞草駅徒歩1分の安い宿(個室)。月極アパート・長期滞在の外国人歓迎、1日2~3万ウォンから、1日/週/月単位OK。鍵保証金1万ウォンのみ。日本語スタッフ対応。ワーホリ・語学留学・美容整形の術後アフター長期滞在に最適。高速ターミナル・芸術の殿堂も近く。",
     image: "/images/og/og-image.png",
   },
   zh: {
-    title: "Elivingtel | 瑞草站考试院・首尔江南短租公寓",
+    title: "Elivingtel | 首尔江南便宜住宿・月租&长期住宿 外国人欢迎",
     description:
-      "首尔地铁2号线瑞草站步行1分钟。江南地区个人房间短租，工作人员可使用英语·日语·中文·韩语。每日2~3万韩元起。",
+      "首尔江南瑞草站步行1分钟便宜住宿(个人房间)。月租公寓·长期住宿，外国人欢迎，每日2~3万韩元起，日/周/月租自由选择。仅需1万韩元钥匙押金。中文应对。适合留学、工作假期、整形手术术后长期恢复、医美长住。邻近高速巴士客运站与艺术殿堂。",
     image: "/images/og/og-image.png",
   },
 }
@@ -81,7 +81,7 @@ const structuredData = {
     "首尔瑞草考试院",
   ],
   description:
-    "Seocho Station Goshiwon Elivingtel — 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Affordable private rooms in Gangnam, Seoul, with English / Japanese / Chinese / Korean support.",
+    "Elivingtel — affordable accommodation in Gangnam, Seoul. 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Private rooms for monthly rental and long-term stay, foreigners welcome. Multilingual staff (English / Japanese / Chinese / Korean). Korean-style monthly stay (goshiwon / 고시원).",
   url: SITE_URL,
   image: [
     `${SITE_URL}/images/main/main-01.png`,
@@ -132,6 +132,10 @@ const structuredData = {
     { "@type": "LocationFeatureSpecification", name: "Digital Door Lock", value: true },
     { "@type": "LocationFeatureSpecification", name: "Multilingual Staff (EN/JA/ZH/KO)", value: true },
     { "@type": "LocationFeatureSpecification", name: "Sprinkler & Fire Detector", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Monthly Rental Available", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Long-term Stay Available", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Foreigners Welcome (No Korean ID Required)", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Daily / Weekly / Monthly Stay", value: true },
   ],
   hasMap:
     "https://map.kakao.com/?q=%EC%84%9C%EC%B4%88%EB%8F%99%201552-15",
@@ -179,6 +183,30 @@ const faqData = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. Daily rate is KRW 20,000–30,000 depending on room type. 1일 기준 2~3만원입니다.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is monthly rental or long-term stay available? / 월세·장기 체류가 가능한가요?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. We accept daily, weekly, and monthly stays — popular with digital nomads, exchange students, working-holiday travelers, and long-stay visitors. 일/주/월 단위 모두 가능하며 디지털 노마드, 어학연수, 워킹홀리데이, 장기 체류 손님들이 많이 이용합니다.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you accept foreigners without a Korean ID? / 한국 신분증이 없어도 외국인이 이용할 수 있나요?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. A passport is enough — no Korean ID, ARC, or long contract required. English / Japanese / Chinese / Korean staff available. 여권만 있으면 됩니다. 외국인 등록증이나 장기 계약 없이도 이용 가능하며 영어·일본어·중국어 응대가 가능합니다.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is this suitable for plastic surgery recovery stays? / 美容整形の術後・長期滞在に向いていますか? / 适合整形手术术后长期住宿吗?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Many guests use Elivingtel for post-op recovery stays from Gangnam plastic-surgery clinics — quiet private rooms, central AC/heating, daily/weekly/monthly options, and easy taxi access to major clinics. はい、江南の美容整形クリニック後のアフターケア長期滞在にも多くご利用いただいています。是的，许多客人在江南整形手术术后选择本店长期恢复，安静的个人房间、中央空调、可日/周/月租，前往主要医美诊所交通便利。",
       },
     },
     {

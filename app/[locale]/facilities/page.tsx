@@ -29,22 +29,40 @@ export async function generateMetadata({
           keywords: ["서초역 고시원 시설", "서초역 리빙텔 객실", "강남 고시원 객실", "서초 단기 숙소"],
         },
         en: {
-          title: "Rooms & Facilities | Elivingtel Seocho Goshiwon",
+          title: "Rooms & Facilities | Cheap Gangnam Seoul Private Rooms (Monthly Rental)",
           description:
-            "Rooms at Seocho Station goshiwon: private/shared shower, window/corridor rooms, all with free Wi-Fi & central HVAC.",
-          keywords: ["Seocho goshiwon rooms", "Seoul private room", "Gangnam single room rent"],
+            "Affordable private rooms in Gangnam Seoul near Seocho Station — private/shared shower, window/corridor options. Free Wi-Fi & central HVAC. Monthly rental and long-term stay, foreigners welcome.",
+          keywords: [
+            "Seoul private room monthly rental",
+            "cheap private room Seoul Gangnam",
+            "Gangnam single room rent",
+            "Seoul monthly rental for foreigners",
+            "Seoul long term stay room",
+          ],
         },
         ja: {
-          title: "施設・客室タイプ | 瑞草駅コシウォン Elivingtel",
+          title: "客室タイプ | ソウル江南の安い個室・月極/長期滞在",
           description:
-            "瑞草駅コシウォンの客室タイプ：個別シャワー・窓付き・廊下側など多彩なオプション。Wi-Fi・冷暖房完備。",
-          keywords: ["ソウル コシウォン 部屋", "瑞草駅 個室", "江南 単身 部屋"],
+            "ソウル江南・瑞草駅近くの個室紹介：個別シャワー・窓付き・廊下側など多彩なオプション。Wi-Fi・冷暖房完備。月極アパート・長期滞在の外国人歓迎。",
+          keywords: [
+            "ソウル 安い 個室",
+            "江南 月極 個室",
+            "ソウル 長期 滞在 個室",
+            "瑞草駅 個室",
+            "ソウル 単身 部屋 外国人",
+          ],
         },
         zh: {
-          title: "设施与房型 | 瑞草站考试院 Elivingtel",
+          title: "房型介绍 | 首尔江南便宜个人房间・月租/长期住宿",
           description:
-            "瑞草站考试院 Elivingtel 房型介绍：独立淋浴・有窗户・走廊房等多种选择。免费 Wi-Fi 与中央空调。",
-          keywords: ["首尔 考试院 房型", "首尔 单人 房间", "江南 月租"],
+            "首尔江南瑞草站附近便宜个人房间：独立淋浴・有窗户・走廊房等多种选择。免费 Wi-Fi 与中央空调。月租公寓·长期住宿，外国人欢迎。",
+          keywords: [
+            "首尔 单人 房间 便宜",
+            "首尔 月租 个人房间",
+            "江南 月租 房间 外国人",
+            "首尔 长期 住宿 房间",
+            "首爾 月租 房間",
+          ],
         },
       },
     },

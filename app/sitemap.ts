@@ -17,13 +17,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const { path, priority, changeFrequency } of routes) {
     const languages: Record<string, string> = {}
     for (const locale of LOCALES) {
-      languages[HREFLANG[locale]] = `${SITE_URL}/${locale}${path}`
+      languages[HREFLANG[locale]] = `${SITE_URL}/${locale}${path}/`
     }
-    languages["x-default"] = `${SITE_URL}/${DEFAULT_LOCALE}${path}`
+    languages["x-default"] = `${SITE_URL}/${DEFAULT_LOCALE}${path}/`
 
     for (const locale of LOCALES) {
       entries.push({
-        url: `${SITE_URL}/${locale}${path}`,
+        url: `${SITE_URL}/${locale}${path}/`,
         lastModified,
         changeFrequency,
         priority,
