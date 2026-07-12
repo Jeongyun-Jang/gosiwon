@@ -41,7 +41,6 @@ const pricingPlans = [
     featureKeys: [
       "pricing.plans.shower_corridor.features.private_shower",
       "pricing.plans.shower_corridor.features.internal_window",
-      "pricing.plans.shower_corridor.features.quiet_environment",
       "pricing.plans.shower_corridor.features.free_wifi",
     ],
   },
@@ -54,7 +53,6 @@ const pricingPlans = [
     featureKeys: [
       "pricing.plans.mini_window.features.shared_shower",
       "pricing.plans.mini_window.features.external_window",
-      "pricing.plans.mini_window.features.good_ventilation",
       "pricing.plans.mini_window.features.free_wifi",
     ],
   },

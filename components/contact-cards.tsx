@@ -24,7 +24,7 @@ export function ContactCards() {
         <div className="relative">
           <a
             href="tel:01032044961"
-            className="block text-3xl md:text-4xl font-bold text-navy tracking-tight mb-3"
+            className="block text-2xl md:text-4xl font-bold text-navy tracking-tight mb-3"
           >
             010-3204-4961
           </a>

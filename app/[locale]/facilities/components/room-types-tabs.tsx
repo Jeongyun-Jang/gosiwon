@@ -2,14 +2,13 @@
 
 import { useMemo, useState } from "react"
 import { useTranslation } from "react-i18next"
-import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { SimpleTooltip } from "@/components/ui/simple-tooltip"
 import { Check, ArrowRight } from "lucide-react"
 import { Reveal } from "@/components/reveal"
-import { useLocalizedHref } from "@/lib/use-locale"
+import { BookingModal } from "@/components/booking-modal"
 
 const roomTypes = [
   {
@@ -81,7 +80,6 @@ const tabs: TabConfig[] = [
 
 export function RoomTypesTabs() {
   const { t } = useTranslation()
-  const href = useLocalizedHref()
   const [activeTab, setActiveTab] = useState<ActiveTab>("all")
 
   const filteredRoomTypes = useMemo<RoomType[]>(() => {
@@ -192,12 +190,12 @@ export function RoomTypesTabs() {
                     </li>
                   ))}
                 </ul>
-                <Link href={href("/contact")} className="mt-auto">
-                  <Button className="w-full group/btn" variant="default">
+                <BookingModal roomName={name}>
+                  <Button className="w-full group/btn mt-auto" variant="default">
                     {t("pricing.book", "예약하기")}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-0.5" />
                   </Button>
-                </Link>
+                </BookingModal>
               </div>
             </Reveal>
           )
