@@ -12,6 +12,7 @@ const CONTACT = {
   mobileTel: "01032044961",
   kakaoId: "lovebicycle",
   // kakaoUrl: "https://pf.kakao.com/_xoDLzX",
+  whatsappUrl: "https://wa.me/821032044961",
   email: "webmaster@elivingtel.co.kr",
 }
 
@@ -62,16 +63,21 @@ export function FloatingContactButton() {
             </div>
 
             <ul className="divide-y divide-neutral-100">
-              <li className="flex items-center gap-3 px-5 py-3.5">
-                <Phone className="h-4 w-4 shrink-0 text-neutral-400" />
-                <div className="min-w-0 flex-1">
-                  <p className="text-[11px] font-medium uppercase tracking-wider text-neutral-400">
-                    {t("intro_cards.contact.phone")}
-                  </p>
-                  <p className="truncate text-[14px] font-semibold text-neutral-900 tabular-nums">
-                    {CONTACT.mobile}
-                  </p>
-                </div>
+              <li>
+                <a
+                  href={`tel:${CONTACT.mobileTel}`}
+                  className="flex items-center gap-3 px-5 py-3.5 hover:bg-neutral-50"
+                >
+                  <Phone className="h-4 w-4 shrink-0 text-neutral-400" />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[11px] font-medium uppercase tracking-wider text-neutral-400">
+                      {t("intro_cards.contact.phone")}
+                    </p>
+                    <p className="truncate text-[14px] font-semibold text-neutral-900 tabular-nums">
+                      {CONTACT.mobile}
+                    </p>
+                  </div>
+                </a>
               </li>
               <li className="flex items-center gap-3 px-5 py-3.5">
                 <MessageCircle className="h-4 w-4 shrink-0 text-neutral-400" />
@@ -84,16 +90,21 @@ export function FloatingContactButton() {
                   </p>
                 </div>
               </li>
-              <li className="flex items-center gap-3 px-5 py-3.5">
-                <Mail className="h-4 w-4 shrink-0 text-neutral-400" />
-                <div className="min-w-0 flex-1">
-                  <p className="text-[11px] font-medium uppercase tracking-wider text-neutral-400">
-                    {t("intro_cards.contact.email")}
-                  </p>
-                  <p className="truncate text-[13px] font-medium text-neutral-700">
-                    {CONTACT.email}
-                  </p>
-                </div>
+              <li>
+                <a
+                  href={`mailto:${CONTACT.email}`}
+                  className="flex items-center gap-3 px-5 py-3.5 hover:bg-neutral-50"
+                >
+                  <Mail className="h-4 w-4 shrink-0 text-neutral-400" />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[11px] font-medium uppercase tracking-wider text-neutral-400">
+                      {t("intro_cards.contact.email")}
+                    </p>
+                    <p className="truncate text-[13px] font-medium text-neutral-700">
+                      {CONTACT.email}
+                    </p>
+                  </div>
+                </a>
               </li>
             </ul>
 
@@ -105,6 +116,20 @@ export function FloatingContactButton() {
                 <a href={`tel:${CONTACT.mobileTel}`}>
                   {t("intro_cards.contact.call")}
                   <ArrowRight className="h-4 w-4" />
+                </a>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                className="h-11 w-full rounded-xl border-[#25D366]/40 bg-[#25D366]/10 text-[14px] font-semibold text-[#128C43] hover:bg-[#25D366]/20 hover:border-[#25D366]/60"
+              >
+                <a
+                  href={CONTACT.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  WhatsApp
                 </a>
               </Button>
               {/* <Button

@@ -10,14 +10,14 @@ import { ChevronLeft, ChevronRight, Camera } from "lucide-react"
 const INITIAL_VISIBLE_COUNT = 9
 
 const galleryImageSources = [
-  { src: "/images/room/1-1.png", index: 1 },
-  { src: "/images/room/1-2.png", index: 2 },
-  { src: "/images/room/1-3.png", index: 3 },
-  { src: "/images/room/1-5.png", index: 5 },
-  { src: "/images/room/1-7.png", index: 7 },
-  { src: "/images/room/1-8.png", index: 8 },
-  { src: "/images/room/1-9.png", index: 9 },
-  { src: "/images/room/1-4.png", index: 4 },
+  { src: "/images/room/1-1.webp", index: 1 },
+  { src: "/images/room/1-2.webp", index: 2 },
+  { src: "/images/room/1-3.webp", index: 3 },
+  { src: "/images/room/1-5.webp", index: 5 },
+  { src: "/images/room/1-7.webp", index: 7 },
+  { src: "/images/room/1-8.webp", index: 8 },
+  { src: "/images/room/1-9.webp", index: 9 },
+  { src: "/images/room/1-4.webp", index: 4 },
 ]
 
 export function GallerySection() {

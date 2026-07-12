@@ -2,7 +2,7 @@
 
 import { useTranslation } from "react-i18next"
 import { KakaoMap } from "@/components/kakao-map"
-import { MapPin, Train, Bus, Navigation } from "lucide-react"
+import { MapPin, Train, Navigation, Clock } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/reveal"
@@ -74,6 +74,37 @@ export function DirectionsSection() {
             </div>
           </Reveal>
         </div>
+
+        {/* Travel times */}
+        <Reveal variant="up" delay={160} className="mt-5 md:mt-6 rounded-3xl border border-neutral-200/80 bg-white p-7 md:p-8 shadow-soft">
+          <div className="flex items-center gap-3 mb-2">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent">
+              <Clock className="h-5 w-5" />
+            </span>
+            <h3 className="text-lg font-bold text-neutral-900">
+              {t("directions.travel_times.title")}
+            </h3>
+          </div>
+          <p className="text-xs text-neutral-400 mb-5">{t("directions.travel_times.note")}</p>
+          <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3">
+            {(t("directions.travel_times.items", { returnObjects: true }) as Array<{
+              place: string
+              time: string
+            }>).map((item) => (
+              <li
+                key={item.place}
+                className="rounded-2xl bg-neutral-50 border border-neutral-100 px-4 py-3.5 text-center"
+              >
+                <span className="block text-sm font-semibold text-neutral-900 leading-tight mb-1">
+                  {item.place}
+                </span>
+                <span className="block text-sm font-bold text-accent tabular-nums">
+                  {item.time}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
       </div>
     </section>
   )

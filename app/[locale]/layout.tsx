@@ -1,4 +1,4 @@
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { notFound } from "next/navigation"
 import { Inter } from "next/font/google"
 import "../globals.css"
@@ -22,6 +22,12 @@ const inter = Inter({ subsets: ["latin"] })
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }))
+}
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#1E3A8A",
 }
 
 const META: Record<Locale, { title: string; description: string }> = {

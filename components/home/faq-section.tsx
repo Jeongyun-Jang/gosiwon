@@ -9,11 +9,22 @@ export function FAQSection() {
   const { t } = useTranslation()
   const [openItems, setOpenItems] = useState<number[]>([])
 
+  // Keep in sync with FAQ_KEYS in lib/faq-jsonld.ts — the FAQPage
+  // structured data must mirror the visible questions.
   const faqItems = [
-    { id: 1, questionKey: "faq.items.deposit.question", answerKey: "faq.items.deposit.answer" },
-    { id: 2, questionKey: "faq.items.foreigners.question", answerKey: "faq.items.foreigners.answer" },
-    { id: 3, questionKey: "faq.items.short_term.question", answerKey: "faq.items.short_term.answer" },
-  ]
+    "deposit",
+    "foreigners",
+    "short_term",
+    "monthly",
+    "checkin",
+    "airport",
+    "booking",
+    "medical",
+  ].map((key, idx) => ({
+    id: idx + 1,
+    questionKey: `faq.items.${key}.question`,
+    answerKey: `faq.items.${key}.answer`,
+  }))
 
   const toggleItem = (id: number) => {
     setOpenItems((prev) =>

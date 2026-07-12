@@ -4,11 +4,13 @@ import { useTranslation } from "react-i18next"
 import { HeartPulse, Landmark, BriefcaseBusiness, CalendarRange } from "lucide-react"
 import { Reveal } from "@/components/reveal"
 
+// "medical" is intentionally last — kept on the page for SEO but not
+// featured prominently.
 const stayTypes = [
-  { id: "medical", icon: HeartPulse },
   { id: "tourism", icon: Landmark },
   { id: "business", icon: BriefcaseBusiness },
   { id: "longstay", icon: CalendarRange },
+  { id: "medical", icon: HeartPulse },
 ] as const
 
 export function StayTypesSection() {

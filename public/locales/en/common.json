@@ -88,7 +88,7 @@
         "support_mobile": "Mobile",
         "support_kakao": "KakaoTalk",
         "support_email": "Email",
-        "address": "Conveniently located 1 min from Seocho Stn, 3 min from Seoul Nat'l Univ. of Education Stn."
+        "address": "Conveniently located 1 min from Seocho Stn (Line 2), 5 min from Gyodae Stn (Line 3)."
     },
     "intro_cards": {
         "title": "About Elivingtel",
@@ -121,18 +121,37 @@
     "home_common_facilities": {
         "title": "Common Facilities",
         "items": {
-            "wifi": { "name": "Free Wi-Fi", "description": "High-speed internet in all rooms" },
-            "kitchen": { "name": "Kitchen/Meals", "description": "Rice, kimchi free" },
-            "shower": { "name": "Shared Showers", "description": "Spacious and clean shower rooms" },
-            "laundry": { "name": "Laundry Facilities", "description": "Washer provided" },
-            "hvac": { "name": "AC/Heating", "description": "Air conditioning and heating" },
-            "fire": { "name": "Fire Safety", "description": "Detectors, emergency lights, sprinklers" }
+            "wifi": {
+                "name": "Free Wi-Fi",
+                "description": "High-speed internet in all rooms"
+            },
+            "kitchen": {
+                "name": "Kitchen/Meals",
+                "description": "Rice, kimchi free"
+            },
+            "shower": {
+                "name": "Shared Showers",
+                "description": "Spacious shared shower rooms"
+            },
+            "laundry": {
+                "name": "Laundry Facilities",
+                "description": "Washer provided"
+            },
+            "hvac": {
+                "name": "AC/Heating",
+                "description": "Air conditioning and heating"
+            },
+            "fire": {
+                "name": "Fire Safety",
+                "description": "Detectors, emergency lights, sprinklers"
+            }
         }
     },
     "home": {
         "title": "Welcome to e Livingtel",
-        "section1": "Prime location near Seocho Station, \nconnecting you quickly across Seoul.",
-        "section2": "Experience efficient infrastructure at a prime location.",
+        "h1": "Elivingtel — Budget Accommodation near Seocho Station, Seoul. 1-Minute Walk from Line 2, Perfect for Short-Term Stays and Medical Tourism.",
+        "section1": "One minute from Seocho Station, \nwith quick subway access across all of Seoul.",
+        "section2": "Everything you need at your doorstep — \nshops, restaurants, and daily conveniences.",
         "section3": "Multilingual support for easy communication. \nEnglish · Chinese · Japanese"
     },
     "about": {
@@ -182,7 +201,7 @@
             },
             "shower": {
                 "name": "Shared Shower Room",
-                "description": "Use clean and spacious shared shower facilities."
+                "description": "Spacious shared shower facilities are available."
             },
             "laundry": {
                 "name": "Laundry Room",
@@ -261,6 +280,40 @@
             "items": [
                 "146, 241, 463, etc."
             ]
+        },
+        "travel_times": {
+            "title": "Travel times from Seocho Station",
+            "note": "Approximate times by subway / bus",
+            "items": [
+                {
+                    "place": "Gangnam Station",
+                    "time": "5 min"
+                },
+                {
+                    "place": "Express Bus Terminal",
+                    "time": "10 min"
+                },
+                {
+                    "place": "Jamsil · Lotte World",
+                    "time": "15 min"
+                },
+                {
+                    "place": "Myeongdong",
+                    "time": "30 min"
+                },
+                {
+                    "place": "Hongdae",
+                    "time": "30 min"
+                },
+                {
+                    "place": "Gimpo Airport",
+                    "time": "40 min"
+                },
+                {
+                    "place": "Incheon Airport",
+                    "time": "70–90 min"
+                }
+            ]
         }
     },
     "location": {
@@ -322,8 +375,8 @@
             "description": "English·Chinese·Japanese"
         },
         "noDeposit": {
-            "title": "No Deposit",
-            "description": "Stress-free move-in"
+            "title": "No Big Deposit",
+            "description": "₩10,000 key deposit only"
         },
         "shortTerm": {
             "title": "Short-Term Stay",
@@ -339,15 +392,35 @@
         "items": {
             "deposit": {
                 "question": "Is a deposit required?",
-                "answer": "Yes. We require a key deposit of 10,000 KRW in cash, which is refunded upon checkout."
+                "answer": "Only a refundable key deposit of 10,000 KRW in cash, returned when you check out. There is no monthly rental deposit and no agency fee."
             },
             "foreigners": {
-                "question": "Can foreigners use the facility?",
-                "answer": "Yes, foreigners are welcome to use our facility. English, Chinese, and Japanese are available."
+                "question": "Can foreigners stay without a Korean ID?",
+                "answer": "Yes — a passport is all you need. No Korean ID, residence card, or long contract is required, and our staff can help you in English, Chinese, and Japanese."
             },
             "short_term": {
-                "question": "Is short-term stay available?",
-                "answer": "Yes, short-term stays are available. Daily rates are between 20,000–30,000 KRW."
+                "question": "Can I stay for just a few days or weeks?",
+                "answer": "Yes. Daily, weekly, and monthly stays are all welcome. Daily rates are 20,000–30,000 KRW depending on the room type."
+            },
+            "monthly": {
+                "question": "How much is a monthly stay?",
+                "answer": "Monthly rates are 300,000–450,000 KRW depending on the room type, with free Wi-Fi, laundry, and rice & kimchi included."
+            },
+            "medical": {
+                "question": "Is it suitable for recovery after plastic surgery or skin treatments?",
+                "answer": "Yes. Many guests recover here after procedures at Gangnam clinics — quiet private rooms, heating and AC, laundry, and flexible daily-to-monthly stays. Major clinics in Gangnam are about 5–15 minutes away by taxi or subway."
+            },
+            "checkin": {
+                "question": "What are the check-in and check-out times?",
+                "answer": "Check-in is from 2:00 PM and check-out is by 11:00 AM. If you arrive early or late, contact us in advance and we will do our best to accommodate you."
+            },
+            "airport": {
+                "question": "How do I get there from Incheon or Gimpo Airport?",
+                "answer": "From Incheon Airport, take an airport limousine bus to the Express Bus Terminal or Gangnam area, then a short taxi or subway ride to Seocho Station (about 70–90 minutes in total). From Gimpo Airport, take Line 9 to Express Bus Terminal and transfer to Line 3 to Gyodae Station (about 50 minutes). We are a 1-minute walk from Seocho Station Exit 1."
+            },
+            "booking": {
+                "question": "How do I book a room?",
+                "answer": "Message us on KakaoTalk (lovebicycle) or WhatsApp (+82 10-3204-4961), send an email, or simply call. Tell us your dates and preferred room type and we will confirm availability quickly. There are no booking fees."
             }
         }
     },
@@ -359,32 +432,59 @@
             "shower_window_1": {
                 "name": "Shower + Window Room 1",
                 "description": "Comfortable room with private shower and large window",
-                "features": ["Private shower", "External window", "Free Wi-Fi"]
+                "features": [
+                    "Private shower",
+                    "External window",
+                    "Free Wi-Fi"
+                ]
             },
             "shower_small_window_2": {
                 "name": "Shower + Small Window Room 2",
                 "description": "Affordable room with private shower",
-                "features": ["Private shower", "Small external window", "Free Wi-Fi"]
+                "features": [
+                    "Private shower",
+                    "Small external window",
+                    "Free Wi-Fi"
+                ]
             },
             "shower_corridor_1": {
                 "name": "Shower + Corridor Room 1",
                 "description": "Quiet and cozy interior room",
-                "features": ["Private shower", "Internal window (corridor)", "Free Wi-Fi"]
+                "features": [
+                    "Private shower",
+                    "Internal window (corridor)",
+                    "Free Wi-Fi"
+                ]
             },
             "window_room": {
                 "name": "Window Room",
                 "description": "Great value room with window",
-                "features": ["Shared shower", "Large external window", "Central AC", "Free Wi-Fi"]
+                "features": [
+                    "Shared shower",
+                    "Large external window",
+                    "Central AC",
+                    "Free Wi-Fi"
+                ]
             },
             "corridor_room_2": {
                 "name": "Corridor Room 2",
                 "description": "Practical corridor room",
-                "features": ["Shared shower", "Internal window (corridor)", "Central AC", "Free Wi-Fi"]
+                "features": [
+                    "Shared shower",
+                    "Internal window (corridor)",
+                    "Central AC",
+                    "Free Wi-Fi"
+                ]
             },
             "corridor_room": {
                 "name": "Corridor Room",
                 "description": "Lowest price practical room",
-                "features": ["Shared shower", "Internal window (corridor)", "Central AC", "Free Wi-Fi"]
+                "features": [
+                    "Shared shower",
+                    "Internal window (corridor)",
+                    "Central AC",
+                    "Free Wi-Fi"
+                ]
             }
         }
     },
@@ -445,21 +545,85 @@
         "faq_subtitle": "Have a question? Feel free to reach out anytime.",
         "directions_detail_button": "Detailed directions",
         "carousel_location_badge": "1 min walk from Seocho Stn Exit 1",
+        "carousel_price_line": "Private rooms from ₩20,000/night · ₩300,000/month",
         "carousel_cta_inquiry": "Inquire now"
+    },
+    "stay_types": {
+        "title": "A comfortable base for every kind of trip",
+        "subtitle": "Quiet, affordable, and right by the station — guests from around the world stay with us for all kinds of reasons.",
+        "items": {
+            "medical": {
+                "title": "Medical & Beauty Trips",
+                "description": "Recover comfortably after procedures at Gangnam clinics — quiet private rooms, laundry, and flexible stays, about 5–15 minutes from major clinics."
+            },
+            "tourism": {
+                "title": "Sightseeing & Shopping",
+                "description": "Line 2 takes you straight to Gangnam, Hongdae, and Jamsil, with Myeongdong an easy ride away. Come back to a quiet room and a good night's sleep."
+            },
+            "business": {
+                "title": "Business & Study",
+                "description": "Steps from courts, government offices, and Seoul National University of Education — with free Wi-Fi and a desk in every room."
+            },
+            "longstay": {
+                "title": "Long Stays & Working Holiday",
+                "description": "Daily, weekly, or monthly — stay as long as you need, with no long contract and only a ₩10,000 key deposit."
+            }
+        }
+    },
+    "home_cta": {
+        "title": "Ready to book your stay in Seoul?",
+        "subtitle": "Tell us your dates and preferred room type — we reply quickly in English, Japanese, Chinese, or Korean.",
+        "call": "Call now",
+        "whatsapp": "Chat on WhatsApp",
+        "kakao": "KakaoTalk: lovebicycle",
+        "note": "No booking fees · ₩10,000 refundable key deposit only"
     },
     "home_gallery": {
         "images": [
-            { "title": "Kitchen 1", "alt": "Interior view of shared kitchen at Seocho Station goshiwon" },
-            { "title": "Kitchen 2", "alt": "Shared kitchen photo at Elivingtel Gangnam short-term stay" },
-            { "title": "Kitchen 5", "alt": "Kitchen photo at Elivingtel Gangnam short-term stay" },
-            { "title": "Kitchen 6", "alt": "Interior photo of shared kitchen at Seocho Station goshiwon" },
-            { "title": "Room 1", "alt": "Interior of private room at Seocho Station goshiwon" },
-            { "title": "Room 2", "alt": "Room photo at Elivingtel Gangnam short-term stay" },
-            { "title": "Room 3", "alt": "Interior of Elivingtel Seocho Station accommodation" },
-            { "title": "Room 4", "alt": "Interior of room at Seocho Station goshiwon" },
-            { "title": "Room 5", "alt": "Private room photo at Elivingtel Gangnam short-term stay" },
-            { "title": "Room 7", "alt": "Interior of room at Seocho Station Livingtel" },
-            { "title": "Room 8", "alt": "Room photo at Elivingtel Gangnam short-term stay" }
+            {
+                "title": "Kitchen 1",
+                "alt": "Interior view of shared kitchen at Seocho Station goshiwon"
+            },
+            {
+                "title": "Kitchen 2",
+                "alt": "Shared kitchen photo at Elivingtel Gangnam short-term stay"
+            },
+            {
+                "title": "Kitchen 5",
+                "alt": "Kitchen photo at Elivingtel Gangnam short-term stay"
+            },
+            {
+                "title": "Kitchen 6",
+                "alt": "Interior photo of shared kitchen at Seocho Station goshiwon"
+            },
+            {
+                "title": "Room 1",
+                "alt": "Interior of private room at Seocho Station goshiwon"
+            },
+            {
+                "title": "Room 2",
+                "alt": "Room photo at Elivingtel Gangnam short-term stay"
+            },
+            {
+                "title": "Room 3",
+                "alt": "Interior of Elivingtel Seocho Station accommodation"
+            },
+            {
+                "title": "Room 4",
+                "alt": "Interior of room at Seocho Station goshiwon"
+            },
+            {
+                "title": "Room 5",
+                "alt": "Private room photo at Elivingtel Gangnam short-term stay"
+            },
+            {
+                "title": "Room 7",
+                "alt": "Interior of room at Seocho Station Livingtel"
+            },
+            {
+                "title": "Room 8",
+                "alt": "Room photo at Elivingtel Gangnam short-term stay"
+            }
         ]
     }
 }

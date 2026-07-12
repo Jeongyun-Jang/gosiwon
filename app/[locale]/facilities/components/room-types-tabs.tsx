@@ -16,32 +16,32 @@ const roomTypes = [
     key: "shower_window_1",
     price: "450,000",
     type: "shower",
-    image: "/images/room/1-3.png",
+    image: "/images/room/1-3.webp",
     badgeKey: "room_card.badge_popular",
   },
   {
     key: "shower_small_window_2",
     price: "400,000",
     type: "shower",
-    image: "/images/room/1-5.png",
+    image: "/images/room/1-5.webp",
   },
   {
     key: "shower_corridor_1",
     price: "400,000",
     type: "shower",
-    image: "/images/room/1-1.png",
+    image: "/images/room/1-1.webp",
   },
   {
     key: "mini_window",
     price: "350,000",
     type: "mini",
-    image: "/images/room/1-2.png",
+    image: "/images/room/1-2.webp",
   },
   {
     key: "mini_corridor",
     price: "300,000",
     type: "mini",
-    image: "/images/room/1-9.png",
+    image: "/images/room/1-9.webp",
     badgeKey: "room_card.badge_lowest_price",
   },
 ] as const
@@ -64,6 +64,10 @@ type TabConfig = {
 
 const tabs: TabConfig[] = [
   {
+    value: "all",
+    label: "pricing.all",
+  },
+  {
     value: "shower",
     label: "pricing.shower",
     tooltip: "pricing.tooltip_shower",
@@ -78,7 +82,7 @@ const tabs: TabConfig[] = [
 export function RoomTypesTabs() {
   const { t } = useTranslation()
   const href = useLocalizedHref()
-  const [activeTab, setActiveTab] = useState<ActiveTab>("shower")
+  const [activeTab, setActiveTab] = useState<ActiveTab>("all")
 
   const filteredRoomTypes = useMemo<RoomType[]>(() => {
     if (activeTab === "all") return [...roomTypes]

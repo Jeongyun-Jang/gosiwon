@@ -13,16 +13,16 @@ import { useLocalizedHref } from "@/lib/use-locale"
 const PREVIEW_COUNT = 3
 
 const galleryImageSources = [
-  "/images/common/2.png",
-  "/images/common/3.png",
-  "/images/room/1-1.png",
-  "/images/room/1-2.png",
-  "/images/room/1-3.png",
-  "/images/room/1-4.png",
-  "/images/room/1-5.png",
-  "/images/room/1-7.png",
-  "/images/room/1-8.png",
-  "/images/room/1-9.png",
+  "/images/common/2.webp",
+  "/images/common/3.webp",
+  "/images/room/1-1.webp",
+  "/images/room/1-2.webp",
+  "/images/room/1-3.webp",
+  "/images/room/1-4.webp",
+  "/images/room/1-5.webp",
+  "/images/room/1-7.webp",
+  "/images/room/1-8.webp",
+  "/images/room/1-9.webp",
 ]
 
 export function GallerySection() {

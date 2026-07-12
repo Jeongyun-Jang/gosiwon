@@ -20,10 +20,10 @@ export const FAQ_KEYS = [
   "foreigners",
   "short_term",
   "monthly",
-  "medical",
   "checkin",
   "airport",
   "booking",
+  "medical",
 ] as const
 
 export function buildFaqJsonLd(locale: Locale): Record<string, unknown> {

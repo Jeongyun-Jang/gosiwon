@@ -78,6 +78,11 @@ export function Header() {
           </Link>
           <div className="md:hidden flex items-center gap-1">
             <LanguageSwitcher />
+            <Button asChild variant="ghost" size="icon" aria-label="Call us">
+              <a href="tel:01032044961">
+                <Phone className="h-5 w-5" />
+              </a>
+            </Button>
             <Button
               variant="ghost"
               size="icon"

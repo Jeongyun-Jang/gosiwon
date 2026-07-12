@@ -88,7 +88,7 @@
         "support_mobile": "手机",
         "support_kakao": "KakaoTalk",
         "support_email": "邮箱",
-        "address": "交通便利，距离瑞草站1分钟，距离教大站3分钟。"
+        "address": "交通便利，距离瑞草站步行1分钟，距离教大站步行5分钟。"
     },
     "intro_cards": {
         "title": "关于 Elivingtel",
@@ -121,18 +121,37 @@
     "home_common_facilities": {
         "title": "公共设施",
         "items": {
-            "wifi": { "name": "免费 Wi-Fi", "description": "全室高速上网" },
-            "kitchen": { "name": "厨房/餐饮", "description": "米饭·泡菜 免费" },
-            "shower": { "name": "公用淋浴间", "description": "宽敞洁净的淋浴空间" },
-            "laundry": { "name": "洗衣设施", "description": "洗衣机·烘干机·洗涤剂提供" },
-            "hvac": { "name": "冷暖空调", "description": "空调·暖气完备" },
-            "fire": { "name": "消防安全", "description": "感应器·应急灯·喷淋系统" }
+            "wifi": {
+                "name": "免费 Wi-Fi",
+                "description": "全室高速上网"
+            },
+            "kitchen": {
+                "name": "厨房/餐饮",
+                "description": "米饭·泡菜 免费"
+            },
+            "shower": {
+                "name": "公用淋浴间",
+                "description": "宽敞的淋浴空间"
+            },
+            "laundry": {
+                "name": "洗衣设施",
+                "description": "洗衣机·烘干机·洗涤剂提供"
+            },
+            "hvac": {
+                "name": "冷暖空调",
+                "description": "空调·暖气完备"
+            },
+            "fire": {
+                "name": "消防安全",
+                "description": "感应器·应急灯·喷淋系统"
+            }
         }
     },
     "home": {
         "title": "欢迎来到e Livingtel的各位",
+        "h1": "Elivingtel — 首尔瑞草经济型住宿，地铁2号线瑞草站步行1分钟，适合短期住宿与医美之旅",
         "section1": "瑞草站核心地段，\n快速连接首尔全域。",
-        "section2": "在核心地段体验高效生活配套。",
+        "section2": "便利店、餐厅、生活设施\n全部步行可达，生活配套齐全。",
         "section3": "支持多语言沟通，交流更顺畅。\n英语 · 中文 · 日语"
     },
     "about": {
@@ -182,7 +201,7 @@
             },
             "shower": {
                 "name": "公共淋浴间",
-                "description": "可使用干净宽敞的公共淋浴设施。"
+                "description": "可使用宽敞的公共淋浴设施。"
             },
             "laundry": {
                 "name": "洗衣房",
@@ -261,6 +280,40 @@
             "items": [
                 "146、241、463 等"
             ]
+        },
+        "travel_times": {
+            "title": "从瑞草站出发的乘车时间",
+            "note": "地铁·公交大致所需时间",
+            "items": [
+                {
+                    "place": "江南站",
+                    "time": "5分钟"
+                },
+                {
+                    "place": "高速巴士客运站",
+                    "time": "10分钟"
+                },
+                {
+                    "place": "蚕室·乐天世界",
+                    "time": "15分钟"
+                },
+                {
+                    "place": "明洞",
+                    "time": "30分钟"
+                },
+                {
+                    "place": "弘大",
+                    "time": "30分钟"
+                },
+                {
+                    "place": "金浦机场",
+                    "time": "40分钟"
+                },
+                {
+                    "place": "仁川机场",
+                    "time": "70～90分钟"
+                }
+            ]
         }
     },
     "location": {
@@ -322,8 +375,8 @@
             "description": "英语·中文·日语服务"
         },
         "noDeposit": {
-            "title": "无保证金",
-            "description": "无负担入住"
+            "title": "无高额押金",
+            "description": "仅1万韩元钥匙押金"
         },
         "shortTerm": {
             "title": "短期住宿",
@@ -338,16 +391,36 @@
         "title": "常见问题",
         "items": {
             "deposit": {
-                "question": "需要保证金吗？",
-                "answer": "是的。我们需要现金1万韩元的钥匙保证金，退房时退还。"
+                "question": "需要押金吗？",
+                "answer": "只需现金1万韩元的钥匙押金，退房时全额退还。没有月租押金，也没有中介费。"
             },
             "foreigners": {
-                "question": "外国人可以使用吗？",
-                "answer": "是的，外国朋友也可以使用。可提供英语、中文、日语服务。"
+                "question": "没有韩国身份证的外国人可以入住吗？",
+                "answer": "可以，只需护照即可。无需外国人登录证或长期合同，并可提供中文、英语、日语服务。"
             },
             "short_term": {
-                "question": "可以短期使用吗？",
-                "answer": "是的，短期使用也可以。日租金为2万～3万韩元。"
+                "question": "可以只住几天或几周吗？",
+                "answer": "可以。按日、按周、按月入住都欢迎。日租金根据房型为2万～3万韩元。"
+            },
+            "monthly": {
+                "question": "月租多少钱？",
+                "answer": "根据房型，月租为30万～45万韩元，包含免费Wi-Fi、洗衣以及米饭·泡菜。"
+            },
+            "medical": {
+                "question": "适合整形或皮肤科术后恢复入住吗？",
+                "answer": "适合。很多客人在江南诊所做完手术后来这里恢复——安静的个人房间、冷暖空调、洗衣设施，可按日/周/月灵活入住。前往江南主要医美诊所乘出租车或地铁约5～15分钟。"
+            },
+            "checkin": {
+                "question": "入住和退房时间是几点？",
+                "answer": "下午2点起入住，上午11点前退房。如果您早到或晚到，请提前联系我们，我们会尽量配合您的时间。"
+            },
+            "airport": {
+                "question": "从仁川机场或金浦机场怎么过来？",
+                "answer": "从仁川机场乘机场大巴到高速巴士客运站或江南下车，再乘出租车或地铁前往瑞草站（全程约70～90分钟）。从金浦机场乘9号线到高速巴士客运站，换乘3号线到教大站（约50分钟）。我们距瑞草站1号出口步行1分钟。"
+            },
+            "booking": {
+                "question": "如何预订房间？",
+                "answer": "通过KakaoTalk（lovebicycle）、微信（lovebicycles）、WhatsApp、邮件或电话，告诉我们入住日期和想要的房型，我们会尽快确认空房。没有任何预订手续费。"
             }
         }
     },
@@ -359,32 +432,59 @@
             "shower_window_1": {
                 "name": "淋浴间 + 窗户房1",
                 "description": "带私人淋浴间和大窗户的舒适房间",
-                "features": ["私人淋浴间", "外窗", "免费 Wi-Fi"]
+                "features": [
+                    "私人淋浴间",
+                    "外窗",
+                    "免费 Wi-Fi"
+                ]
             },
             "shower_small_window_2": {
                 "name": "淋浴间 + 小窗户房2",
                 "description": "价格实惠的私人淋浴间房间",
-                "features": ["私人淋浴间", "小型外窗", "免费 Wi-Fi"]
+                "features": [
+                    "私人淋浴间",
+                    "小型外窗",
+                    "免费 Wi-Fi"
+                ]
             },
             "shower_corridor_1": {
                 "name": "淋浴间 + 走廊房1",
                 "description": "安静舒适的内侧房间",
-                "features": ["私人淋浴间", "内窗（走廊侧）", "免费 Wi-Fi"]
+                "features": [
+                    "私人淋浴间",
+                    "内窗（走廊侧）",
+                    "免费 Wi-Fi"
+                ]
             },
             "window_room": {
                 "name": "窗户房",
                 "description": "带窗户的性价比房间",
-                "features": ["公共淋浴间", "大型外窗", "中央空调", "免费 Wi-Fi"]
+                "features": [
+                    "公共淋浴间",
+                    "大型外窗",
+                    "中央空调",
+                    "免费 Wi-Fi"
+                ]
             },
             "corridor_room_2": {
                 "name": "走廊房2",
                 "description": "实用的走廊房",
-                "features": ["公共淋浴间", "内窗（走廊侧）", "中央空调", "免费 Wi-Fi"]
+                "features": [
+                    "公共淋浴间",
+                    "内窗（走廊侧）",
+                    "中央空调",
+                    "免费 Wi-Fi"
+                ]
             },
             "corridor_room": {
                 "name": "走廊房",
                 "description": "最低价格的实用房间",
-                "features": ["公共淋浴间", "内窗（走廊侧）", "中央空调", "免费 Wi-Fi"]
+                "features": [
+                    "公共淋浴间",
+                    "内窗（走廊侧）",
+                    "中央空调",
+                    "免费 Wi-Fi"
+                ]
             }
         }
     },
@@ -445,20 +545,81 @@
         "faq_subtitle": "有疑问，欢迎随时咨询。",
         "directions_detail_button": "详细路线",
         "carousel_location_badge": "瑞草站1号出口步行1分钟",
+        "carousel_price_line": "个人房间 每晚2万韩元起・月租30万韩元起",
         "carousel_cta_inquiry": "立即咨询"
+    },
+    "stay_types": {
+        "title": "任何旅行都舒适的落脚点",
+        "subtitle": "安静、价格合理、紧邻地铁站——来自世界各地、各种目的的客人都住在这里。",
+        "items": {
+            "medical": {
+                "title": "医美·整形之旅",
+                "description": "在江南诊所做完手术后，在安静的个人房间舒适恢复。配备洗衣设施，入住时间灵活，距主要诊所5～15分钟。"
+            },
+            "tourism": {
+                "title": "观光·购物",
+                "description": "乘2号线直达江南、弘大、蚕室，去明洞也很方便。玩了一天，回到安静的房间好好休息。"
+            },
+            "business": {
+                "title": "商务·学习",
+                "description": "法院、公共机构、首尔教育大学均在步行范围内。全部房间配备免费Wi-Fi和书桌。"
+            },
+            "longstay": {
+                "title": "长期居住·工作假期",
+                "description": "按日、按周、按月，想住多久住多久。无需长期合同，只要1万韩元钥匙押金。"
+            }
+        }
+    },
+    "home_cta": {
+        "title": "预订首尔住宿，立即咨询",
+        "subtitle": "告诉我们入住日期和想要的房型，我们会用中文快速回复。",
+        "call": "拨打电话",
+        "whatsapp": "WhatsApp 咨询",
+        "kakao": "KakaoTalk: lovebicycle",
+        "note": "无预订手续费・仅1万韩元钥匙押金（退房时退还）"
     },
     "home_gallery": {
         "images": [
-            { "title": "厨房 2", "alt": "江南短期住宿Elivingtel共用厨房照片" },
-            { "title": "厨房 3", "alt": "瑞草站外国人住宿Livingtel共用厨房内部" },
-            { "title": "厨房 4", "alt": "瑞草站考试院厨房设施" },
-            { "title": "客房 1", "alt": "瑞草站考试院私人房间内部" },
-            { "title": "客房 2", "alt": "江南短期住宿Elivingtel房间照片" },
-            { "title": "客房 3", "alt": "瑞草站外国人住宿Livingtel内部" },
-            { "title": "客房 4", "alt": "瑞草站考试院客房内部" },
-            { "title": "客房 5", "alt": "江南短期住宿Elivingtel私人房间照片" },
-            { "title": "客房 7", "alt": "瑞草站考试院Livingtel房间内部" },
-            { "title": "客房 8", "alt": "江南短期住宿Elivingtel客房照片" }
+            {
+                "title": "厨房 2",
+                "alt": "江南短期住宿Elivingtel共用厨房照片"
+            },
+            {
+                "title": "厨房 3",
+                "alt": "瑞草站外国人住宿Livingtel共用厨房内部"
+            },
+            {
+                "title": "厨房 4",
+                "alt": "瑞草站考试院厨房设施"
+            },
+            {
+                "title": "客房 1",
+                "alt": "瑞草站考试院私人房间内部"
+            },
+            {
+                "title": "客房 2",
+                "alt": "江南短期住宿Elivingtel房间照片"
+            },
+            {
+                "title": "客房 3",
+                "alt": "瑞草站外国人住宿Livingtel内部"
+            },
+            {
+                "title": "客房 4",
+                "alt": "瑞草站考试院客房内部"
+            },
+            {
+                "title": "客房 5",
+                "alt": "江南短期住宿Elivingtel私人房间照片"
+            },
+            {
+                "title": "客房 7",
+                "alt": "瑞草站考试院Livingtel房间内部"
+            },
+            {
+                "title": "客房 8",
+                "alt": "江南短期住宿Elivingtel客房照片"
+            }
         ]
     }
 }

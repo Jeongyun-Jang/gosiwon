@@ -7,8 +7,10 @@ import { RoomTypesTabs } from "@/app/[locale]/facilities/components/room-types-t
 import { GallerySection } from "@/app/[locale]/facilities/components/gallery-section"
 
 import { IntroCardsSection } from "@/components/home/intro-cards-section"
+import { StayTypesSection } from "@/components/home/stay-types-section"
 import { DirectionsSection } from "@/components/home/directions-section"
 import { FAQSection } from "@/components/home/faq-section"
+import { HomeCtaSection } from "@/components/home/home-cta-section"
 import { StructuredData } from "@/components/structured-data"
 import { Reveal } from "@/components/reveal"
 import { useTranslation } from "react-i18next"
@@ -28,6 +30,7 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
 
       {/* Hero */}
       <section className="relative">
+        <h1 className="sr-only">{t("home.h1")}</h1>
         <MainCarousel />
         <KeywordsSection />
       </section>
@@ -72,8 +75,11 @@ export default function ClientHome({ structuredData }: ClientHomeProps) {
 
       <CommonFacilitiesSection />
 
+      <StayTypesSection />
+
       <DirectionsSection />
       <FAQSection />
+      <HomeCtaSection />
     </>
   )
 }

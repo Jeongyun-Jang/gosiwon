@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import ClientHome from "@/components/home/client-home"
+import { buildFaqJsonLd } from "@/lib/faq-jsonld"
 import {
   DEFAULT_LOCALE,
   OG_LOCALE,
@@ -93,7 +94,7 @@ const structuredData = {
   knowsLanguage: ["ko", "en", "ja", "zh"],
   address: {
     "@type": "PostalAddress",
-    streetAddress: "12-3 Banpo-daero 30-gil, 2F (1552-15 Seocho-dong)",
+    streetAddress: "12-3 Banpo-daero 30-gil, 3F (1552-15 Seocho-dong)",
     addressLocality: "Seocho-gu",
     addressRegion: "Seoul",
     addressCountry: "KR",
@@ -106,7 +107,7 @@ const structuredData = {
   },
   telephone: "+82-10-3204-4961",
   email: "webmaster@elivingtel.co.kr",
-  priceRange: "₩₩",
+  priceRange: "₩20,000–₩30,000 per night · ₩300,000–₩450,000 per month",
   currenciesAccepted: "KRW",
   paymentAccepted: ["Cash", "Credit Card"],
   checkinTime: "14:00",
@@ -157,73 +158,37 @@ const websiteData = {
   publisher: { "@id": `${SITE_URL}/#lodging` },
 }
 
-const breadcrumbData = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-  ],
+const HOME_NAME: Record<Locale, string> = {
+  ko: "홈",
+  en: "Home",
+  ja: "ホーム",
+  zh: "首页",
 }
 
-const faqData = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Can foreigners stay at Elivingtel? / 외국인 이용이 가능한가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. English, Japanese, and Chinese are supported. 네, 영어·일본어·중국어 응대가 가능합니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is short-term stay available? / 단기 이용이 가능한가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. Daily rate is KRW 20,000–30,000 depending on room type. 1일 기준 2~3만원입니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is monthly rental or long-term stay available? / 월세·장기 체류가 가능한가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. We accept daily, weekly, and monthly stays — popular with digital nomads, exchange students, working-holiday travelers, and long-stay visitors. 일/주/월 단위 모두 가능하며 디지털 노마드, 어학연수, 워킹홀리데이, 장기 체류 손님들이 많이 이용합니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you accept foreigners without a Korean ID? / 한국 신분증이 없어도 외국인이 이용할 수 있나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. A passport is enough — no Korean ID, ARC, or long contract required. English / Japanese / Chinese / Korean staff available. 여권만 있으면 됩니다. 외국인 등록증이나 장기 계약 없이도 이용 가능하며 영어·일본어·중국어 응대가 가능합니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is this suitable for plastic surgery recovery stays? / 美容整形の術後・長期滞在に向いていますか? / 适合整形手术术后长期住宿吗?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. Many guests use Elivingtel for post-op recovery stays from Gangnam plastic-surgery clinics — quiet private rooms, central AC/heating, daily/weekly/monthly options, and easy taxi access to major clinics. はい、江南の美容整形クリニック後のアフターケア長期滞在にも多くご利用いただいています。是的，许多客人在江南整形手术术后选择本店长期恢复，安静的个人房间、中央空调、可日/周/月租，前往主要医美诊所交通便利。",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is a deposit required? / 보증금이 필요한가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Only a refundable key deposit of KRW 10,000 in cash. 키 보증금 1만 원만 받으며 퇴실 시 환불됩니다.",
-      },
-    },
-  ],
-}
+export default function Home({ params }: { params: { locale: string } }) {
+  const locale = (isLocale(params.locale) ? params.locale : DEFAULT_LOCALE) as Locale
 
-export default function Home() {
+  const breadcrumbData = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: HOME_NAME[locale],
+        item: `${SITE_URL}/${locale}`,
+      },
+    ],
+  }
+
   return (
     <ClientHome
-      structuredData={[structuredData, websiteData, breadcrumbData, faqData]}
+      structuredData={[
+        structuredData,
+        websiteData,
+        breadcrumbData,
+        buildFaqJsonLd(locale),
+      ]}
     />
   )
 }
