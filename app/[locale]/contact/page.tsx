@@ -29,15 +29,15 @@ export async function generateMetadata({
           keywords: ["서초역 고시원 상담문의", "서초역 리빙텔 문의", "강남 고시원 예약"],
         },
         en: {
-          title: "Contact & Booking | Cheap Seoul Gangnam Accommodation (EN/JA/ZH/KO)",
+          title: "Contact | Affordable Monthly Rooms near Seocho Station (EN/JA/ZH/KO)",
           description:
-            "Book your monthly or long-term stay at our Gangnam Seoul accommodation near Seocho Station. Phone +82-10-3204-4961 or KakaoTalk @lovebicycle. English / Japanese / Chinese / Korean inquiries welcome.",
+            "Ask about monthly rooms and long-term residence near Seocho Station in Seoul. Phone +82-10-3204-4961 or KakaoTalk @lovebicycle. English / Japanese / Chinese / Korean inquiries welcome.",
           keywords: [
-            "Seoul accommodation inquiry",
+            "Seoul monthly room inquiry",
             "Seoul monthly rental booking",
             "Gangnam Seoul long stay reservation",
-            "book cheap Seoul accommodation",
-            "Seoul foreigner accommodation contact",
+            "Seoul monthly room contact",
+            "Seoul foreign resident room contact",
           ],
         },
         ja: {

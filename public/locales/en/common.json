@@ -20,7 +20,7 @@
         "tooltip_shower": "Individual shower, shared toilet",
         "tooltip_mini": "Shared shower & toilet",
         "footer_note": "* Prices may vary depending on the season.",
-        "daily_price": "Daily price: KRW 20,000–30,000 depending on room type.",
+        "daily_price": "Monthly rates: KRW 300,000–450,000 depending on room type.",
         "period_monthly": "1 month",
         "plans": {
             "shower_window": {
@@ -147,7 +147,7 @@
     },
     "home": {
         "title": "Welcome to e Livingtel",
-        "h1": "Elivingtel — Budget Accommodation near Seocho Station, Seoul. 1-Minute Walk from Line 2, Perfect for Short-Term Stays and Medical Tourism.",
+        "h1": "Elivingtel — Affordable Monthly Rooms near Seocho Station, Seoul. 1-Minute Walk from Line 2.",
         "section1": "One minute from Seocho Station, \nwith quick subway access across all of Seoul.",
         "section2": "Everything you need at your doorstep — \nshops, restaurants, and daily conveniences.",
         "section3": "Multilingual support for easy communication. \nEnglish · Chinese · Japanese"
@@ -377,8 +377,8 @@
             "description": "₩10,000 key deposit"
         },
         "shortTerm": {
-            "title": "Short-Term Stay",
-            "description": "Flexible duration"
+            "title": "Monthly & Long-Term Residence",
+            "description": "A stable living space"
         },
         "security": {
             "title": "24/7 Security",
@@ -397,8 +397,8 @@
                 "answer": "Yes — a passport is all you need. No Korean ID, residence card, or long contract is required, and our staff can help you in English, Chinese, and Japanese."
             },
             "short_term": {
-                "question": "Can I stay for just a few days or weeks?",
-                "answer": "Yes. Daily, weekly, and monthly stays are all welcome. Daily rates are 20,000–30,000 KRW depending on the room type."
+                "question": "What are the monthly rental terms?",
+                "answer": "Monthly rates are 300,000–450,000 KRW depending on the room type. Please contact the manager for details."
             },
             "monthly": {
                 "question": "How much is a monthly stay?",
@@ -406,11 +406,11 @@
             },
             "medical": {
                 "question": "Is it suitable for recovery after plastic surgery or skin treatments?",
-                "answer": "Yes. Many guests recover here after procedures at Gangnam clinics. Private rooms come with heating, AC, and laundry facilities, with flexible daily-to-monthly stays. Major clinics in Gangnam are within 30 minutes by taxi or subway."
+                "answer": "Yes. The location is close to Gangnam clinics, and rooms include heating, AC, and laundry facilities for comfortable long-term residence. Major clinics in Gangnam are within 30 minutes by taxi or subway."
             },
             "checkin": {
-                "question": "What are the check-in and check-out times?",
-                "answer": "Check-in is from 2:00 PM and check-out is by 12:00 AM. If you arrive early or late, contact us in advance and we will do our best to accommodate you."
+                "question": "What is the move-in and move-out process?",
+                "answer": "Please contact the manager in advance to coordinate your move-in and move-out schedule."
             },
             "airport": {
                 "question": "How do I get there from Incheon or Gimpo Airport?",
@@ -493,14 +493,14 @@
             "alt": "Interior view of shared kitchen at Seocho Station goshiwon"
         },
         "slide2": {
-            "title": "From Short-term to Long-term Stay",
-            "subtitle": "Flexible usage according to your schedule",
-            "alt": "Shared kitchen photo at Elivingtel Gangnam short-term accommodation"
+            "title": "Monthly Rooms for Long-Term Residence",
+            "subtitle": "A living space suited to your needs",
+            "alt": "Shared kitchen photo at Elivingtel Gangnam"
         },
         "slide3": {
             "title": "Spacious Shared Kitchen",
             "subtitle": "Comfortable communal cooking space",
-            "alt": "Interior of shared kitchen at Elivingtel foreigner accommodation Seocho Station"
+            "alt": "Interior of shared kitchen at Elivingtel monthly rooms near Seocho Station"
         },
         "slide4": {
             "title": "Private or Shared Shower Options",
@@ -510,7 +510,7 @@
         "slide5": {
             "title": "Various Room Types Available",
             "subtitle": "Quick guidance for your preferred room type",
-            "alt": "Kitchen photo at Elivingtel Gangnam short-term accommodation"
+            "alt": "Kitchen photo at Elivingtel Gangnam"
         }
     },
     "ui": {
@@ -535,7 +535,7 @@
         "currency_unit": "KRW",
         "badge_popular": "Popular",
         "badge_lowest_price": "Best price",
-        "daily_from": "From 1 day"
+        "daily_from": "Monthly rental"
     },
     "home_extras": {
         "common_facilities_subtitle": "What you need for daily life, ready from day one.",
@@ -543,20 +543,20 @@
         "faq_subtitle": "Have a question? Feel free to reach out anytime.",
         "directions_detail_button": "Detailed directions",
         "carousel_location_badge": "1 min walk from Seocho Stn Exit 1",
-        "carousel_price_line": "Private rooms from ₩20,000/night · ₩300,000/month",
+        "carousel_price_line": "Private rooms from ₩300,000/month",
         "carousel_cta_inquiry": "Inquire now"
     },
     "stay_types": {
-        "title": "A place to stay, whatever your purpose",
-        "subtitle": "Affordable and right by the station — guests from around the world stay with us for all kinds of reasons.",
+        "title": "Monthly rooms for your life in Seoul",
+        "subtitle": "Affordable and right by the station — a practical living space for residents from around the world.",
         "items": {
             "medical": {
                 "title": "Medical & Beauty Recovery",
-                "description": "Recover in a private room after procedures at Gangnam clinics — laundry, flexible stays, and major clinics within 30 minutes."
+                "description": "Private rooms close to Gangnam clinics, with laundry facilities and major hospitals within 30 minutes."
             },
             "tourism": {
                 "title": "Sightseeing & Shopping",
-                "description": "Line 2 takes you straight to Gangnam, Hongdae, and Jamsil, with Myeongdong an easy ride away. Come back to your room for a good night's sleep."
+                "description": "Line 2 takes you straight to Gangnam, Hongdae, and Jamsil, with Myeongdong an easy ride away."
             },
             "business": {
                 "title": "Business & Study",
@@ -564,13 +564,13 @@
             },
             "longstay": {
                 "title": "Long Stays & Working Holiday",
-                "description": "Daily, weekly, or monthly — stay as long as you need (contact the manager for details)."
+                "description": "Monthly residence is available; please contact the manager for rental details."
             }
         }
     },
     "home_cta": {
-        "title": "Ready to book your stay in Seoul?",
-        "subtitle": "Tell us your dates and preferred room type — we reply quickly in English, Japanese, Chinese, or Korean.",
+        "title": "Looking for a monthly room in Seoul?",
+        "subtitle": "Tell us your preferred move-in period and room type — we reply quickly in English, Japanese, Chinese, or Korean.",
         "call": "Call now",
         "whatsapp": "Chat on WhatsApp",
         "kakao": "KakaoTalk: lovebicycle",
@@ -584,11 +584,11 @@
             },
             {
                 "title": "Kitchen 2",
-                "alt": "Shared kitchen photo at Elivingtel Gangnam short-term stay"
+                "alt": "Shared kitchen photo at Elivingtel Gangnam"
             },
             {
                 "title": "Kitchen 5",
-                "alt": "Kitchen photo at Elivingtel Gangnam short-term stay"
+                "alt": "Kitchen photo at Elivingtel Gangnam"
             },
             {
                 "title": "Kitchen 6",
@@ -600,11 +600,11 @@
             },
             {
                 "title": "Room 2",
-                "alt": "Room photo at Elivingtel Gangnam short-term stay"
+                "alt": "Room photo at Elivingtel Gangnam"
             },
             {
                 "title": "Room 3",
-                "alt": "Interior of Elivingtel Seocho Station accommodation"
+                "alt": "Interior of Elivingtel Seocho Station monthly rooms"
             },
             {
                 "title": "Room 4",
@@ -612,7 +612,7 @@
             },
             {
                 "title": "Room 5",
-                "alt": "Private room photo at Elivingtel Gangnam short-term stay"
+                "alt": "Private room photo at Elivingtel Gangnam"
             },
             {
                 "title": "Room 7",
@@ -620,7 +620,7 @@
             },
             {
                 "title": "Room 8",
-                "alt": "Room photo at Elivingtel Gangnam short-term stay"
+                "alt": "Room photo at Elivingtel Gangnam"
             }
         ]
     },

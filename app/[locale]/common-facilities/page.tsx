@@ -29,31 +29,31 @@ export async function generateMetadata({
           keywords: ["서초역 고시원 공용시설", "서초역 리빙텔", "강남 고시원 공용 주방"],
         },
         en: {
-          title: "Common Facilities | Cheap Gangnam Seoul Accommodation · Kitchen & Laundry",
+          title: "Common Facilities | Gangnam Monthly Rooms · Kitchen & Laundry",
           description:
-            "Common facilities at our Gangnam Seoul accommodation near Seocho Station: free Wi-Fi, shared kitchen with free rice/kimchi/ramen/coffee, washer & dryer, 24h CCTV. Great for long-term stay & monthly renters.",
+            "Common facilities at our Gangnam monthly rooms near Seocho Station: free Wi-Fi, shared kitchen with free rice/kimchi/ramen/coffee, washer & dryer, 24h CCTV. Suitable for long-term residents.",
           keywords: [
-            "Seoul accommodation shared kitchen",
+            "Seoul monthly room shared kitchen",
             "Seoul long stay free Wi-Fi",
-            "Gangnam Seoul accommodation laundry",
+            "Gangnam monthly room laundry",
             "Seoul monthly rental amenities",
           ],
         },
         ja: {
-          title: "共用施設 | ソウル江南の安い宿・共用キッチン/洗濯機",
+          title: "共用施設 | ソウル江南の月極個室・共用キッチン/洗濯機",
           description:
-            "ソウル江南・瑞草駅近くの安い宿の共用施設：Wi-Fi無料、共用キッチン（ご飯・キムチ・ラーメン・コーヒー無料）、洗濯機、24時間CCTV。長期滞在・月極の方にも快適。",
+            "ソウル江南・瑞草駅近くの月極個室の共用施設：Wi-Fi無料、共用キッチン（ご飯・キムチ・ラーメン・コーヒー無料）、洗濯機、24時間CCTV。長期居住の方にも快適。",
           keywords: [
-            "ソウル 共用キッチン 宿",
+            "ソウル 共用キッチン 月極個室",
             "ソウル 長期 滞在 設備",
-            "江南 安い宿 ランドリー",
+            "江南 月極個室 ランドリー",
             "ソウル 月極 アパート 設備",
           ],
         },
         zh: {
-          title: "公共设施 | 首尔江南便宜住宿・公共厨房/洗衣机",
+          title: "公共设施 | 首尔江南月租个人房间・公共厨房/洗衣机",
           description:
-            "首尔江南瑞草站附近便宜住宿的公共设施：免费 Wi-Fi、公共厨房（米饭/泡菜/方便面/咖啡免费）、洗衣机、24小时监控。适合长期住宿与月租房客。",
+            "首尔江南瑞草站附近月租个人房间的公共设施：免费 Wi-Fi、公共厨房（米饭/泡菜/方便面/咖啡免费）、洗衣机、24小时监控。适合长期居住者。",
           keywords: [
             "首尔 共用厨房 住宿",
             "首尔 长期 住宿 设施",

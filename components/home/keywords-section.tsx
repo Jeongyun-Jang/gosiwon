@@ -1,13 +1,13 @@
 "use client"
 
 import { useTranslation } from "react-i18next"
-import { Globe2, Wallet, CalendarClock, ShieldCheck } from "lucide-react"
+import { Globe2, Wallet, CalendarRange, ShieldCheck } from "lucide-react"
 import { Reveal } from "@/components/reveal"
 
 const keywords = [
   { id: "foreigners", icon: Globe2 },
   { id: "noDeposit", icon: Wallet },
-  { id: "shortTerm", icon: CalendarClock },
+  { id: "shortTerm", icon: CalendarRange },
   { id: "security", icon: ShieldCheck },
 ] as const
 

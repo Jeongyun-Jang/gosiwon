@@ -26,7 +26,7 @@ export async function generateMetadata({
           title: "시설안내 | 서초역 고시원 Elivingtel 객실 타입",
           description:
             "서초역 고시원 Elivingtel 객실 타입 안내 — 개인 샤워실, 외창, 복도방 등 다양한 옵션. 무료 Wi-Fi와 중앙 냉난방 완비.",
-          keywords: ["서초역 고시원 시설", "서초역 리빙텔 객실", "강남 고시원 객실", "서초 단기 숙소"],
+          keywords: ["서초역 고시원 시설", "서초역 리빙텔 객실", "강남 고시원 객실", "서초 월세방"],
         },
         en: {
           title: "Rooms & Facilities | Cheap Gangnam Seoul Private Rooms (Monthly Rental)",

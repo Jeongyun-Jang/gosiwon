@@ -13,27 +13,27 @@ import {
 
 const PAGE_META: Record<Locale, { title: string; description: string; image: string }> = {
   ko: {
-    title: "서초역 고시원 Elivingtel | 강남 단기숙소·외국인 환영 리빙텔",
+    title: "서초역 고시원 Elivingtel | 강남 월세방·외국인 환영 리빙텔",
     description:
-      "서초역 도보 1분 Elivingtel. 강남 단기숙소, 영어·일본어·중국어 응대. 개인 샤워실·외창·24시간 CCTV. 1일 2~3만 원, 키 보증금 1만 원.",
+      "서초역 도보 1분 Elivingtel. 강남 월세방과 장기 거주 공간, 영어·일본어·중국어 응대. 개인 샤워실·외창·24시간 CCTV.",
     image: "/images/og/og-image.png",
   },
   en: {
-    title: "Elivingtel | Cheap Seoul Accommodation in Gangnam · Monthly & Long-Term Stay",
+    title: "Elivingtel | Affordable Monthly Rooms in Gangnam Seoul",
     description:
-      "Cheap accommodation in Gangnam, Seoul — 1-min walk from Seocho Stn (Line 2). Private rooms for monthly rental & long-term stay, foreigners welcome. KRW 20,000–30,000/day, daily / weekly / monthly. Refundable KRW 10,000 key deposit only. EN/JA/ZH/KO staff. Great for digital nomads, exchange students, working holiday, plastic-surgery recovery & long-stay travelers.",
+      "Affordable private rooms for monthly rental and long-term residence, 1 minute from Seocho Station in Seoul. Foreign residents welcome. EN/JA/ZH/KO staff and a refundable KRW 10,000 key deposit.",
     image: "/images/og/og-image.png",
   },
   ja: {
-    title: "Elivingtel | 江南の安い宿・ソウル月極&長期滞在 外国人歓迎",
+    title: "Elivingtel | ソウル江南の月極個室・長期居住 外国人歓迎",
     description:
-      "ソウル江南・瑞草駅徒歩1分の安い宿(個室)。月極アパート・長期滞在の外国人歓迎、1日2~3万ウォンから、1日/週/月単位OK。鍵保証金1万ウォンのみ。日本語スタッフ対応。ワーホリ・語学留学・美容整形の術後アフター長期滞在に最適。高速ターミナル・芸術の殿堂も近く。",
+      "ソウル江南・瑞草駅徒歩1分の月極個室。長期居住の外国人歓迎、鍵保証金1万ウォンのみ。日本語スタッフ対応。高速ターミナル・芸術の殿堂も近く。",
     image: "/images/og/og-image.png",
   },
   zh: {
-    title: "Elivingtel | 首尔江南便宜住宿・月租&长期住宿 外国人欢迎",
+    title: "Elivingtel | 首尔江南月租个人房间・长期居住 外国人欢迎",
     description:
-      "首尔江南瑞草站步行1分钟便宜住宿(个人房间)。月租公寓·长期住宿，外国人欢迎，每日2~3万韩元起，日/周/月租自由选择。仅需1万韩元钥匙押金。中文应对。适合留学、工作假期、整形手术术后长期恢复、医美长住。邻近高速巴士客运站与艺术殿堂。",
+      "首尔江南瑞草站步行1分钟的月租个人房间。欢迎长期居住的外国人，仅需1万韩元钥匙押金。可用中文咨询，邻近高速巴士客运站与艺术殿堂。",
     image: "/images/og/og-image.png",
   },
 }
@@ -82,7 +82,7 @@ const structuredData = {
     "首尔瑞草考试院",
   ],
   description:
-    "Elivingtel — affordable accommodation in Gangnam, Seoul. 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Private rooms for monthly rental and long-term stay, foreigners welcome. Multilingual staff (English / Japanese / Chinese / Korean). Korean-style monthly stay (goshiwon / 고시원).",
+    "Elivingtel — monthly private rooms and long-term residence in Gangnam, Seoul. 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Foreign residents welcome. Multilingual staff (English / Japanese / Chinese / Korean). Korean-style monthly residence (goshiwon / 고시원).",
   url: SITE_URL,
   image: [
     `${SITE_URL}/images/main/main-01.png`,
@@ -107,11 +107,9 @@ const structuredData = {
   },
   telephone: "+82-10-3204-4961",
   email: "webmaster@elivingtel.co.kr",
-  priceRange: "₩20,000–₩30,000 per night · ₩300,000–₩450,000 per month",
+  priceRange: "₩300,000–₩450,000 per month",
   currenciesAccepted: "KRW",
   paymentAccepted: ["Cash", "Credit Card"],
-  checkinTime: "14:00",
-  checkoutTime: "11:00",
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -136,7 +134,6 @@ const structuredData = {
     { "@type": "LocationFeatureSpecification", name: "Monthly Rental Available", value: true },
     { "@type": "LocationFeatureSpecification", name: "Long-term Stay Available", value: true },
     { "@type": "LocationFeatureSpecification", name: "Foreigners Welcome (No Korean ID Required)", value: true },
-    { "@type": "LocationFeatureSpecification", name: "Daily / Weekly / Monthly Stay", value: true },
   ],
   hasMap:
     "https://map.kakao.com/?q=%EC%84%9C%EC%B4%88%EB%8F%99%201552-15",
