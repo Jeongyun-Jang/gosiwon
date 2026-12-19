@@ -17,6 +17,9 @@
       (function () {
         var qs = window.location.search || '';
         var hash = window.location.hash || '';
+        // Remove the legacy locale cookie that previously made root visits
+        // depend on a saved language such as NEXT_LOCALE=zh.
+        document.cookie = 'NEXT_LOCALE=ko; path=/; max-age=31536000; samesite=lax';
         window.location.replace('/ko/' + qs + hash);
       })();
     </script>

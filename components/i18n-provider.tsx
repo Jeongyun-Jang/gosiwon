@@ -22,9 +22,6 @@ export function I18nProvider({
     if (i18n.language !== locale) {
       i18n.changeLanguage(locale)
     }
-    if (typeof document !== "undefined") {
-      document.cookie = `NEXT_LOCALE=${locale}; path=/; max-age=31536000; samesite=lax`
-    }
   }, [locale])
 
   return <I18nextProvider i18n={i18n}>{children}</I18nextProvider>

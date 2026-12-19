@@ -35,7 +35,6 @@ export function LanguageSwitcher() {
       segments.splice(1, 0, next)
     }
     const target = segments.join("/") || `/${next}`
-    document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=31536000; samesite=lax`
     router.push(target)
   }
 
