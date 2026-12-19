@@ -22,6 +22,7 @@ export function I18nProvider({
     if (i18n.language !== locale) {
       i18n.changeLanguage(locale)
     }
+    console.info(`[Elivingtel] locale initialized: ${locale}`)
   }, [locale])
 
   return <I18nextProvider i18n={i18n}>{children}</I18nextProvider>
