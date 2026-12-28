@@ -12,7 +12,7 @@ const pricingPlans = [
   // 원룸형 (Shower O)
   {
     nameKey: "pricing.plans.shower_window.name",
-    price: "450,000",
+    price: "470,000",
     period: "pricing.period_monthly",
     type: "shower",
     featureKeys: [
@@ -23,7 +23,7 @@ const pricingPlans = [
   },
   {
     nameKey: "pricing.plans.shower_small_window.name",
-    price: "400,000",
+    price: "420,000",
     period: "pricing.period_monthly",
     type: "shower",
     featureKeys: [
@@ -35,7 +35,7 @@ const pricingPlans = [
   },
   {
     nameKey: "pricing.plans.shower_corridor.name",
-    price: "400,000",
+    price: "420,000",
     period: "pricing.period_monthly",
     type: "shower",
     featureKeys: [
@@ -47,7 +47,7 @@ const pricingPlans = [
   // 미니룸 (Shower X)
   {
     nameKey: "pricing.plans.mini_window.name",
-    price: "350,000",
+    price: "370,000",
     period: "pricing.period_monthly",
     type: "mini",
     featureKeys: [
@@ -58,7 +58,7 @@ const pricingPlans = [
   },
   {
     nameKey: "pricing.plans.mini_corridor.name",
-    price: "300,000",
+    price: "320,000",
     period: "pricing.period_monthly",
     type: "mini",
     featureKeys: [

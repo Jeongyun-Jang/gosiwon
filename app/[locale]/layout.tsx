@@ -34,22 +34,22 @@ const META: Record<Locale, { title: string; description: string }> = {
   ko: {
     title: "서초역 고시원 Elivingtel | 강남 월세방·외국인 환영 리빙텔",
     description:
-      "서초역 도보 1분 Elivingtel. 강남 월세방·장기 거주 공간·외국인 환영 리빙텔. 영어·일본어·중국어 응대. 개인 샤워실·외창·24시간 보안.",
+      "서초역 도보 1분 Elivingtel. 백석대학교 방배캠퍼스(서울캠퍼스)·백석예술대학교 인근 강남 월세방·장기 거주 공간. 외국인 환영, 다국어 응대.",
   },
   en: {
     title: "Elivingtel | Affordable Monthly Rooms in Gangnam Seoul",
     description:
-      "Affordable private rooms for monthly rental and long-term residence — 1 minute from Seocho Station and 5 minutes from Gyodae Station. Foreign residents welcome. EN / JA / ZH / KO staff. Near Express Bus Terminal & Seoul Arts Center.",
+      "Affordable monthly rooms near Seocho Station, Baekseok University Bangbae Campus (Seoul Campus), and Baekseok Arts University. Long-term stays and multilingual support for international residents.",
   },
   ja: {
     title: "Elivingtel | ソウル江南の月極個室・長期居住 外国人歓迎",
     description:
-      "ソウル江南・瑞草駅徒歩1分の月極個室。長期居住の外国人歓迎。日本語スタッフ対応。明洞より静かな江南エリア、高速ターミナル・芸術の殿堂も近く。",
+      "ソウル江南・瑞草駅徒歩1分の月極個室。白石大学 方背キャンパス（ソウルキャンパス）・白石芸術大学にもアクセス便利。長期滞在・外国人歓迎、日本語対応。",
   },
   zh: {
     title: "Elivingtel | 首尔江南月租个人房间・长期居住 外国人欢迎",
     description:
-      "首尔江南瑞草站步行1分钟的月租个人房间。欢迎长期居住的外国人。可用中文咨询，邻近高速巴士客运站与艺术殿堂。简体/繁体中文 OK。",
+      "首尔江南瑞草站附近的月租房间，前往白石大学方背校区（首尔校区）和白石艺术大学交通便利。欢迎长期居住，可用中文咨询。",
   },
 }
 
@@ -69,6 +69,9 @@ const KEYWORDS_BY_LOCALE: Record<Locale, string[]> = {
     "교대역 고시원",
     "강남 어학연수 거주 공간",
     "서초역 월세방",
+    "백석대학교 방배캠퍼스 고시원",
+    "백석대학교 서울캠퍼스 월세방",
+    "백석예술대학교 근처 자취방",
   ],
   en: [
     "Seoul monthly room rental",
@@ -81,6 +84,9 @@ const KEYWORDS_BY_LOCALE: Record<Locale, string[]> = {
     "Seoul working holiday housing",
     "Seoul exchange student housing Gangnam",
     "Express Bus Terminal monthly room",
+    "monthly rooms near Baekseok University Bangbae Campus",
+    "housing near Baekseok University Seoul Campus",
+    "monthly rooms near Baekseok Arts University",
   ],
   ja: [
     "ソウル 江南 月極 個室",
@@ -94,6 +100,9 @@ const KEYWORDS_BY_LOCALE: Record<Locale, string[]> = {
     "高速ターミナル 近く 月極 個室",
     "芸術の殿堂 近く 月極 個室",
     "ソウル ノマド 月極 個室",
+    "白石大学 方背キャンパス 月極 個室",
+    "白石大学 ソウルキャンパス 住居",
+    "白石芸術大学 近く 月極 個室",
   ],
   zh: [
     "首尔 江南 月租 房间",
@@ -113,6 +122,9 @@ const KEYWORDS_BY_LOCALE: Record<Locale, string[]> = {
     "艺术殿堂 附近 月租房间",
     "首爾 便宜 月租 房間",
     "首爾 長期 居住",
+    "白石大学 方背校区 月租房",
+    "白石大学 首尔校区 住宿",
+    "白石艺术大学 附近 月租房",
   ],
 }
 

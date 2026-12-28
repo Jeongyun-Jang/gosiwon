@@ -59,7 +59,7 @@ export function KakaoMap({
 
       // 인포윈도우 추가 (선택사항)
       const infowindow = new window.kakao.maps.InfoWindow({
-        content: '<div style="padding:5px;font-size:12px;">반포대로30길 12-3, 3층</div>',
+        content: '<div style="padding:5px;font-size:12px;">서울특별시 서초구 반포대로30길 12-3</div>',
       })
       infowindow.open(map, marker)
 

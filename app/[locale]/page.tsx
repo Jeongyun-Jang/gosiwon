@@ -15,25 +15,25 @@ const PAGE_META: Record<Locale, { title: string; description: string; image: str
   ko: {
     title: "서초역 고시원 Elivingtel | 강남 월세방·외국인 환영 리빙텔",
     description:
-      "서초역 도보 1분 Elivingtel. 강남 월세방과 장기 거주 공간, 영어·일본어·중국어 응대. 개인 샤워실·외창·24시간 CCTV.",
+      "서초역 도보 1분 Elivingtel. 백석대학교 방배캠퍼스(서울캠퍼스)·백석예술대학교 인근 월세방과 장기 거주 공간. 외국인 환영, 다국어 응대.",
     image: "/images/og/og-image.png",
   },
   en: {
     title: "Elivingtel | Affordable Monthly Rooms in Gangnam Seoul",
     description:
-      "Affordable private rooms for monthly rental and long-term residence, 1 minute from Seocho Station in Seoul. Foreign residents welcome. EN/JA/ZH/KO staff and a refundable KRW 10,000 key deposit.",
+      "Affordable monthly rooms near Seocho Station, Baekseok University Bangbae Campus (Seoul Campus), and Baekseok Arts University. Long-term stays and multilingual support for international residents.",
     image: "/images/og/og-image.png",
   },
   ja: {
     title: "Elivingtel | ソウル江南の月極個室・長期居住 外国人歓迎",
     description:
-      "ソウル江南・瑞草駅徒歩1分の月極個室。長期居住の外国人歓迎、鍵保証金1万ウォンのみ。日本語スタッフ対応。高速ターミナル・芸術の殿堂も近く。",
+      "ソウル江南・瑞草駅徒歩1分の月極個室。白石大学 方背キャンパス（ソウルキャンパス）・白石芸術大学にもアクセス便利。長期滞在の外国人歓迎、日本語対応。",
     image: "/images/og/og-image.png",
   },
   zh: {
     title: "Elivingtel | 首尔江南月租个人房间・长期居住 外国人欢迎",
     description:
-      "首尔江南瑞草站步行1分钟的月租个人房间。欢迎长期居住的外国人，仅需1万韩元钥匙押金。可用中文咨询，邻近高速巴士客运站与艺术殿堂。",
+      "首尔江南瑞草站附近的月租房间，前往白石大学方背校区（首尔校区）和白石艺术大学交通便利。欢迎长期居住，可用中文咨询。",
     image: "/images/og/og-image.png",
   },
 }
@@ -82,7 +82,7 @@ const structuredData = {
     "首尔瑞草考试院",
   ],
   description:
-    "Elivingtel — monthly private rooms and long-term residence in Gangnam, Seoul. 1-min walk from Seocho Station (Line 2), 5-min walk from Gyodae Station (Line 3). Foreign residents welcome. Multilingual staff (English / Japanese / Chinese / Korean). Korean-style monthly residence (goshiwon / 고시원).",
+    "Elivingtel — monthly private rooms near Seocho Station, Baekseok University Bangbae Campus (Seoul Campus), and Baekseok Arts University in Seoul. Long-term residence and multilingual support for international guests.",
   url: SITE_URL,
   image: [
     `${SITE_URL}/images/main/main-01.png`,
@@ -107,7 +107,7 @@ const structuredData = {
   },
   telephone: "+82-10-3204-4961",
   email: "webmaster@elivingtel.co.kr",
-  priceRange: "₩300,000–₩450,000 per month",
+  priceRange: "₩320,000–₩470,000 per month",
   currenciesAccepted: "KRW",
   paymentAccepted: ["Cash", "Credit Card"],
   openingHoursSpecification: [

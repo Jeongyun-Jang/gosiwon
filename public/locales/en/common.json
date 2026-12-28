@@ -11,7 +11,7 @@
     "pricing": {
         "title": "Pricing & Info",
         "subtitle": "Choose your room type",
-        "range": "KRW 300,000–450,000",
+        "range": "KRW 320,000–470,000",
         "shower": "Shower Room",
         "mini": "Mini Room",
         "all": "All",
@@ -20,7 +20,7 @@
         "tooltip_shower": "Individual shower, shared toilet",
         "tooltip_mini": "Shared shower & toilet",
         "footer_note": "* Prices may vary depending on the season.",
-        "daily_price": "Monthly rates: KRW 300,000–450,000 depending on room type.",
+        "daily_price": "Monthly rates: KRW 320,000–470,000 depending on room type.",
         "period_monthly": "1 month",
         "plans": {
             "shower_window": {
@@ -163,7 +163,7 @@
             },
             "life": {
                 "title": "Daily Conveniences",
-                "body": "Hospitals, pharmacies, banks, convenience stores, supermarkets, restaurants and more are within walking distance, and academies are also nearby—ideal for study as well."
+                "body": "Everyday conveniences are within walking distance, with convenient access to Baekseok University Bangbae Campus (Seoul Campus) and Baekseok Arts University."
             }
         },
         "global": {
@@ -229,7 +229,7 @@
             },
             "nearby": {
                 "title": "Nearby",
-                "body": "Close to Seoul National University of Education, Seoul St. Mary's Hospital, Supreme Court, Prosecutors' Office, Seoul Arts Center, Yangjae Station, Central Court, parks, banks, post office, and supermarkets."
+                "body": "Near Seoul National University of Education, Baekseok University Bangbae Campus (Seoul Campus), Baekseok Arts University, Seoul St. Mary's Hospital, the Supreme Court, and Seoul Arts Center."
             },
             "service": {
                 "title": "Services",
@@ -331,7 +331,7 @@
                 "lines": [
                     "Line 2: 1 min walk from Exit 1 of Seocho Station",
                     "Line 3: 5 min walk from Gyodae Station",
-                    "Easy access to major areas in Seoul"
+                    "Easy access to Gangnam, Gwanghwamun, Yeouido, Bangbae, and other areas in Seoul"
                 ]
             },
             "bus": {
@@ -350,7 +350,7 @@
         },
         "nearby": {
             "title": "Nearby",
-            "description": "Daily conveniences within walking distance",
+            "description": "Daily conveniences nearby, with convenient access to Baekseok University Bangbae Campus (Seoul Campus) and Baekseok Arts University",
             "shopping": {
                 "title": "Shopping",
                 "items": [
@@ -398,11 +398,11 @@
             },
             "short_term": {
                 "question": "What are the monthly rental terms?",
-                "answer": "Monthly rates are 300,000–450,000 KRW depending on the room type. Please contact the manager for details."
+                "answer": "Monthly rates are 320,000–470,000 KRW depending on the room type. Please contact the manager for details."
             },
             "monthly": {
                 "question": "How much is a monthly stay?",
-                "answer": "Monthly rates are 300,000–450,000 KRW depending on the room type, with free Wi-Fi, laundry, and rice & kimchi included."
+                "answer": "Monthly rates are 320,000–470,000 KRW depending on the room type, with free Wi-Fi, laundry, and rice & kimchi included."
             },
             "medical": {
                 "question": "Is it suitable for recovery after plastic surgery or skin treatments?",
@@ -543,7 +543,7 @@
         "faq_subtitle": "Have a question? Feel free to reach out anytime.",
         "directions_detail_button": "Detailed directions",
         "carousel_location_badge": "1 min walk from Seocho Stn Exit 1",
-        "carousel_price_line": "Private rooms from ₩300,000/month",
+        "carousel_price_line": "Private rooms from ₩320,000/month",
         "carousel_cta_inquiry": "Inquire now"
     },
     "stay_types": {
@@ -560,7 +560,7 @@
             },
             "business": {
                 "title": "Business & Study",
-                "description": "Steps from courts, government offices, and Seoul National University of Education — with free Wi-Fi and a desk in every room."
+                "description": "Near the courts, Seoul National University of Education, and Baekseok University Bangbae Campus — with free Wi-Fi and a desk in every room."
             },
             "longstay": {
                 "title": "Long Stays & Working Holiday",
